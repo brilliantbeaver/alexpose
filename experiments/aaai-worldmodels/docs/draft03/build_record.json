@@ -1,52 +1,30 @@
 {
-  "built_at_utc": "2026-11-16T19:15:48.773900+00:00",
-  "generator_sha256": "b60b883b2bf796d7133b45d54ab7bdacddb9c086e40f17a8e5da76b9699f913b",
+  "built_at_utc": "2026-11-21T00:57:50.382346+00:00",
+  "generator_sha256": "a9527acad0a9ce5711158876b853186de61b020ca6d3c0c6faca75d6306b8e6f",
   "compiled": true,
   "rendered": true,
   "review_status": "awaiting_independent_review",
-  "compiler": "/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex",
+  "compiler": "/Library/TeX/texbin/pdflatex",
   "compiler_version": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
-  "compiler_distribution": {
-    "url": "https://github.com/rstudio/tinytex-releases/releases/download/v2026.11/TinyTeX-1-darwin-v2026.11.tar.xz",
-    "archive_sha256": "9416a257c4caea2f82351fa2f89252b8bd75dceeb0ce6e442d25530b1922a02d",
-    "additional_packages": [
-      "newtx",
-      "tex-gyre",
-      "psnfss",
-      "placeins",
-      "natbib",
-      "caption",
-      "booktabs",
-      "xpatch",
-      "xkeyval",
-      "etoolbox",
-      "fontaxes",
-      "mweights",
-      "xstring",
-      "carlisle",
-      "grfext",
-      "courier"
-    ]
-  },
   "commands": [
     [
-      "/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex",
+      "/Library/TeX/texbin/pdflatex",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "manuscript.tex"
     ],
     [
-      "/tmp/medwm-tools/TinyTeX/bin/universal-darwin/bibtex",
+      "/Library/TeX/texbin/bibtex",
       "manuscript"
     ],
     [
-      "/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex",
+      "/Library/TeX/texbin/pdflatex",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "manuscript.tex"
     ],
     [
-      "/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex",
+      "/Library/TeX/texbin/pdflatex",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "manuscript.tex"
@@ -58,21 +36,21 @@
     "pages": [
       {
         "page": 1,
-        "characters": 5061,
+        "characters": 5108,
         "images": 0,
         "width": 612.0,
         "height": 792.0
       },
       {
         "page": 2,
-        "characters": 4566,
+        "characters": 4248,
         "images": 0,
         "width": 612.0,
         "height": 792.0
       },
       {
         "page": 3,
-        "characters": 5300,
+        "characters": 5152,
         "images": 0,
         "width": 612.0,
         "height": 792.0
@@ -93,14 +71,14 @@
       },
       {
         "page": 6,
-        "characters": 3908,
+        "characters": 3277,
         "images": 0,
         "width": 612.0,
         "height": 792.0
       },
       {
         "page": 7,
-        "characters": 5185,
+        "characters": 5006,
         "images": 0,
         "width": 612.0,
         "height": 792.0
@@ -128,7 +106,7 @@
       },
       {
         "page": 11,
-        "characters": 5014,
+        "characters": 4861,
         "images": 0,
         "width": 612.0,
         "height": 792.0
@@ -153,14 +131,38 @@
     "short_paper_body_in_range": false,
     "full_paper_body_in_range": true,
     "edge_overflow": [],
-    "pdf_bytes": 323796
+    "pdf_bytes": 538018
   },
   "artifacts": {
-    "manuscript.md": "dba95f8957f3cb1e798f44aac1d093a568c6771df77af96e2afca59fe437cd90",
-    "manuscript.tex": "1d91af5eaffcbe11a28755c01446bc66b2c155bc701db504c4fa6273f9192cfe",
+    "manuscript.md": "24c39d5a0c3c28a7303219c1ed5f2d20fc2b03b10652d2343b4680021a8d05de",
+    "manuscript.tex": "f9fe1834ab3d2dac29ce168f4048744e6a018212a06285d46271ad23063ec71e",
     "evidence.json": "7e3392160189fca20fb54f3f87114543164cc8faacb234846197aaed07314163",
-    "manuscript.pdf": "f5b368884c6724abbd304a4ffa05cc357f1d25a5d4cebba8625ccc0039561435"
+    "manuscript.pdf": "38f79d94467056694fd767673f05abf928b3bc738ffcef31d6ac49fad3a517c3"
   },
-  "publishing_helper_sha256": "0b4e651e65802f42a221c8c1525af7adce65bb2b6182d2211fab0d769a1a40f0",
-  "editable_source_sha256": "2dc932baa29614fd1169f2a08711b2c2a3a7aa263f89ac1acd141946ae2e8c76"
+  "build_scope": "Author-line revision compiled from the existing evidence and LaTeX sources.",
+  "previous_build_record_sha256": "dac19389a0b1ce36aa2b9adea953d6b24a1a8fe0de6e4e5dc5b557a646e88db3",
+  "texmf_packages": "TeX Live 2026 Basic with the AAAI TeX support tree",
+  "package_filename": "medwm-draft03.zip",
+  "package_sha256": "eeb20eb364df0341e0853f194e36e4c960833b48bbb214777bd95cc54dd32f5c",
+  "archive_verified_with": "pdfLaTeX and BibTeX through stable cross-references in a separate directory",
+  "publishing_helper_sha256": "92c632e23b168f9d5983421b180dd2ccd982feeee038c42ccd16fafd4c001562",
+  "editable_source_sha256": "2dc932baa29614fd1169f2a08711b2c2a3a7aa263f89ac1acd141946ae2e8c76",
+  "workshop_call": "https://med-wm.github.io/aaai27-mwm/",
+  "format_checks": [
+    "Named submission permitted under single-blind review. The call specifies no manuscript-wide line numbering.",
+    "AAAI style and BibTeX style match the official AAAI-27 kit byte for byte.",
+    "Compiled extracted ZIP locally through stable references. US Letter, two columns, PDF 1.7, embedded Type 1 fonts and outlined figure lettering."
+  ],
+  "print_figures_sha256": "4eed4eef702455c4d7dc765f97fd194d502c0e1b5ccf8f0fe18fe2af22b01dff",
+  "package_generator_sha256": "6952fb3dc8f3d2e287d6b57af814b7fd32a5d0e3bc89c863ab2c54464e085510",
+  "authors": [
+    "Alexander Mui",
+    "Theodore Mui",
+    "Phil Mui"
+  ],
+  "author_affiliations": {
+    "Alexander Mui": "Aspiring Scholars Directed Research Program",
+    "Theodore Mui": "Stanford University",
+    "Phil Mui": "Salesforce AI Research"
+  }
 }

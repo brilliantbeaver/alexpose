@@ -1,8 +1,12 @@
 # Reference-Aware Gait Anomaly Detection for Medical World Models
 
-Author details pending confirmation
+Alexander Mui¹, Theodore Mui², Phil Mui³
 
-Affiliation pending confirmation
+¹ Aspiring Scholars Directed Research Program
+
+² Stanford University
+
+³ Salesforce AI Research
 
 ## Abstract
 

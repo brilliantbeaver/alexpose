@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limits of Cross-Leg Reconstruction for Gait Anomaly Detection</title>
+<style>
+:root {color-scheme:light dark;--ink:#182e44;--paper:#f6f9fa;--rule:#9fb4bd;--link:#075d60}
+@media(prefers-color-scheme:dark){:root{--ink:#e7eff1;--paper:#142631;--rule:#78939f;--link:#8ad6cf}}
+*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.45 system-ui,sans-serif}
+header,main{max-width:72rem;margin:auto;padding:.8rem 1rem}h1{font-size:clamp(1.25rem,2.6vw,2rem);margin:.3rem 0}h2{margin:2rem 0 .6rem}
+a{color:var(--link)}nav{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin-top:.9rem}
+button,select{max-width:100%;font:inherit;padding:.42rem .65rem}img{width:100%;display:block;background:white;border:1px solid var(--rule)}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}[hidden]{display:none!important}details{margin:.5rem 0 1rem}
+@media print{header,details,h2{display:none}section[hidden]{display:block!important}section{break-after:page}main{padding:0}}
+</style>
+</head>
+<body>
+<header><h1>Limits of Cross-Leg Reconstruction for Gait Anomaly Detection</h1>
+<a href="tutorial.pdf">Slide PDF</a> · <a href="../manuscript.pdf">Workshop paper</a> · <a href="../README.md">Study and notebooks</a>
+<nav id="navigation" aria-label="Slide navigation" hidden>
+<button id="previous" type="button">Previous</button>
+<label for="jump">Slide</label><select id="jump"><option value="1">1. What disappears when an ankle is hidden?</option><option value="2">2. Which gait sequences contribute evidence?</option><option value="3">3. Which joints disappear together?</option><option value="4">4. What does the other leg add?</option><option value="5">5. One recording receives one score</option><option value="6">6. Anatomical masks reduce error on grouped gaps</option><option value="7">7. Exchanging the sides of two joints changes the result</option><option value="8">8. Does the repaired recording rank differently?</option><option value="9">9. How does repair rank the four video groups?</option><option value="10">10. The order of two recordings can reverse</option><option value="11">11. Independent laboratory test on 178 participants</option></select>
+<button id="next" type="button">Next</button>
+</nav></header>
+<main><section id="slide-1" aria-label="What disappears when an ankle is hidden?"><img src="01.svg" alt="What disappears when an ankle is hidden?. The shaded gap hides eight measured samples of a normal step. The dotted path is held back for checking. Breaks outside the shading are naturally missing observations and have no measured answer."><details><summary>Read the caption</summary><p>The shaded gap hides eight measured samples of a normal step. The dotted path is held back for checking. Breaks outside the shading are naturally missing observations and have no measured answer.</p></details></section>
+<section id="slide-2" aria-label="Which gait sequences contribute evidence?"><img src="02.svg" alt="Which gait sequences contribute evidence?. The Gait Abnormality in Video Dataset supplies these web sequences. The focal analyses use different window schedules. Each recording contributes one score, including confirmed copies."><details><summary>Read the caption</summary><p>The Gait Abnormality in Video Dataset supplies these web sequences. The focal analyses use different window schedules. Each recording contributes one score, including confirmed copies.</p></details></section>
+<section id="slide-3" aria-label="Which joints disappear together?"><img src="03.svg" alt="Which joints disappear together?. Both grids hide 64 of 128 tokens. Swapping ankle and forefoot rows preserves the count for each joint type and time patch. The eight teal cells move with the mask. The measured trajectories stay in place."><details><summary>Read the caption</summary><p>Both grids hide 64 of 128 tokens. Swapping ankle and forefoot rows preserves the count for each joint type and time patch. The eight teal cells move with the mask. The measured trajectories stay in place.</p></details></section>
+<section id="slide-4" aria-label="What does the other leg add?"><img src="04.svg" alt="What does the other leg add?. The prediction target is four measured samples of a single joint. All models share the pelvis reference and torso scale in video. The comparison measures the benefit of the fitted models."><details><summary>Read the caption</summary><p>The prediction target is four measured samples of a single joint. All models share the pelvis reference and torso scale in video. The comparison measures the benefit of the fitted models.</p></details></section>
+<section id="slide-5" aria-label="One recording receives one score"><img src="05.svg" alt="One recording receives one score. The fitted distance gives larger values to movement farther from the fitting normals. Each method sees the same eight scenarios, one for each combination of two sides and four gap starts."><details><summary>Read the caption</summary><p>The fitted distance gives larger values to movement farther from the fitting normals. Each method sees the same eight scenarios, one for each combination of two sides and four gap starts.</p></details></section>
+<section id="slide-6" aria-label="Anatomical masks reduce error on grouped gaps"><img src="06.svg" alt="Anatomical masks reduce error on grouped gaps. Each dot shows a difference in squared error for one of 28 normal recordings. Against random training, the middle column gives a 7.7% relative reduction (post hoc fixed-fit 95% interval, 6.4% to 9.0%)."><details><summary>Read the caption</summary><p>Each dot shows a difference in squared error for one of 28 normal recordings. Against random training, the middle column gives a 7.7% relative reduction (post hoc fixed-fit 95% interval, 6.4% to 9.0%).</p></details></section>
+<section id="slide-7" aria-label="Exchanging the sides of two joints changes the result"><img src="07.svg" alt="Exchanging the sides of two joints changes the result. With 27 normal recordings, negative values favor exchanged training. Bars give paired 95% intervals for each fixed fit. The last row compares training effects on the two matched sets of gaps."><details><summary>Read the caption</summary><p>With 27 normal recordings, negative values favor exchanged training. Bars give paired 95% intervals for each fixed fit. The last row compares training effects on the two matched sets of gaps.</p></details></section>
+<section id="slide-8" aria-label="Does the repaired recording rank differently?"><img src="08.svg" alt="Does the repaired recording rank differently?. AUROC means area under the receiver operating characteristic curve. Bars give paired, fixed-fit 95% intervals for 94 focal recordings, 178 laboratory participants or 45 matched pairs. Positive values favor repair."><details><summary>Read the caption</summary><p>AUROC means area under the receiver operating characteristic curve. Bars give paired, fixed-fit 95% intervals for 94 focal recordings, 178 laboratory participants or 45 matched pairs. Positive values favor repair.</p></details></section>
+<section id="slide-9" aria-label="How does repair rank the four video groups?"><img src="09.svg" alt="How does repair rank the four video groups?. Each row compares one annotated group with the same normal recordings. Repair uses both legs. AUROC weights folds by their normal–abnormal pairs. Average precision (AP) depends on prevalence."><details><summary>Read the caption</summary><p>Each row compares one annotated group with the same normal recordings. Repair uses both legs. AUROC weights folds by their normal–abnormal pairs. Average precision (AP) depends on prevalence.</p></details></section>
+<section id="slide-10" aria-label="The order of two recordings can reverse"><img src="10.svg" alt="The order of two recordings can reverse. The two lines follow the same normal and focal recordings. They form the first adverse reversal in fold and ID order. The focal recording ranks higher with visible input and lower after repair. This example was selected after scoring."><details><summary>Read the caption</summary><p>The two lines follow the same normal and focal recordings. They form the first adverse reversal in fold and ID order. The focal recording ranks higher with visible input and lower after repair. This example was selected after scoring.</p></details></section>
+<section id="slide-11" aria-label="Independent laboratory test on 178 participants"><img src="11.svg" alt="Independent laboratory test on 178 participants. The new test includes 128 healthy participants and 50 stroke survivors. Both-leg anatomical repair minus visible-only scoring gives −0.006 AUROC (fixed-fit 95% interval, −0.029 to 0.016). Walking speed remains a possible explanation for group differences."><details><summary>Read the caption</summary><p>The new test includes 128 healthy participants and 50 stroke survivors. Both-leg anatomical repair minus visible-only scoring gives −0.006 AUROC (fixed-fit 95% interval, −0.029 to 0.016). Walking speed remains a possible explanation for group differences.</p></details></section></main>
+<script>
+const slides = [...document.querySelectorAll('main section')];
+const jump = document.getElementById('jump');
+const previous = document.getElementById('previous');
+const next = document.getElementById('next');
+let current = 0;
+function displaySlide(index) {
+  current = Math.max(0, Math.min(slides.length - 1, index));
+  slides.forEach((slide, i) => { slide.hidden = i !== current; });
+  jump.value = String(current + 1);
+  previous.disabled = current === 0;
+  next.disabled = current === slides.length - 1;
+}
+function readHash() {
+  const target = slides.findIndex(slide => '#' + slide.id === location.hash);
+  displaySlide(Math.max(0, target));
+}
+function go(index) {
+  const target = slides[index];
+  if (target) location.hash = target.id;
+}
+jump.addEventListener('change', () => go(Number(jump.value) - 1));
+previous.addEventListener('click', () => go(current - 1));
+next.addEventListener('click', () => go(current + 1));
+document.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.target.matches('select, input, textarea')) return;
+  if (event.key === 'ArrowLeft') go(current - 1);
+  if (event.key === 'ArrowRight') go(current + 1);
+});
+window.addEventListener('hashchange', readHash);
+readHash();
+document.getElementById('navigation').hidden = false;
+</script>
+</body>
+</html>

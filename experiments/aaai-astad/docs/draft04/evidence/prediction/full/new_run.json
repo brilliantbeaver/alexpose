@@ -1,0 +1,168 @@
+{
+  "protocol": "draft04-new-encoding-completion-v1",
+  "coverage": "available",
+  "objective": "normal-source coordinate MSE",
+  "windows": 474,
+  "baseline_alpha": 1,
+  "candidate_alphas": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "multipliers": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "internal_folds": 3,
+  "policies": [
+    "U",
+    "J",
+    "A",
+    "X",
+    "M",
+    "R"
+  ],
+  "training_seeds": [
+    42,
+    1042
+  ],
+  "draws": 512,
+  "banks": {
+    "grouped": {
+      "policy": "E_leg",
+      "seed": 117,
+      "producer": "numpy_pcg64_named_stream_core_only_targets_v1",
+      "mask_count": 16,
+      "hidden_per_mask": 64,
+      "targets_per_mask": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "sha256": "bfe0ee560365af24c7519803e227d7303505b424934a38f08e8aa4803aab5343"
+    },
+    "exchanged": {
+      "policy": "X_leg",
+      "seed": 117,
+      "producer": "exchange_completed_E_leg_and_target_v1",
+      "mask_count": 16,
+      "hidden_per_mask": 64,
+      "targets_per_mask": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "sha256": "18ccded2a752b0ec946bfab31a5c37f8d987cefc4b7f1fa2821eb5d1150a5303"
+    },
+    "scattered": {
+      "policy": "U",
+      "seed": 17,
+      "producer": "historical_torch_uniform_mask",
+      "mask_count": 16,
+      "hidden_per_mask": 64,
+      "targets_per_mask": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "sha256": "6855734636e68e97528213b1fe1e5a32ce61669fc67701d2fd58d8bc5aa05cf5"
+    }
+  },
+  "accepted_sha256": "71301a90a594647191bc7a712be43a4b92ada295952269a391d6009c01422727",
+  "roles_sha256": "3cd342e9a28307b4d429e58043b898ac0975b9aaf1425feca583db9cdd90d962",
+  "producers": {
+    "aaai_gait/draft04_masks.py": "f37b4ecdabe7ba1aedb47aa05f6c8cc25f8b166fe3bbd7409c83fede13416c53",
+    "aaai_gait/draft04_detector_windows.py": "14468da2bc09f57acd75b7c094b3e8370e6d45d4f7175d17dc3cd807c677d6a9",
+    "aaai_gait/data.py": "20b4928f64c81b98fb69bbc120271f5df38df5ba83d076e1b2ee09a3b958c79d",
+    "aaai_gait/retained_prediction.py": "48f79aa645e8f67333378e01ff25524f71025c14230bb8679cd661a7884df806",
+    "aaai_gait/masking.py": "877afb3ab1859dbd9d093ac8125299ee075529fe88f644b8d6fb7a15beed74e6",
+    "aaai_gait/model.py": "6b69781fdca8e17bea56d0cfa9600459ba650d53b250d28d6ee331d71f3ae245",
+    "aaai_gait/iteration_scoring.py": "ea64f1c3a9e5caf47f2fef60fa39eefbcb3c1bd80633cfb3778bbeb693204ae0",
+    "scripts/draft04_masks_fit.py": "1936b4b21456927ff4146bee6d8e7474f7136feabf2ad64bb4d3ce2542a40703"
+  },
+  "command": [
+    "--accepted",
+    "docs/draft04/evidence/cohort/full_accepted_normal_sequences.csv",
+    "--roles",
+    "docs/draft04/evidence/detection/reviewed_normal_roles.csv",
+    "--coverage",
+    "available"
+  ],
+  "python": "3.12.13 (main, Jun 11 2026, 03:55:21) [Clang 22.1.3 ]",
+  "run_id": "1efe49eb061c780c78f9",
+  "wall_seconds": 391.5846812919481,
+  "output_hashes": {
+    "distinct_target_coverage.csv": "c27245a241d1f883024dde18d6bd1e566177aa63a96a4dcf3a57b0a8e68681bc",
+    "normal_roles.csv": "b49601901701acf5bb12747ff4527be331c0f0620158f70786bc738db63aa737",
+    "normal_source_losses.csv": "588f677f7d4efcf1cad227cac5c0f961dc00ca03063a513d61a48b1a64240b86",
+    "paired_effects.csv": "43b13dc34217db0d37b2c518807d2d237eb9cb7a1ba7ee62421e449c3242d525",
+    "paired_seed_1042.csv": "aee2410dcedf7e1dc586e0b21a0cc3240a1b489a22924609d4b07636c2a3181c",
+    "paired_seed_42.csv": "989453e25875037e1b1689560f532e32fbf2387c3ced552e86601256e3c77e56",
+    "protocol.json": "99e2d591bad48e84eafaef019ef89ef6e4e38ae04f8c8b3b474beaeabf9cf1c3",
+    "seed_1042_fold_0.joblib": "88d6a79afd4c2fe164b1dd4700739ff0fc3024f540e7b6746fc455964e9054e2",
+    "seed_1042_fold_0_candidates.csv.gz": "a6b1e123321c41ca25b1b6ca18824eaf1dafc700207d761df41423a9fd9e86ab",
+    "seed_1042_fold_1.joblib": "90e801d6eb5141186133bb9f7e106282cfa97c6af28f8b7f33557acc5c497312",
+    "seed_1042_fold_1_candidates.csv.gz": "3dcd9d2a5568fee1d75f5f0a891335c2267d7b79050cc38c35c41319eebf2e10",
+    "seed_1042_fold_2.joblib": "29928f25e055400e791a0d28ad1074a0595128d814256a91a3a225cc7cb28704",
+    "seed_1042_fold_2_candidates.csv.gz": "13a83222303de04dfd7225353a5e3ca4704d1464813dc873a313e9dda36236ce",
+    "seed_1042_fold_3.joblib": "8c51a679ba09c5605e9d5564ce8335f3006feaa66939e950314cb0bf39a923e9",
+    "seed_1042_fold_3_candidates.csv.gz": "6d958eff485c92bac140bfe261ec1d82af9c38b5fb4f06d7a4d92dca415835f7",
+    "seed_42_fold_0.joblib": "d82f994ae941651b26e102c44811fdfd56191b1a0f2708b42b4b367558ae3aee",
+    "seed_42_fold_0_candidates.csv.gz": "99bcb1629c3b96b27c52a12590b652b9f3953e02bba0af0634a90c741a086e50",
+    "seed_42_fold_1.joblib": "fa0b061cbe4a0d4882d60e19945dba561a7cf6c8a41022c9ab2dcccf32d817de",
+    "seed_42_fold_1_candidates.csv.gz": "bccee944a7da40c7481259c1b8a48544cfd5fac3d442f83e783dca21c5bd03e5",
+    "seed_42_fold_2.joblib": "d60cc6e8d646b250ae9226b27d3dadbee348d4e6995f625983b9507223066419",
+    "seed_42_fold_2_candidates.csv.gz": "1574f7708ad3177b411aeeaad9baeb0ac2b11708a65f7aca91d1a473de007e97",
+    "seed_42_fold_3.joblib": "e27898056bcc5f4820321978d542f8d43289dcc9b5a88d910bda401a06de9b50",
+    "seed_42_fold_3_candidates.csv.gz": "5607968d1637555a327d651ae82340d812e2f5f33b16b1d65e1afa9cb6089f3e"
+  },
+  "published": {
+    "new_normal_source_losses.csv": "588f677f7d4efcf1cad227cac5c0f961dc00ca03063a513d61a48b1a64240b86",
+    "new_normal_roles.csv": "b49601901701acf5bb12747ff4527be331c0f0620158f70786bc738db63aa737",
+    "new_target_coverage.csv": "c27245a241d1f883024dde18d6bd1e566177aa63a96a4dcf3a57b0a8e68681bc",
+    "new_paired_effects.csv": "43b13dc34217db0d37b2c518807d2d237eb9cb7a1ba7ee62421e449c3242d525",
+    "new_training_targets.csv": "0e1aa5f72b66f4b9696653868241f543b5a82067d16ccdeb4fe0bd3b73c5942e",
+    "new_model_selection.csv": "b661dbd4cf9b39ad1a81f5dce48fa53e4863cbea80e4d6fcbd59d368308da6b0",
+    "new_worked_prediction.csv": "10246d815fc6e695857a3398136c86d1c0668aa439c87544a5b1cf4ecf915f9f"
+  }
+}

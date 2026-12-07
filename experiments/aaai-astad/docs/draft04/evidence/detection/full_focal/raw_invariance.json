@@ -1,0 +1,103 @@
+{
+  "accepted_sha256": "2b70569f7ce2db9498d25c50ca22d80c059cd44032350b1119afc7e9f5483fc4",
+  "roles_sha256": "7328db290e0e99040ff0ccee1af42a4f3ba9ab817faefbc2e2b224d62087167b",
+  "total_scheduled_windows": 1784,
+  "maximum_windows_per_source": 1,
+  "window_selection": "evenly spaced original window order within each upload",
+  "windows": 95,
+  "sources": 95,
+  "scenarios_verified": 760,
+  "finite_raw_landmarks_perturbed": 44592,
+  "role_counts": [
+    {
+      "outer_fold": 0,
+      "role": "train",
+      "historical_sources": 16,
+      "accepted_normal_sources": 14,
+      "accepted_normal_groups": 13
+    },
+    {
+      "outer_fold": 0,
+      "role": "reference",
+      "historical_sources": 5,
+      "accepted_normal_sources": 5,
+      "accepted_normal_groups": 5
+    },
+    {
+      "outer_fold": 0,
+      "role": "test",
+      "historical_sources": 7,
+      "accepted_normal_sources": 8,
+      "accepted_normal_groups": 8
+    },
+    {
+      "outer_fold": 1,
+      "role": "train",
+      "historical_sources": 16,
+      "accepted_normal_sources": 16,
+      "accepted_normal_groups": 15
+    },
+    {
+      "outer_fold": 1,
+      "role": "reference",
+      "historical_sources": 5,
+      "accepted_normal_sources": 5,
+      "accepted_normal_groups": 5
+    },
+    {
+      "outer_fold": 1,
+      "role": "test",
+      "historical_sources": 7,
+      "accepted_normal_sources": 5,
+      "accepted_normal_groups": 5
+    },
+    {
+      "outer_fold": 2,
+      "role": "train",
+      "historical_sources": 16,
+      "accepted_normal_sources": 13,
+      "accepted_normal_groups": 13
+    },
+    {
+      "outer_fold": 2,
+      "role": "reference",
+      "historical_sources": 5,
+      "accepted_normal_sources": 5,
+      "accepted_normal_groups": 5
+    },
+    {
+      "outer_fold": 2,
+      "role": "test",
+      "historical_sources": 7,
+      "accepted_normal_sources": 10,
+      "accepted_normal_groups": 8
+    },
+    {
+      "outer_fold": 3,
+      "role": "train",
+      "historical_sources": 16,
+      "accepted_normal_sources": 15,
+      "accepted_normal_groups": 14
+    },
+    {
+      "outer_fold": 3,
+      "role": "reference",
+      "historical_sources": 5,
+      "accepted_normal_sources": 5,
+      "accepted_normal_groups": 5
+    },
+    {
+      "outer_fold": 3,
+      "role": "test",
+      "historical_sources": 7,
+      "accepted_normal_sources": 6,
+      "accepted_normal_groups": 6
+    }
+  ],
+  "checks": [
+    "identical preprocessing, retained predictor features, interpolation and descriptors",
+    "all hidden target feature tensors were NaN",
+    "related clusters share outer and inner assignments"
+  ],
+  "runtime_seconds": 17.37509016698459
+}

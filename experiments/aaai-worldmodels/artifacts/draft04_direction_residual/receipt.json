@@ -1,0 +1,42 @@
+{
+  "identity": "medwm-direction-residual-v1",
+  "training_ledger": [
+    {
+      "fold": 0,
+      "projection_rank": 51,
+      "maximum_absolute_weighted_cross_moment": 2.407239893681279e-15
+    },
+    {
+      "fold": 1,
+      "projection_rank": 49,
+      "maximum_absolute_weighted_cross_moment": 2.3942127198087748e-15
+    },
+    {
+      "fold": 2,
+      "projection_rank": 51,
+      "maximum_absolute_weighted_cross_moment": 3.2081144747160037e-15
+    },
+    {
+      "fold": 3,
+      "projection_rank": 51,
+      "maximum_absolute_weighted_cross_moment": 1.1473038145895697e-15
+    },
+    {
+      "fold": 4,
+      "projection_rank": 51,
+      "maximum_absolute_weighted_cross_moment": 2.6560402438904707e-15
+    }
+  ],
+  "primary_unsigned_errors_reproduced": true,
+  "sha256": {
+    "scripts/draft04_direction_residual.py": "ba51d0ff1dbbb0be42e8b9518a3a1512f7870626f785589661a0b086b3031667",
+    "worldmodels/draft04_direction.py": "49a9f62d6eaf0b77f08a085a491f9bebdeeec53519690740a44e4ab9b64c474f",
+    "worldmodels/v2_models.py": "07a3326f06705002429ddd66cbac444583917354603729cf5cdeffc49c711657",
+    "worldmodels/v2_runner.py": "cb8e57a3e32311b163d9938e941a31eac299c58db7b23eec4d59ce37d4a029fb",
+    "artifacts/draft04_forecast/result_manifest.json": "393eda0ab98231e5ff1b4392ef64f108564fef3b6977afd34c2c3e3f0d89d712",
+    "artifacts/draft04_direction_residual/protocol.md": "944cea86bb2e1e47bce8163d6ad04f21d48bb2e69b6894f1cec6a67ba438482b",
+    "artifacts/draft04_direction_residual/recording_errors.csv": "22571d7b19a98eff5d4e8f9572a4bd512e3abbf43cf18cd6cfa4f31c0af1557f",
+    "artifacts/draft04_direction_residual/paired_contrasts.csv": "01768b82ee40d1e22642496b973606ec7ecbeb4ac700a84f5f95e284973fff48",
+    "tests/test_draft04_direction_residual.py": "ba503986cb4a69aa01d9096072c5314431b91410f912d24a1a2a54e891937559"
+  }
+}

@@ -111,8 +111,8 @@ def paper(evidence,frame,audit,args):
       'method':'The workflow separates model fitting from held-out scoring. Both forecasts are compared with exactly the same observed future. The anomaly score becomes available only after that future is observed.',
       'anomaly_scores':'Ranking across 91 source videos (29 normal and 62 abnormal) depends on the reference. Bars show conditional 95% source intervals. The asterisk marks a post hoc diagnostic that assigns higher scores to less movement. It is not a validated clinical score.',
       'source_errors':'The 91 source videos comprise 29 normal and 62 abnormal sources. Axes show squared body-relative coordinates, normalized by prefix torso scale and multiplied by 1,000. Points below the equal-error line benefit from forecasting. Normal sources often have larger errors on both axes, explaining the direction of raw-error ranking.'}
-    md=['# '+title,args.author,args.affiliation,'## Abstract',abstract]
-    tex=[r'\documentclass[letterpaper]{article}',r'\usepackage[preprint]{aaai2027}',r'\usepackage[hyphens]{url}',r'\usepackage{graphicx}',r'\usepackage{natbib}',r'\usepackage{caption}',r'\usepackage{booktabs}',r'\usepackage{amsmath}',r'\frenchspacing',r'\urlstyle{rm}',r'\def\UrlFont{\rm}',r'\setcounter{secnumdepth}{0}','\\title{'+base.esc(title)+'}','\\author{'+base.esc(args.author)+'}','\\affiliations{'+base.esc(args.affiliation)+'}',r'\begin{document}',r'\maketitle',r'\begin{abstract}',prose(abstract),r'\end{abstract}']
+    md=['# '+title,args.author,*args.affiliation.splitlines(),'## Abstract',abstract]
+    tex=[r'\documentclass[letterpaper]{article}',r'\usepackage[preprint]{aaai2027}',r'\usepackage[hyphens]{url}',r'\usepackage{graphicx}',r'\usepackage{natbib}',r'\usepackage{caption}',r'\usepackage{booktabs}',r'\usepackage{amsmath}',r'\pdfinfo{/TemplateVersion (2027.2)}',r'\frenchspacing',r'\urlstyle{rm}',r'\def\UrlFont{\rm}',r'\setcounter{secnumdepth}{0}','\\title{'+base.esc(title)+'}','\\author{'+base.tex_byline(args.author)+'}','\\affiliations{'+base.tex_byline(args.affiliation)+'}',r'\begin{document}',r'\maketitle',r'\begin{abstract}',prose(abstract),r'\end{abstract}']
     for heading,paragraphs in sections:
         md.extend(['## '+heading,paragraphs]);tex.extend(['\\section{'+heading+'}',prose(paragraphs)])
         if heading=='Introduction':
@@ -159,10 +159,12 @@ def paper(evidence,frame,audit,args):
 
 
 def main():
-    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--compile',action='store_true');parser.add_argument('--render',action='store_true');parser.add_argument('--pdftex',default='/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex');parser.add_argument('--render-python',default='/tmp/medwm-docs-env/bin/python');parser.add_argument('--author',default='Author details pending confirmation');parser.add_argument('--affiliation',default='Affiliation pending confirmation')
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--compile',action='store_true');parser.add_argument('--render',action='store_true');parser.add_argument('--pdftex',default='/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex');parser.add_argument('--render-python',default='/tmp/medwm-docs-env/bin/python');parser.add_argument('--author',default=base.DEFAULT_AUTHOR);parser.add_argument('--affiliation',default=base.DEFAULT_AFFILIATION)
     args=parser.parse_args();OUT.mkdir(parents=True,exist_ok=True);evidence=base.load_evidence()
     for name in ['aaai2027.sty','aaai2027.bst','author_kit_provenance.json']:shutil.copy2(PROJECT/'docs/draft01'/name,OUT/name)
-    frame,audit=score_audit();figures(frame,evidence[0],audit);paper(evidence,frame,audit,args);record=base.compile_and_render(args)
+    frame,audit=score_audit();figures(frame,evidence[0],audit);paper(evidence,frame,audit,args)
+    base.export_print_figures(OUT)
+    record=base.compile_and_render(args)
     record['draft03_generator_sha256']=base.digest(__file__);record['helper_generator_sha256']=base.digest(PROJECT/'scripts/build_restart_manuscript.py');record['prose_source_sha256']=base.digest(OUT/'manuscript_source.md');base.write_json(OUT/'build_record.json',record)
     print(json.dumps({'output':str(OUT),'audit':audit['excess_minus_low_motion'],'within':audit['within_fold_excess_minus_low_motion'],'pdf_checks':record.get('pdf_checks')}))
 

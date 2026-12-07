@@ -1,0 +1,35 @@
+{
+  "frozen_utc": "2026-11-20T09:58:02.230142+00:00",
+  "keep_list_sha256": "e7696717711b13d51bb51cf602ba3595d2f6dc6b91d66b3bc92a881755673535",
+  "design": {
+    "accepted_sha256": "526927ad9612467bf0f6c168910ed9dd8846f6da710db039dfc2c7cf2ed71b9c",
+    "original_schedule_sha256": "44042ad29bf5604b1aed1450dcbb2b4f6e3ce7d632ff890449a6b54c1335e022",
+    "role_sha256": "7328db290e0e99040ff0ccee1af42a4f3ba9ab817faefbc2e2b224d62087167b",
+    "normal_model_contract_sha256": "4156d62a1e992b504c37b86fc74394213d4ea5aa5e25324febd7f9dd6aff54ee",
+    "checked_fitting_uploads_losing_windows": 0,
+    "total": 5892,
+    "kept": 5502,
+    "affected_sources": [
+      "0CdEPm-VYwA",
+      "IV_IsstW-gA",
+      "N9tJ7I4ls6I",
+      "R8LRCiTvUz8",
+      "SxlhJQ4_PMY",
+      "TgkxrrhnvlM",
+      "VDv7QEcoRGg",
+      "VrgGp38yJhg",
+      "hziyFfJTrQo",
+      "jzJIpY6vRLo",
+      "pu5Vwf1CBO0",
+      "uV6dPE2sz7k",
+      "v1SoZ_S31pk",
+      "vCn1WRR_U3E",
+      "vawElqwgo_k",
+      "vfJBx50YcDw",
+      "wRntYsztIEY"
+    ],
+    "code_sha256": "494553fce63c4d9763f83e4573695699ce05bbb5725d263f87a61cbcab39897a",
+    "support_code_sha256": "1e1178fe3427aa4308c80a6b3a746c27c0b4d563179bf12bef5f7215872ca855",
+    "rule": "Per upload, order by start_seconds,sequence_id,start_sample. Retain earliest [start,start+32/15) then any next start >= prior kept end with tolerance 1e-7 seconds. Simultaneously remove later overlapping windows."
+  }
+}

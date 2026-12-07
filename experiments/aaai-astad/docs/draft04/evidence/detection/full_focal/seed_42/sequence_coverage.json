@@ -1,0 +1,649 @@
+{
+  "identity": "b0d1e456abb5e22934ef",
+  "seed": 42,
+  "endpoints": [
+    {
+      "endpoint": "focal",
+      "census": [
+        {
+          "stage": "observable_or_fallback_before_support",
+          "windows": 1784,
+          "source_sequence_pairs": 570,
+          "uploads": 95,
+          "recordings": 94,
+          "resampling_groups": 80
+        },
+        {
+          "stage": "common_support_combining_confirmed_duplicate_uploads",
+          "windows": 1784,
+          "source_sequence_pairs": 570,
+          "uploads": 95,
+          "recordings": 94,
+          "resampling_groups": 80
+        },
+        {
+          "stage": "canonical_upload_per_recording",
+          "windows": 1773,
+          "source_sequence_pairs": 562,
+          "uploads": 94,
+          "recordings": 94,
+          "resampling_groups": 80
+        }
+      ],
+      "by_class": {
+        "normal": [
+          {
+            "stage": "common_support",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          }
+        ],
+        "abnormal": [
+          {
+            "stage": "common_support",
+            "windows": 1310,
+            "source_sequence_pairs": 341,
+            "uploads": 66,
+            "recordings": 65,
+            "resampling_groups": 53
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 1299,
+            "source_sequence_pairs": 333,
+            "uploads": 65,
+            "recordings": 65,
+            "resampling_groups": 53
+          }
+        ]
+      },
+      "excluded_copy_uploads": [
+        "t1IkEAkBSz4"
+      ],
+      "canonical_metrics": {
+        "both_A": {
+          "auroc": 0.5033112582781457,
+          "average_precision": 0.7120047545421371
+        },
+        "both_X": {
+          "auroc": 0.5011037527593819,
+          "average_precision": 0.70643368583078
+        },
+        "clean": {
+          "auroc": 0.5673289183222958,
+          "average_precision": 0.7533821236862817
+        },
+        "interpolation": {
+          "auroc": 0.5099337748344371,
+          "average_precision": 0.7177899299390962
+        },
+        "own_A": {
+          "auroc": 0.4966887417218543,
+          "average_precision": 0.6973730487638861
+        },
+        "view_missingness": {
+          "auroc": 0.34216335540838855,
+          "average_precision": 0.6514298445712898
+        },
+        "visible": {
+          "auroc": 0.5298013245033113,
+          "average_precision": 0.7259646910143456
+        }
+      },
+      "canonical_paired_ranking": {
+        "endpoint": "focal",
+        "comparator": "visible",
+        "metric": "score",
+        "difference": -0.026490066225165587,
+        "lower": -0.13024607656451534,
+        "upper": 0.05811278567718475
+      }
+    },
+    {
+      "endpoint": "broad",
+      "census": [
+        {
+          "stage": "observable_or_fallback_before_support",
+          "windows": 1784,
+          "source_sequence_pairs": 570,
+          "uploads": 95,
+          "recordings": 94,
+          "resampling_groups": 80
+        },
+        {
+          "stage": "common_support_combining_confirmed_duplicate_uploads",
+          "windows": 1784,
+          "source_sequence_pairs": 570,
+          "uploads": 95,
+          "recordings": 94,
+          "resampling_groups": 80
+        },
+        {
+          "stage": "canonical_upload_per_recording",
+          "windows": 1773,
+          "source_sequence_pairs": 562,
+          "uploads": 94,
+          "recordings": 94,
+          "resampling_groups": 80
+        }
+      ],
+      "by_class": {
+        "normal": [
+          {
+            "stage": "common_support",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          }
+        ],
+        "abnormal": [
+          {
+            "stage": "common_support",
+            "windows": 1310,
+            "source_sequence_pairs": 341,
+            "uploads": 66,
+            "recordings": 65,
+            "resampling_groups": 53
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 1299,
+            "source_sequence_pairs": 333,
+            "uploads": 65,
+            "recordings": 65,
+            "resampling_groups": 53
+          }
+        ]
+      },
+      "excluded_copy_uploads": [
+        "t1IkEAkBSz4"
+      ],
+      "canonical_metrics": {
+        "both_A": {
+          "auroc": 0.5033112582781457,
+          "average_precision": 0.7120047545421371
+        },
+        "both_X": {
+          "auroc": 0.5011037527593819,
+          "average_precision": 0.70643368583078
+        },
+        "clean": {
+          "auroc": 0.5673289183222958,
+          "average_precision": 0.7533821236862817
+        },
+        "interpolation": {
+          "auroc": 0.5099337748344371,
+          "average_precision": 0.7177899299390962
+        },
+        "own_A": {
+          "auroc": 0.4966887417218543,
+          "average_precision": 0.6973730487638861
+        },
+        "view_missingness": {
+          "auroc": 0.34216335540838855,
+          "average_precision": 0.6514298445712898
+        },
+        "visible": {
+          "auroc": 0.5298013245033113,
+          "average_precision": 0.7259646910143456
+        }
+      },
+      "canonical_paired_ranking": {
+        "endpoint": "broad",
+        "comparator": "visible",
+        "metric": "score",
+        "difference": -0.026490066225165587,
+        "lower": -0.13024607656451534,
+        "upper": 0.05811278567718475
+      }
+    },
+    {
+      "endpoint": "parkinsons",
+      "census": [
+        {
+          "stage": "observable_or_fallback_before_support",
+          "windows": 636,
+          "source_sequence_pairs": 272,
+          "uploads": 40,
+          "recordings": 39,
+          "resampling_groups": 37
+        },
+        {
+          "stage": "common_support_combining_confirmed_duplicate_uploads",
+          "windows": 636,
+          "source_sequence_pairs": 272,
+          "uploads": 40,
+          "recordings": 39,
+          "resampling_groups": 37
+        },
+        {
+          "stage": "canonical_upload_per_recording",
+          "windows": 625,
+          "source_sequence_pairs": 264,
+          "uploads": 39,
+          "recordings": 39,
+          "resampling_groups": 37
+        }
+      ],
+      "by_class": {
+        "normal": [
+          {
+            "stage": "common_support",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          }
+        ],
+        "abnormal": [
+          {
+            "stage": "common_support",
+            "windows": 162,
+            "source_sequence_pairs": 43,
+            "uploads": 11,
+            "recordings": 10,
+            "resampling_groups": 10
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 151,
+            "source_sequence_pairs": 35,
+            "uploads": 10,
+            "recordings": 10,
+            "resampling_groups": 10
+          }
+        ]
+      },
+      "excluded_copy_uploads": [
+        "t1IkEAkBSz4"
+      ],
+      "canonical_metrics": {
+        "both_A": {
+          "auroc": 0.5,
+          "average_precision": 0.3576388888888889
+        },
+        "both_X": {
+          "auroc": 0.4861111111111111,
+          "average_precision": 0.34375
+        },
+        "clean": {
+          "auroc": 0.4583333333333333,
+          "average_precision": 0.39742965367965366
+        },
+        "interpolation": {
+          "auroc": 0.4166666666666667,
+          "average_precision": 0.31081349206349207
+        },
+        "own_A": {
+          "auroc": 0.48611111111111116,
+          "average_precision": 0.3541666666666667
+        },
+        "view_missingness": {
+          "auroc": 0.4444444444444444,
+          "average_precision": 0.34879426129426133
+        },
+        "visible": {
+          "auroc": 0.4444444444444445,
+          "average_precision": 0.32944023569023567
+        }
+      },
+      "canonical_paired_ranking": {
+        "endpoint": "parkinsons",
+        "comparator": "visible",
+        "metric": "score",
+        "difference": 0.055555555555555525,
+        "lower": -0.08689236111111112,
+        "upper": 0.20138888888888887
+      }
+    },
+    {
+      "endpoint": "stroke",
+      "census": [
+        {
+          "stage": "observable_or_fallback_before_support",
+          "windows": 942,
+          "source_sequence_pairs": 293,
+          "uploads": 46,
+          "recordings": 46,
+          "resampling_groups": 44
+        },
+        {
+          "stage": "common_support_combining_confirmed_duplicate_uploads",
+          "windows": 942,
+          "source_sequence_pairs": 293,
+          "uploads": 46,
+          "recordings": 46,
+          "resampling_groups": 44
+        },
+        {
+          "stage": "canonical_upload_per_recording",
+          "windows": 942,
+          "source_sequence_pairs": 293,
+          "uploads": 46,
+          "recordings": 46,
+          "resampling_groups": 44
+        }
+      ],
+      "by_class": {
+        "normal": [
+          {
+            "stage": "common_support",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          }
+        ],
+        "abnormal": [
+          {
+            "stage": "common_support",
+            "windows": 468,
+            "source_sequence_pairs": 64,
+            "uploads": 17,
+            "recordings": 17,
+            "resampling_groups": 17
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 468,
+            "source_sequence_pairs": 64,
+            "uploads": 17,
+            "recordings": 17,
+            "resampling_groups": 17
+          }
+        ]
+      },
+      "excluded_copy_uploads": [],
+      "canonical_metrics": {
+        "both_A": {
+          "auroc": 0.5245901639344263,
+          "average_precision": 0.5290088383838384
+        },
+        "both_X": {
+          "auroc": 0.5,
+          "average_precision": 0.5142676767676767
+        },
+        "clean": {
+          "auroc": 0.6147540983606558,
+          "average_precision": 0.5837400793650793
+        },
+        "interpolation": {
+          "auroc": 0.5573770491803278,
+          "average_precision": 0.5289930555555555
+        },
+        "own_A": {
+          "auroc": 0.5081967213114754,
+          "average_precision": 0.4864583333333333
+        },
+        "view_missingness": {
+          "auroc": 0.4344262295081967,
+          "average_precision": 0.48015203546453544
+        },
+        "visible": {
+          "auroc": 0.5901639344262295,
+          "average_precision": 0.5392798520923521
+        }
+      },
+      "canonical_paired_ranking": {
+        "endpoint": "stroke",
+        "comparator": "visible",
+        "metric": "score",
+        "difference": -0.06557377049180324,
+        "lower": -0.1885245901639344,
+        "upper": 0.051946721311475236
+      }
+    },
+    {
+      "endpoint": "cerebral palsy",
+      "census": [
+        {
+          "stage": "observable_or_fallback_before_support",
+          "windows": 724,
+          "source_sequence_pairs": 285,
+          "uploads": 39,
+          "recordings": 39,
+          "resampling_groups": 37
+        },
+        {
+          "stage": "common_support_combining_confirmed_duplicate_uploads",
+          "windows": 724,
+          "source_sequence_pairs": 285,
+          "uploads": 39,
+          "recordings": 39,
+          "resampling_groups": 37
+        },
+        {
+          "stage": "canonical_upload_per_recording",
+          "windows": 724,
+          "source_sequence_pairs": 285,
+          "uploads": 39,
+          "recordings": 39,
+          "resampling_groups": 37
+        }
+      ],
+      "by_class": {
+        "normal": [
+          {
+            "stage": "common_support",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          }
+        ],
+        "abnormal": [
+          {
+            "stage": "common_support",
+            "windows": 250,
+            "source_sequence_pairs": 56,
+            "uploads": 10,
+            "recordings": 10,
+            "resampling_groups": 10
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 250,
+            "source_sequence_pairs": 56,
+            "uploads": 10,
+            "recordings": 10,
+            "resampling_groups": 10
+          }
+        ]
+      },
+      "excluded_copy_uploads": [],
+      "canonical_metrics": {
+        "both_A": {
+          "auroc": 0.375,
+          "average_precision": 0.3481240981240981
+        },
+        "both_X": {
+          "auroc": 0.375,
+          "average_precision": 0.3481240981240981
+        },
+        "clean": {
+          "auroc": 0.5277777777777778,
+          "average_precision": 0.45347222222222217
+        },
+        "interpolation": {
+          "auroc": 0.40277777777777773,
+          "average_precision": 0.37034632034632037
+        },
+        "own_A": {
+          "auroc": 0.375,
+          "average_precision": 0.3481240981240981
+        },
+        "view_missingness": {
+          "auroc": 0.3194444444444444,
+          "average_precision": 0.30526695526695524
+        },
+        "visible": {
+          "auroc": 0.38888888888888884,
+          "average_precision": 0.3765873015873016
+        }
+      },
+      "canonical_paired_ranking": {
+        "endpoint": "cerebral palsy",
+        "comparator": "visible",
+        "metric": "score",
+        "difference": -0.01388888888888884,
+        "lower": -0.1388888888888889,
+        "upper": 0.11111111111111113
+      }
+    },
+    {
+      "endpoint": "myopathic",
+      "census": [
+        {
+          "stage": "observable_or_fallback_before_support",
+          "windows": 904,
+          "source_sequence_pairs": 407,
+          "uploads": 57,
+          "recordings": 57,
+          "resampling_groups": 46
+        },
+        {
+          "stage": "common_support_combining_confirmed_duplicate_uploads",
+          "windows": 904,
+          "source_sequence_pairs": 407,
+          "uploads": 57,
+          "recordings": 57,
+          "resampling_groups": 46
+        },
+        {
+          "stage": "canonical_upload_per_recording",
+          "windows": 904,
+          "source_sequence_pairs": 407,
+          "uploads": 57,
+          "recordings": 57,
+          "resampling_groups": 46
+        }
+      ],
+      "by_class": {
+        "normal": [
+          {
+            "stage": "common_support",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 474,
+            "source_sequence_pairs": 229,
+            "uploads": 29,
+            "recordings": 29,
+            "resampling_groups": 27
+          }
+        ],
+        "abnormal": [
+          {
+            "stage": "common_support",
+            "windows": 430,
+            "source_sequence_pairs": 178,
+            "uploads": 28,
+            "recordings": 28,
+            "resampling_groups": 19
+          },
+          {
+            "stage": "canonical_upload",
+            "windows": 430,
+            "source_sequence_pairs": 178,
+            "uploads": 28,
+            "recordings": 28,
+            "resampling_groups": 19
+          }
+        ]
+      },
+      "excluded_copy_uploads": [],
+      "canonical_metrics": {
+        "both_A": {
+          "auroc": 0.5401069518716578,
+          "average_precision": 0.5149938727582959
+        },
+        "both_X": {
+          "auroc": 0.5561497326203209,
+          "average_precision": 0.5218036370680601
+        },
+        "clean": {
+          "auroc": 0.5935828877005348,
+          "average_precision": 0.6003339295194499
+        },
+        "interpolation": {
+          "auroc": 0.5561497326203209,
+          "average_precision": 0.5732530201280202
+        },
+        "own_A": {
+          "auroc": 0.5401069518716578,
+          "average_precision": 0.5159877400021631
+        },
+        "view_missingness": {
+          "auroc": 0.25133689839572193,
+          "average_precision": 0.399494616745748
+        },
+        "visible": {
+          "auroc": 0.5775401069518717,
+          "average_precision": 0.579453247701268
+        }
+      },
+      "canonical_paired_ranking": {
+        "endpoint": "myopathic",
+        "comparator": "visible",
+        "metric": "score",
+        "difference": -0.03743315508021394,
+        "lower": -0.18663801884390122,
+        "upper": 0.05653367930244198
+      }
+    }
+  ],
+  "interpretation": "Unique upload/sequence identifiers with scheduled windows among common-support recording IDs. The primary combines known overlapping compilations. Their source-sequence counts remain distinct; the number of unique underlying walks is unknown. Canonical sensitivity retains the first alphabetical available upload per known recording copy group."
+}

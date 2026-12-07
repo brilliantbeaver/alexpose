@@ -32,7 +32,7 @@ comes were exposed, so the new cross-fitting study is ex-
 ploratory.
 For prefix features zi and latest observed articulation ai,j,
 each output is
-ˆ︁yi,h,j = ai,j + β(z⊤
+byi,h,j = ai,j + β(z⊤
 i wh,j + bh,j).
 (1)
 The primary model fixes β = 1; secondary shrinkage is
@@ -82,19 +82,11 @@ Shrunk bilateral
 Table 2: Normal-source mean squared error, multiplied by
 1,000, over the nominal 0.8-second future. The shrunk bilat-
 eral arm is secondary. Intervals condition on fixed fits.
-0
-25
-50
-Reference MSE minus forecast MSE (×10³)
-Persistence
-Own history
-Shifted history
-Static posture
-Persistence*
-*Secondary shrunk bilateral forecast; others use primary bilateral.
 Figure 2: Paired normal-source error differences. Positive
-values favor the forecast. Conditional 95% source intervals
-do not include retraining or patient-population uncertainty.
+values favor the forecast. The asterisk marks the secondary
+shrunk bilateral forecast. All other comparisons use the pri-
+mary bilateral forecast. Conditional 95% source intervals do
+not include retraining or patient-population uncertainty.
 inner normal-source outcomes; no model or score was pro-
 moted based on outer abnormal labels. Appendix tables re-
 tain every arm, both horizons, and all paired comparisons.
@@ -116,9 +108,3 @@ observation contract. Correctly timed bilateral context also
 outperforms its matched shifted control. However, the small
 uncertain gain over own history and the stronger current-
 posture-conditioned predictor prevent a broader claim of bi-
-lateral temporal superiority. The static-context model learns
-horizon-specific transitions from the current state; its per-
-formance is a useful positive reference, not evidence that
-the output is motionless. These findings favor testing a com-
-pact current-state transition model before increasing tempo-
-ral complexity.

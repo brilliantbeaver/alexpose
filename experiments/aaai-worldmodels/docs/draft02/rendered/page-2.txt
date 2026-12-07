@@ -1,15 +1,3 @@
-Public gait video
-Extract 2D pose
-Normal sources
-Fit a forecast
-Held-out video
-Predict 0.8 s
-Observed future
-Score both models
-Forecasting and anomaly ranking answer different questions.
-Forecast error measures disagreement with the learned prediction.
-Persistence error measures movement away from the last observed pose.
-Excess error = forecast error minus persistence error. Larger values mean less forecast benefit.
 Figure 1: The workflow separates model fitting from held-out scoring. Both forecasts are compared with exactly the same
 observed future. The anomaly score becomes available only after that future is observed.
 Annotation
@@ -80,8 +68,8 @@ pose. Its output can change over time. Persistence instead
 holds the latest pose fixed. Damped velocity and declared
 shrinkage variants provide additional references.
 Let a be the latest observed coordinate, y its observed
-future, and ˆ︁y the learned prediction. Actual displacement
-is d = y −a and predicted displacement is u = ˆ︁y −a.
+future, and by the learned prediction. Actual displacement
+is d = y −a and predicted displacement is u = by −a.
 Excess squared error is (d −u)2 −d2 = u2 −2du. The
 identity also holds after averaging with the same observed-
 coordinate support and hierarchical weights. Excess error

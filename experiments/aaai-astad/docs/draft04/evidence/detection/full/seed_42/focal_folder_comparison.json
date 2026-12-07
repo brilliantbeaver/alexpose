@@ -1,0 +1,750 @@
+{
+  "focal_folder_identity": "b0d1e456abb5e22934ef",
+  "final_catalog_identity": "d5a081910531d2d88f46",
+  "focal_scores_sha256": "b270f8f2146d7059e24e1f08930bf1ad6bc8df58042a3c476522f9a1e32e2f66",
+  "catalog_scores_sha256": "97b986d0f9fd7fa4200f00bae26b7764d08a2cf2a46885ad12db616f262f5ee2",
+  "aggregation": "The final paper uses the same final catalog source scores for every endpoint. The earlier intake restricts sequences by folder.",
+  "multi_folder_source": "wRntYsztIEY",
+  "focal_source_sequences": [
+    "cljar878f00c03n6ly2v2ay88",
+    "cljar9bqo00c43n6l2u5zmlru",
+    "cljar9t8o00c83n6ltculhoct",
+    "cljarar9t00cc3n6lqhi9udoc",
+    "cljarbn1y00cg3n6l1u4i0d5l",
+    "cljarcfa700ck3n6lfww83ig1",
+    "cljarcy3g00co3n6lzsn1x034",
+    "cljardvzg00cs3n6loetskba6"
+  ],
+  "catalog_source_sequences": [
+    "cljar878f00c03n6ly2v2ay88",
+    "cljar9bqo00c43n6l2u5zmlru",
+    "cljar9t8o00c83n6ltculhoct",
+    "cljarar9t00cc3n6lqhi9udoc",
+    "cljarbn1y00cg3n6l1u4i0d5l",
+    "cljarcfa700ck3n6lfww83ig1",
+    "cljarcy3g00co3n6lzsn1x034",
+    "cljardvzg00cs3n6loetskba6",
+    "cll9xelef001i3o6lz3xa6hw6",
+    "cll9xf4z7001m3o6l1kaimbdt",
+    "cll9xfkzk001q3o6lfnqnzvtc",
+    "cll9xwz5r001u3o6lp3khnj7q",
+    "cll9xxd7l001y3o6l53bs9rox",
+    "cll9xxn1300223o6ld7rnxtls",
+    "cll9xy2d900263o6llvx82ob0",
+    "cll9xyhl400293o6l0ais7ans"
+  ],
+  "extra_catalog_sequences": [
+    "cll9xelef001i3o6lz3xa6hw6",
+    "cll9xf4z7001m3o6l1kaimbdt",
+    "cll9xfkzk001q3o6lfnqnzvtc",
+    "cll9xwz5r001u3o6lp3khnj7q",
+    "cll9xxd7l001y3o6l53bs9rox",
+    "cll9xxn1300223o6ld7rnxtls",
+    "cll9xy2d900263o6llvx82ob0",
+    "cll9xyhl400293o6l0ais7ans"
+  ],
+  "changed_recording_ids": [
+    "recording:wRntYsztIEY"
+  ],
+  "changed_leg_scores": [
+    {
+      "recording_id": "recording:wRntYsztIEY",
+      "method": "both_A",
+      "challenge": "leg",
+      "score_focal": 1.3333350919262057,
+      "score_broad": 1.3254328113604443
+    },
+    {
+      "recording_id": "recording:wRntYsztIEY",
+      "method": "both_X",
+      "challenge": "leg",
+      "score_focal": 1.356684751713081,
+      "score_broad": 1.3490273244051616
+    },
+    {
+      "recording_id": "recording:wRntYsztIEY",
+      "method": "clean",
+      "challenge": "leg",
+      "score_focal": 1.2022913926658938,
+      "score_broad": 1.195346592034191
+    },
+    {
+      "recording_id": "recording:wRntYsztIEY",
+      "method": "interpolation",
+      "challenge": "leg",
+      "score_focal": 1.38977907905896,
+      "score_broad": 1.351349748421535
+    },
+    {
+      "recording_id": "recording:wRntYsztIEY",
+      "method": "own_A",
+      "challenge": "leg",
+      "score_focal": 1.422243733992457,
+      "score_broad": 1.4055485775017087
+    },
+    {
+      "recording_id": "recording:wRntYsztIEY",
+      "method": "view_missingness",
+      "challenge": "leg",
+      "score_focal": 1.3387779083401237,
+      "score_broad": 1.3202931110124116
+    },
+    {
+      "recording_id": "recording:wRntYsztIEY",
+      "method": "visible",
+      "challenge": "leg",
+      "score_focal": 1.2223602735454704,
+      "score_broad": 1.231853185229172
+    }
+  ],
+  "focal_folder_result": {
+    "abnormal": 65,
+    "admitted": 94,
+    "challenge": "leg",
+    "endpoint": "focal",
+    "folds": [
+      {
+        "abnormal": 13,
+        "auroc": 0.6346153846153846,
+        "average_precision": 0.7464994972347914,
+        "fold": 0,
+        "method": "both_A",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.625,
+        "average_precision": 0.7425547240592489,
+        "fold": 0,
+        "method": "both_X",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.7788461538461539,
+        "average_precision": 0.8749944499944498,
+        "fold": 0,
+        "method": "clean",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.6538461538461539,
+        "average_precision": 0.7837199690706478,
+        "fold": 0,
+        "method": "interpolation",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.6057692307692307,
+        "average_precision": 0.6958514273559523,
+        "fold": 0,
+        "method": "own_A",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.36538461538461536,
+        "average_precision": 0.5923989039195041,
+        "fold": 0,
+        "method": "view_missingness",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.6442307692307693,
+        "average_precision": 0.7818086325439266,
+        "fold": 0,
+        "method": "visible",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6347826086956522,
+        "average_precision": 0.865258247503883,
+        "fold": 1,
+        "method": "both_A",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6347826086956522,
+        "average_precision": 0.865258247503883,
+        "fold": 1,
+        "method": "both_X",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6956521739130435,
+        "average_precision": 0.8792812009517254,
+        "fold": 1,
+        "method": "clean",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6434782608695652,
+        "average_precision": 0.8669446263523967,
+        "fold": 1,
+        "method": "interpolation",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6434782608695652,
+        "average_precision": 0.8797510011270714,
+        "fold": 1,
+        "method": "own_A",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.12173913043478261,
+        "average_precision": 0.6857442342669888,
+        "fold": 1,
+        "method": "view_missingness",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6782608695652174,
+        "average_precision": 0.8756464050773514,
+        "fold": 1,
+        "method": "visible",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.42,
+        "average_precision": 0.5602968399936363,
+        "fold": 2,
+        "method": "both_A",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.41333333333333333,
+        "average_precision": 0.546054415751212,
+        "fold": 2,
+        "method": "both_X",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.41333333333333333,
+        "average_precision": 0.5478137500041524,
+        "fold": 2,
+        "method": "clean",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.4266666666666667,
+        "average_precision": 0.55391877361557,
+        "fold": 2,
+        "method": "interpolation",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.41333333333333333,
+        "average_precision": 0.5471244513800713,
+        "fold": 2,
+        "method": "own_A",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.41333333333333333,
+        "average_precision": 0.5544443591411554,
+        "fold": 2,
+        "method": "view_missingness",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.43333333333333335,
+        "average_precision": 0.5557498659265385,
+        "fold": 2,
+        "method": "visible",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.30952380952380953,
+        "average_precision": 0.6759644334362378,
+        "fold": 3,
+        "method": "both_A",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.32142857142857145,
+        "average_precision": 0.6718673560087758,
+        "fold": 3,
+        "method": "both_X",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.40476190476190477,
+        "average_precision": 0.7114390937947992,
+        "fold": 3,
+        "method": "clean",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.30952380952380953,
+        "average_precision": 0.6678991020405217,
+        "fold": 3,
+        "method": "interpolation",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.30952380952380953,
+        "average_precision": 0.6667653151924491,
+        "fold": 3,
+        "method": "own_A",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.4880952380952381,
+        "average_precision": 0.7731318809575112,
+        "fold": 3,
+        "method": "view_missingness",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.36904761904761907,
+        "average_precision": 0.6919766118323172,
+        "fold": 3,
+        "method": "visible",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      }
+    ],
+    "metrics": {
+      "both_A": {
+        "auroc": 0.5033112582781457,
+        "average_precision": 0.7120047545421371
+      },
+      "both_X": {
+        "auroc": 0.5011037527593819,
+        "average_precision": 0.70643368583078
+      },
+      "clean": {
+        "auroc": 0.5673289183222958,
+        "average_precision": 0.7533821236862817
+      },
+      "interpolation": {
+        "auroc": 0.512141280353201,
+        "average_precision": 0.718120617769784
+      },
+      "own_A": {
+        "auroc": 0.4966887417218543,
+        "average_precision": 0.6973730487638861
+      },
+      "view_missingness": {
+        "auroc": 0.34216335540838855,
+        "average_precision": 0.6514298445712898
+      },
+      "visible": {
+        "auroc": 0.5320088300220751,
+        "average_precision": 0.7262953788450334
+      }
+    },
+    "normals": 29,
+    "prevalence": 0.6914893617021277,
+    "score": "score",
+    "status": "complete",
+    "stratum": "all",
+    "supported_folds": 4,
+    "total_with_scores": 94
+  },
+  "catalog_focal_result": {
+    "abnormal": 65,
+    "admitted": 94,
+    "challenge": "leg",
+    "endpoint": "focal",
+    "folds": [
+      {
+        "abnormal": 13,
+        "auroc": 0.6346153846153846,
+        "average_precision": 0.7464994972347914,
+        "fold": 0,
+        "method": "both_A",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.625,
+        "average_precision": 0.7425547240592489,
+        "fold": 0,
+        "method": "both_X",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.7788461538461539,
+        "average_precision": 0.8749944499944498,
+        "fold": 0,
+        "method": "clean",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.6538461538461539,
+        "average_precision": 0.7837199690706478,
+        "fold": 0,
+        "method": "interpolation",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.6057692307692307,
+        "average_precision": 0.6958514273559523,
+        "fold": 0,
+        "method": "own_A",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.36538461538461536,
+        "average_precision": 0.5923989039195041,
+        "fold": 0,
+        "method": "view_missingness",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 13,
+        "auroc": 0.6442307692307693,
+        "average_precision": 0.7818086325439266,
+        "fold": 0,
+        "method": "visible",
+        "normal": 8,
+        "pairs": 104,
+        "prevalence": 0.6190476190476191
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6347826086956522,
+        "average_precision": 0.865258247503883,
+        "fold": 1,
+        "method": "both_A",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6347826086956522,
+        "average_precision": 0.865258247503883,
+        "fold": 1,
+        "method": "both_X",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6956521739130435,
+        "average_precision": 0.8792812009517254,
+        "fold": 1,
+        "method": "clean",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6434782608695652,
+        "average_precision": 0.8669446263523967,
+        "fold": 1,
+        "method": "interpolation",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6434782608695652,
+        "average_precision": 0.8797510011270714,
+        "fold": 1,
+        "method": "own_A",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.12173913043478261,
+        "average_precision": 0.6857442342669888,
+        "fold": 1,
+        "method": "view_missingness",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 23,
+        "auroc": 0.6782608695652174,
+        "average_precision": 0.8756464050773514,
+        "fold": 1,
+        "method": "visible",
+        "normal": 5,
+        "pairs": 115,
+        "prevalence": 0.8214285714285714
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.42,
+        "average_precision": 0.5602968399936363,
+        "fold": 2,
+        "method": "both_A",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.41333333333333333,
+        "average_precision": 0.546054415751212,
+        "fold": 2,
+        "method": "both_X",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.41333333333333333,
+        "average_precision": 0.5478137500041524,
+        "fold": 2,
+        "method": "clean",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.4266666666666667,
+        "average_precision": 0.55391877361557,
+        "fold": 2,
+        "method": "interpolation",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.41333333333333333,
+        "average_precision": 0.5471244513800713,
+        "fold": 2,
+        "method": "own_A",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.41333333333333333,
+        "average_precision": 0.5544443591411554,
+        "fold": 2,
+        "method": "view_missingness",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 15,
+        "auroc": 0.43333333333333335,
+        "average_precision": 0.5557498659265385,
+        "fold": 2,
+        "method": "visible",
+        "normal": 10,
+        "pairs": 150,
+        "prevalence": 0.6
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.30952380952380953,
+        "average_precision": 0.6759644334362378,
+        "fold": 3,
+        "method": "both_A",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.32142857142857145,
+        "average_precision": 0.6718673560087758,
+        "fold": 3,
+        "method": "both_X",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.40476190476190477,
+        "average_precision": 0.7114390937947992,
+        "fold": 3,
+        "method": "clean",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.30952380952380953,
+        "average_precision": 0.6678991020405217,
+        "fold": 3,
+        "method": "interpolation",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.30952380952380953,
+        "average_precision": 0.6667653151924491,
+        "fold": 3,
+        "method": "own_A",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.4880952380952381,
+        "average_precision": 0.7731318809575112,
+        "fold": 3,
+        "method": "view_missingness",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      },
+      {
+        "abnormal": 14,
+        "auroc": 0.36904761904761907,
+        "average_precision": 0.6919766118323172,
+        "fold": 3,
+        "method": "visible",
+        "normal": 6,
+        "pairs": 84,
+        "prevalence": 0.7
+      }
+    ],
+    "metrics": {
+      "both_A": {
+        "auroc": 0.5033112582781457,
+        "average_precision": 0.7120047545421371
+      },
+      "both_X": {
+        "auroc": 0.5011037527593819,
+        "average_precision": 0.70643368583078
+      },
+      "clean": {
+        "auroc": 0.5673289183222958,
+        "average_precision": 0.7533821236862817
+      },
+      "interpolation": {
+        "auroc": 0.512141280353201,
+        "average_precision": 0.718120617769784
+      },
+      "own_A": {
+        "auroc": 0.4966887417218543,
+        "average_precision": 0.6973730487638861
+      },
+      "view_missingness": {
+        "auroc": 0.34216335540838855,
+        "average_precision": 0.6514298445712898
+      },
+      "visible": {
+        "auroc": 0.5320088300220751,
+        "average_precision": 0.7262953788450334
+      }
+    },
+    "normals": 29,
+    "prevalence": 0.6914893617021277,
+    "score": "score",
+    "status": "complete",
+    "stratum": "all",
+    "supported_folds": 4,
+    "total_with_scores": 94
+  }
+}

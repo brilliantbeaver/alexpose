@@ -1,0 +1,24 @@
+{
+  "identity": "draft04-boxed-native-10hz-disjoint-v1",
+  "upstream_release": "draft04-observations-257da4430fd410ca",
+  "source_receipt_sha256": "115cedfe9f3b449ebbaa29ad81b3c00992e025903459bff0d3be9abb3d387cfc",
+  "annotation_manifest_sha256": "499c0e129fd6e32a103ed6a29e0ecc11f4860fc81c7d5b9c9da57babe990ef14",
+  "source_inputs": {
+    "full_accepted_sequences.csv": "526927ad9612467bf0f6c168910ed9dd8846f6da710db039dfc2c7cf2ed71b9c",
+    "full_attrition.csv": "456434e789b3851a0c3a2238e80455538454401aa40226b29e9933e83fc72298",
+    "full_uploads.csv": "7fcd21bd1d6337351174dbb64d9f84080b8fac1aacd2f08ea752301de76567ed",
+    "full_related_recordings.csv": "0ae054c291a502c7aa3d463ede41183baffba6c6d338ad73a32d691126316ef1"
+  },
+  "outputs": {
+    "windows.npz": "af235fc19159fa1d98f26bc1a716577b9dc3d3e7c4aa232ab1c4426279283115",
+    "windows.csv": "e7a681b2fc6c121e9b9c766a499cfea1f40bec5f36e342cd516137a10ce95b72",
+    "coverage.csv": "13c604fcd5180f8e8a88f4bf8e4609196dcd3586255486b7e14b0f848e5a7234",
+    "sequences.csv": "b12ec0e2dec5dec176a9ff8d849af286640e8f035cbf9af2e7139308dc753165"
+  },
+  "code_sha256": "682689a0cdb6da59e3a8a7dae64aad8cff2a42e5ca8df9ecb59f58a3fc1da231",
+  "model_sha256": "4eaa5eb7a98365221087693fcc286334cf0858e2eb6e15b506aa4a7ecdcec4ad",
+  "candidate_count": 12711,
+  "folds": "shuffle sorted normal-bearing and other group lists separately, seed 271104, round robin",
+  "time_rule": "nearest measured presentation at nominal 10 Hz, maximum deviation 50 ms, no interpolation",
+  "source_filter": "earliest finish first, then first native frame, then sequence identity across each upload"
+}

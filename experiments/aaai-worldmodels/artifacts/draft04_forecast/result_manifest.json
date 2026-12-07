@@ -1,0 +1,27 @@
+{
+  "identity": "medwm-motion-direction-v1",
+  "ridge_alpha": 10.0,
+  "training_fits": 15,
+  "group_bootstrap_seed": 27043,
+  "group_bootstrap_repetitions": 10000,
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "sha256": {
+    "artifacts/draft04_coverage/windows.csv": "e7a681b2fc6c121e9b9c766a499cfea1f40bec5f36e342cd516137a10ce95b72",
+    "artifacts/draft04_coverage/windows.npz": "af235fc19159fa1d98f26bc1a716577b9dc3d3e7c4aa232ab1c4426279283115",
+    "artifacts/draft04_coverage/cohort_identity.json": "6697df44ae7f346abce2435e6c8c7e3041c0a1cead23dd9efe26335cab6fa1aa",
+    "artifacts/draft04_forecast/protocol.md": "baf5a11d3f39931be2f849fbacce613c3920a1cd8a53643965624aad67109dee",
+    "worldmodels/draft04_direction.py": "49a9f62d6eaf0b77f08a085a491f9bebdeeec53519690740a44e4ab9b64c474f",
+    "worldmodels/v2_models.py": "07a3326f06705002429ddd66cbac444583917354603729cf5cdeffc49c711657",
+    "worldmodels/v2_runner.py": "cb8e57a3e32311b163d9938e941a31eac299c58db7b23eec4d59ce37d4a029fb",
+    "artifacts/draft04_forecast/recording_errors.csv": "166559d32be6a22833ca9b386bb79d20bfc76bae69ea21cf8246db2600c22a33",
+    "artifacts/draft04_forecast/paired_contrasts.csv": "8c29c005407815ab9c68afdc0ea1745a6929c17f096a7c0a417c2f18df63cac1",
+    "artifacts/draft04_forecast/fit_membership.json": "a2180caa86066cb81e00fee6d8364ddfb3ea1534c084c19b7a7084a3cfaa7e71"
+  }
+}

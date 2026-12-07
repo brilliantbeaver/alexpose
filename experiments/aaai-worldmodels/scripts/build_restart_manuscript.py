@@ -15,6 +15,8 @@ import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
+from print_figures import export_print_figures
+
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -22,6 +24,9 @@ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 import numpy as np
 import pandas as pd
 from sklearn.metrics import average_precision_score, roc_auc_score
+
+DEFAULT_AUTHOR = 'Alexander Mui¹, Theodore Mui², Phil Mui³'
+DEFAULT_AFFILIATION = '¹ Aspiring Scholars Directed Research Program\n² Stanford University\n³ Salesforce AI Research'
 
 PROJECT = Path(__file__).resolve().parents[1]
 REPO = PROJECT.parents[1]
@@ -62,6 +67,12 @@ def esc(text):
                '{': r'\{', '}': r'\}', '~': r'\textasciitilde{}',
                '^': r'\textasciicircum{}', '\\': r'\textbackslash{}'}
     return ''.join(mapping.get(c, c) for c in str(text))
+
+
+def tex_byline(value):
+    markers = {symbol: r'\textsuperscript{\rm ' + str(index) + '}'
+               for index, symbol in enumerate('⁰¹²³⁴⁵⁶⁷⁸⁹')}
+    return (r'\\' + '\n').join(esc(line).translate(str.maketrans(markers)) for line in value.split('\n'))
 
 
 def ci(item, factor=1, digits=5):
@@ -287,7 +298,7 @@ def build_paper(evidence, author, affiliation):
               'all_forecasts': {'headers': ['Forecast', 'Horizon (s)', 'MSE ×1000 [95% interval]'], 'rows': forecast_rows},
               'paired_contrasts': {'headers': ['Reference', 'Forecast', 'Horizon (s)', 'Gain ×1000 [95% interval]'], 'rows': contrast_rows},
               'anomaly': {'headers': ['Score', 'AUROC [95% interval]', 'AP [95% interval]'], 'rows': anomaly_rows}}
-    md = [f'# {title}', f'{author}\n\n{affiliation}', '## Abstract', abstract]
+    md = [f'# {title}', author, *affiliation.splitlines(), '## Abstract', abstract]
     for heading, paragraphs in sections:
         md += ['## '+heading, '\n\n'.join(paragraphs)]
         if heading == 'Predictors and evaluation':
@@ -308,8 +319,8 @@ def build_paper(evidence, author, affiliation):
     tex = [r'\documentclass[letterpaper]{article}', r'\usepackage[preprint]{aaai2027}',
            r'\usepackage[hyphens]{url}', r'\usepackage{graphicx}', r'\usepackage{natbib}',
            r'\usepackage{caption}', r'\usepackage{booktabs}', r'\usepackage{amsmath}',
-           r'\frenchspacing', r'\urlstyle{rm}', r'\def\UrlFont{\rm}', r'\setcounter{secnumdepth}{0}',
-           '\\title{'+esc(title)+'}', '\\author{'+esc(author)+'}', '\\affiliations{'+esc(affiliation)+'}',
+           r'\pdfinfo{/TemplateVersion (2027.2)}',r'\frenchspacing', r'\urlstyle{rm}', r'\def\UrlFont{\rm}', r'\setcounter{secnumdepth}{0}',
+           '\\title{'+esc(title)+'}', '\\author{'+tex_byline(author)+'}', '\\affiliations{'+tex_byline(affiliation)+'}',
            r'\begin{document}', r'\maketitle', r'\begin{abstract}', prose(abstract), r'\end{abstract}']
     for heading, paragraphs in sections:
         tex += ['\\section{'+heading+'}', '\n\n'.join(prose(p) for p in paragraphs)]
@@ -326,7 +337,7 @@ def build_paper(evidence, author, affiliation):
             tex += [table(['Forecast','MSE','95\\% interval'],main_rows,
                           caption='Normal-source mean squared error, multiplied by 1,000, over the nominal 0.8-second future. The shrunk bilateral arm is secondary. Intervals condition on fixed fits.', label='tab:forecast'),
                     r'\begin{figure}[t]', r'\centering', r'\includegraphics[width=\columnwidth]{figures/paired_effects.pdf}',
-                    r'\caption{Paired normal-source error differences. Positive values favor the forecast. Conditional 95\% source intervals do not include retraining or patient-population uncertainty.}',r'\label{fig:effects}', r'\end{figure}']
+                    r'\caption{Paired normal-source error differences. Positive values favor the forecast. The asterisk marks the secondary shrunk bilateral forecast. All other comparisons use the primary bilateral forecast. Conditional 95\% source intervals do not include retraining or patient-population uncertainty.}',r'\label{fig:effects}', r'\end{figure}']
     tex += [r'\bibliography{references}', r'\clearpage', r'\appendix',
             r'\section{Complete exploratory results}',
             'Every declared forecast and contrast is retained below. The shorter horizon is cumulative over four future samples. These are descriptive comparisons without multiplicity adjustment.']
@@ -360,7 +371,7 @@ def build_paper(evidence, author, affiliation):
 
 
 def write_readiness(claims, compiled, render):
-    status = 'Compiled and rendered internal draft; independent final review and author confirmation remain required.' if compiled and render else 'Generated evidence-grounded internal draft; compilation, rendering, and independent final review remain to be completed.'
+    status = 'The current PDF has been compiled and rendered. Independent review records identify the exact versions reviewed.' if compiled and render else 'Generated evidence-grounded internal draft; compilation, rendering, and independent final review remain to be completed.'
     build=json.loads((OUT/'build_record.json').read_text())
     compiler=build.get('compiler','Not executed')
     compiler_version=build.get('compiler_version','Not executed')
@@ -369,12 +380,12 @@ def write_readiness(claims, compiled, render):
         accepted=json.loads(acceptance.read_text())
         names=['manuscript.pdf','manuscript.md','manuscript.tex']
         if accepted.get('status')=='accepted' and all((OUT/name).exists() and accepted.get('artifacts',{}).get(name)==digest(OUT/name) for name in names):
-            status='The exact manuscript has passed independent scientific, numerical, and visual review. Submission still requires the confirmed author block and human approval.'
+            status='The exact manuscript has passed independent scientific, numerical, and visual review. The author block lists the supplied authors and affiliations.'
     text = f'''# Submission readiness for draft01
 
 {status}
 
-The manuscript targets the Med-WM short-paper route of 2–4 body pages, excluding references and appendices. The build record reports the actual page boundaries. Do not submit a body outside the allowed range without revising it or deliberately switching to the 6–8 page full-paper route. The official workshop page lists November 20, 2026, Anywhere on Earth. Its OpenReview invitation deadline remains independently unverified.
+The manuscript targets the Med-WM short-paper route of 2–4 body pages, excluding references and appendices. The build record reports the actual page boundaries. Do not submit a body outside the allowed range without revising it or deliberately switching to the 6–8 page full-paper route. The official workshop page lists November 20, 2026, Anywhere on Earth. OpenReview lists the same deadline.
 
 ## What the completed study supports
 
@@ -384,7 +395,7 @@ The results come from actual pose inference and normal-only model fitting. The g
 
 ## Files and reproduction
 
-Read `manuscript.md` or `manuscript.pdf`. Editable sources are `manuscript.tex`, `references.bib`, and `../../scripts/build_restart_manuscript.py`. Figures are editable SVG and vector PDF, with PNG previews. `evidence.json` identifies the inputs. `manuscript_initial.md` preserves the pre-results narrative. `revisions/01_initial_results_draft/` preserves the first empirical source draft before independent comments were incorporated; that version has no PDF because compiler dependencies were still being resolved.
+Read [the PDF](manuscript.pdf) or upload [the source project](../overleaf/medwm-draft01.zip) to Overleaf. The project compiles directly from `main.tex`. Figure regeneration from the editable SVG files uses `rsvg-convert` and `pdftocairo`. Editable sources are `manuscript.tex`, `references.bib`, and `../../scripts/build_restart_manuscript.py`. Figures are editable SVG and vector PDF, with PNG previews. `evidence.json` identifies the inputs. `manuscript_initial.md` preserves the pre-results narrative. `revisions/01_initial_results_draft/` preserves the first empirical source draft before independent comments were incorporated; that version has no PDF because compiler dependencies were still being resolved.
 
 From the repository root:
 
@@ -392,7 +403,7 @@ From the repository root:
 experiments/aaai-worldmodels/.venv/bin/python experiments/aaai-worldmodels/scripts/build_restart_manuscript.py --compile --render
 ```
 
-The actual compiler is `{compiler_version}`, invoked at `{compiler}`. BibTeX comes from the same portable TinyTeX installation, and `/tmp/medwm-docs-env/bin/python` performs PDF rendering. Exact commands are recorded in `build_record.json`; command-line options can point to equivalent tools on another machine. The official AAAI style requires pdfTeX, so Tectonic is unsuitable. The style and bibliography files are copied without modification from the existing author-kit copy, with hashes in `author_kit_provenance.json`.
+The actual compiler is `{compiler_version}`, invoked at `{compiler}`. BibTeX comes from the same TeX installation. Rendering uses PyMuPDF and Pillow. Exact commands are recorded in `build_record.json`; command-line options can point to equivalent tools on another machine. The official AAAI style requires pdfTeX, so Tectonic is unsuitable. The style and bibliography files are copied without modification from the existing author-kit copy, with hashes in `author_kit_provenance.json`.
 
 ## Systemic critiques and concrete improvements
 
@@ -406,7 +417,7 @@ The actual compiler is `{compiler_version}`, invoked at `{compiler}`. BibTeX com
 | Identity and confidence gates | Filtering can select easier sources and retain undetected identity errors. | Review a blinded source-stratified sample of accepted and rejected sequences and document discrepancies. |
 | Biological interpretation | Predictive dependence may reflect posture, view, or correlated pose error. | Add controlled view and speed strata, validated gait events, and matched sensor measurements. |
 | Workshop scope | This is an observation transition model without actions or disease progression. | Frame it as a tested prerequisite for medical world models; add longitudinal and intervention data before stronger claims. |
-| Authorship and submission metadata | Human author details and approval may still be pending. | Confirm the actual author block, affiliations, acknowledgments, AI-use disclosure, and portal metadata before submission. |
+| Authorship | The paper lists the three authors and their respective affiliations. | Enter the same author order in OpenReview. |
 
 ## Final review gates
 
@@ -493,8 +504,8 @@ def main():
     parser.add_argument('--render',action='store_true')
     parser.add_argument('--pdftex',default='/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex')
     parser.add_argument('--render-python',default='/tmp/medwm-docs-env/bin/python')
-    parser.add_argument('--author',default='Author details pending confirmation')
-    parser.add_argument('--affiliation',default='Affiliation pending confirmation')
+    parser.add_argument('--author',default=DEFAULT_AUTHOR)
+    parser.add_argument('--affiliation',default=DEFAULT_AFFILIATION)
     args = parser.parse_args()
     OUT.mkdir(parents=True,exist_ok=True)
     evidence = load_evidence()
@@ -520,6 +531,7 @@ def main():
         write_json(provenance_path,provenance)
     build_figures(evidence[2],evidence[7])
     claims=build_paper(evidence,args.author,args.affiliation)
+    export_print_figures(OUT)
     record=compile_and_render(args)
     write_readiness(claims,record['compiled'],record['rendered'])
     print(json.dumps({'output':str(OUT),'compiled':record['compiled'],'rendered':record['rendered'],'claims':claims}))

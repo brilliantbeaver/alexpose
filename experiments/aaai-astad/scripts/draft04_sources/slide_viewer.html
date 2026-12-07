@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limits of Cross-Leg Reconstruction for Gait Anomaly Detection</title>
+<style>
+:root {color-scheme:light dark;--ink:#182e44;--paper:#f6f9fa;--rule:#9fb4bd;--link:#075d60}
+@media(prefers-color-scheme:dark){:root{--ink:#e7eff1;--paper:#142631;--rule:#78939f;--link:#8ad6cf}}
+*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.45 system-ui,sans-serif}
+header,main{max-width:72rem;margin:auto;padding:.8rem 1rem}h1{font-size:clamp(1.25rem,2.6vw,2rem);margin:.3rem 0}h2{margin:2rem 0 .6rem}
+a{color:var(--link)}nav{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin-top:.9rem}
+button,select{max-width:100%;font:inherit;padding:.42rem .65rem}img{width:100%;display:block;background:white;border:1px solid var(--rule)}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}[hidden]{display:none!important}details{margin:.5rem 0 1rem}
+@media print{header,details,h2{display:none}section[hidden]{display:block!important}section{break-after:page}main{padding:0}}
+</style>
+</head>
+<body>
+<header><h1>Limits of Cross-Leg Reconstruction for Gait Anomaly Detection</h1>
+<a href="tutorial.pdf">Slide PDF</a> · <a href="../manuscript.pdf">Workshop paper</a> · <a href="../README.md">Study and notebooks</a>
+<nav id="navigation" aria-label="Slide navigation" hidden>
+<button id="previous" type="button">Previous</button>
+<label for="jump">Slide</label><select id="jump">@@OPTIONS@@</select>
+<button id="next" type="button">Next</button>
+</nav></header>
+<main>@@PAGES@@</main>
+<script>
+const slides = [...document.querySelectorAll('main section')];
+const jump = document.getElementById('jump');
+const previous = document.getElementById('previous');
+const next = document.getElementById('next');
+let current = 0;
+function displaySlide(index) {
+  current = Math.max(0, Math.min(slides.length - 1, index));
+  slides.forEach((slide, i) => { slide.hidden = i !== current; });
+  jump.value = String(current + 1);
+  previous.disabled = current === 0;
+  next.disabled = current === slides.length - 1;
+}
+function readHash() {
+  const target = slides.findIndex(slide => '#' + slide.id === location.hash);
+  displaySlide(Math.max(0, target));
+}
+function go(index) {
+  const target = slides[index];
+  if (target) location.hash = target.id;
+}
+jump.addEventListener('change', () => go(Number(jump.value) - 1));
+previous.addEventListener('click', () => go(current - 1));
+next.addEventListener('click', () => go(current + 1));
+document.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.target.matches('select, input, textarea')) return;
+  if (event.key === 'ArrowLeft') go(current - 1);
+  if (event.key === 'ArrowRight') go(current + 1);
+});
+window.addEventListener('hashchange', readHash);
+readHash();
+document.getElementById('navigation').hidden = false;
+</script>
+</body>
+</html>

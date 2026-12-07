@@ -1,0 +1,475 @@
+{
+  "analysis": "post-review sensitivity; unchanged prespecified primary",
+  "identity": "87c278e7fabeccba3528",
+  "seed": 1042,
+  "copy_groups": [
+    {
+      "recording_id": "recording:Ki3E1EKKDh0",
+      "uploads": 2,
+      "sequences": 2,
+      "windows": 3
+    },
+    {
+      "recording_id": "recording:_Wn9oYGpRdM",
+      "uploads": 2,
+      "sequences": 2,
+      "windows": 2
+    },
+    {
+      "recording_id": "recording:HHFuTpVvRCI",
+      "uploads": 2,
+      "sequences": 2,
+      "windows": 5
+    }
+  ],
+  "results": [
+    {
+      "endpoint": "focal",
+      "normals": 25,
+      "abnormal": 61,
+      "status": "complete",
+      "methods": {
+        "both_A": {
+          "auroc": 0.5775401069518716,
+          "average_precision": 0.803111125603897
+        },
+        "both_X": {
+          "auroc": 0.5775401069518716,
+          "average_precision": 0.803111125603897
+        },
+        "clean": {
+          "auroc": 0.6577540106951872,
+          "average_precision": 0.8494069448251362
+        },
+        "interpolation": {
+          "auroc": 0.6096256684491979,
+          "average_precision": 0.8184972485845577
+        },
+        "own_A": {
+          "auroc": 0.572192513368984,
+          "average_precision": 0.8031839793374649
+        },
+        "visible": {
+          "auroc": 0.625668449197861,
+          "average_precision": 0.8278273829198872
+        }
+      },
+      "paired": [
+        {
+          "endpoint": "focal",
+          "comparator": "visible",
+          "metric": "score",
+          "difference": -0.048128342245989386,
+          "lower": -0.1090523202287908,
+          "upper": 0.0025584113416711033
+        },
+        {
+          "endpoint": "focal",
+          "comparator": "interpolation",
+          "metric": "score",
+          "difference": -0.03208556149732622,
+          "lower": -0.08557215793841053,
+          "upper": 0.018603138747662076
+        },
+        {
+          "endpoint": "focal",
+          "comparator": "own_A",
+          "metric": "score",
+          "difference": 0.005347593582887611,
+          "lower": -0.0246690654871574,
+          "upper": 0.03820925064240566
+        },
+        {
+          "endpoint": "focal",
+          "comparator": "both_X",
+          "metric": "score",
+          "difference": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        {
+          "endpoint": "focal",
+          "comparator": "clean",
+          "metric": "score",
+          "difference": -0.0802139037433156,
+          "lower": -0.1542874405006758,
+          "upper": -0.018109061806540844
+        }
+      ]
+    },
+    {
+      "endpoint": "broad",
+      "normals": 25,
+      "abnormal": 263,
+      "status": "complete",
+      "methods": {
+        "both_A": {
+          "auroc": 0.554595928439235,
+          "average_precision": 0.9423888136207141
+        },
+        "both_X": {
+          "auroc": 0.554595928439235,
+          "average_precision": 0.9423888136207141
+        },
+        "clean": {
+          "auroc": 0.6329426280074029,
+          "average_precision": 0.9561298828495463
+        },
+        "interpolation": {
+          "auroc": 0.5761875385564466,
+          "average_precision": 0.9474895428128234
+        },
+        "own_A": {
+          "auroc": 0.5527452190006169,
+          "average_precision": 0.9427556868957241
+        },
+        "visible": {
+          "auroc": 0.5897594077729796,
+          "average_precision": 0.9497625886925442
+        }
+      },
+      "paired": [
+        {
+          "endpoint": "broad",
+          "comparator": "visible",
+          "metric": "score",
+          "difference": -0.03516347933374464,
+          "lower": -0.08730648656450372,
+          "upper": 0.007792882741096938
+        },
+        {
+          "endpoint": "broad",
+          "comparator": "interpolation",
+          "metric": "score",
+          "difference": -0.021591610117211557,
+          "lower": -0.06020436438614021,
+          "upper": 0.015549330887085346
+        },
+        {
+          "endpoint": "broad",
+          "comparator": "own_A",
+          "metric": "score",
+          "difference": 0.0018507094386180922,
+          "lower": -0.022878951360271772,
+          "upper": 0.02434003217676923
+        },
+        {
+          "endpoint": "broad",
+          "comparator": "both_X",
+          "metric": "score",
+          "difference": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        {
+          "endpoint": "broad",
+          "comparator": "clean",
+          "metric": "score",
+          "difference": -0.07834669956816787,
+          "lower": -0.14068653402860207,
+          "upper": -0.022980722577105973
+        }
+      ]
+    },
+    {
+      "endpoint": "parkinsons",
+      "normals": 25,
+      "abnormal": 9,
+      "status": "complete",
+      "methods": {
+        "both_A": {
+          "auroc": 0.6379310344827587,
+          "average_precision": 0.47212301587301586
+        },
+        "both_X": {
+          "auroc": 0.6379310344827587,
+          "average_precision": 0.47212301587301586
+        },
+        "clean": {
+          "auroc": 0.793103448275862,
+          "average_precision": 0.5996031746031747
+        },
+        "interpolation": {
+          "auroc": 0.7586206896551724,
+          "average_precision": 0.5787698412698413
+        },
+        "own_A": {
+          "auroc": 0.6379310344827587,
+          "average_precision": 0.4686507936507937
+        },
+        "visible": {
+          "auroc": 0.7586206896551724,
+          "average_precision": 0.5787698412698413
+        }
+      },
+      "paired": [
+        {
+          "endpoint": "parkinsons",
+          "comparator": "visible",
+          "metric": "score",
+          "difference": -0.1206896551724137,
+          "lower": -0.24137931034482757,
+          "upper": -0.01724137931034486
+        },
+        {
+          "endpoint": "parkinsons",
+          "comparator": "interpolation",
+          "metric": "score",
+          "difference": -0.1206896551724137,
+          "lower": -0.24137931034482757,
+          "upper": -0.01724137931034486
+        },
+        {
+          "endpoint": "parkinsons",
+          "comparator": "own_A",
+          "metric": "score",
+          "difference": 0.0,
+          "lower": -0.08812260536398467,
+          "upper": 0.11828817733990117
+        },
+        {
+          "endpoint": "parkinsons",
+          "comparator": "both_X",
+          "metric": "score",
+          "difference": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        {
+          "endpoint": "parkinsons",
+          "comparator": "clean",
+          "metric": "score",
+          "difference": -0.15517241379310331,
+          "lower": -0.3226600985221675,
+          "upper": -0.03448275862068964
+        }
+      ]
+    },
+    {
+      "endpoint": "stroke",
+      "normals": 25,
+      "abnormal": 15,
+      "status": "complete",
+      "methods": {
+        "both_A": {
+          "auroc": 0.4946236559139785,
+          "average_precision": 0.5937003968253969
+        },
+        "both_X": {
+          "auroc": 0.4946236559139785,
+          "average_precision": 0.5937003968253969
+        },
+        "clean": {
+          "auroc": 0.5806451612903225,
+          "average_precision": 0.6413690476190477
+        },
+        "interpolation": {
+          "auroc": 0.5268817204301075,
+          "average_precision": 0.620188492063492
+        },
+        "own_A": {
+          "auroc": 0.4946236559139785,
+          "average_precision": 0.6093253968253968
+        },
+        "visible": {
+          "auroc": 0.5268817204301075,
+          "average_precision": 0.622172619047619
+        }
+      },
+      "paired": [
+        {
+          "endpoint": "stroke",
+          "comparator": "visible",
+          "metric": "score",
+          "difference": -0.032258064516129004,
+          "lower": -0.09704301075268817,
+          "upper": 0.03225806451612903
+        },
+        {
+          "endpoint": "stroke",
+          "comparator": "interpolation",
+          "metric": "score",
+          "difference": -0.032258064516129004,
+          "lower": -0.10760368663594473,
+          "upper": 0.021505376344086037
+        },
+        {
+          "endpoint": "stroke",
+          "comparator": "own_A",
+          "metric": "score",
+          "difference": 0.0,
+          "lower": -0.04301075268817206,
+          "upper": 0.043010752688172046
+        },
+        {
+          "endpoint": "stroke",
+          "comparator": "both_X",
+          "metric": "score",
+          "difference": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        {
+          "endpoint": "stroke",
+          "comparator": "clean",
+          "metric": "score",
+          "difference": -0.08602150537634401,
+          "lower": -0.1935483870967742,
+          "upper": -0.010752688172042996
+        }
+      ]
+    },
+    {
+      "endpoint": "cerebral palsy",
+      "normals": 25,
+      "abnormal": 10,
+      "status": "complete",
+      "methods": {
+        "both_A": {
+          "auroc": 0.532258064516129,
+          "average_precision": 0.5176587301587301
+        },
+        "both_X": {
+          "auroc": 0.532258064516129,
+          "average_precision": 0.5176587301587301
+        },
+        "clean": {
+          "auroc": 0.6129032258064516,
+          "average_precision": 0.6388392857142857
+        },
+        "interpolation": {
+          "auroc": 0.5,
+          "average_precision": 0.49995039682539677
+        },
+        "own_A": {
+          "auroc": 0.5161290322580645,
+          "average_precision": 0.4968253968253968
+        },
+        "visible": {
+          "auroc": 0.564516129032258,
+          "average_precision": 0.6006448412698413
+        }
+      },
+      "paired": [
+        {
+          "endpoint": "cerebral palsy",
+          "comparator": "visible",
+          "metric": "score",
+          "difference": -0.032258064516129004,
+          "lower": -0.16129032258064518,
+          "upper": 0.06991935483870955
+        },
+        {
+          "endpoint": "cerebral palsy",
+          "comparator": "interpolation",
+          "metric": "score",
+          "difference": 0.032258064516129004,
+          "lower": -0.06002304147465437,
+          "upper": 0.12672811059907832
+        },
+        {
+          "endpoint": "cerebral palsy",
+          "comparator": "own_A",
+          "metric": "score",
+          "difference": 0.016129032258064502,
+          "lower": 0.0,
+          "upper": 0.06451612903225808
+        },
+        {
+          "endpoint": "cerebral palsy",
+          "comparator": "both_X",
+          "metric": "score",
+          "difference": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        {
+          "endpoint": "cerebral palsy",
+          "comparator": "clean",
+          "metric": "score",
+          "difference": -0.08064516129032262,
+          "lower": -0.22580645161290322,
+          "upper": 0.04547025555090062
+        }
+      ]
+    },
+    {
+      "endpoint": "myopathic",
+      "normals": 25,
+      "abnormal": 27,
+      "status": "complete",
+      "methods": {
+        "both_A": {
+          "auroc": 0.6211180124223602,
+          "average_precision": 0.6936525858400859
+        },
+        "both_X": {
+          "auroc": 0.6211180124223602,
+          "average_precision": 0.6936525858400859
+        },
+        "clean": {
+          "auroc": 0.670807453416149,
+          "average_precision": 0.737164109039109
+        },
+        "interpolation": {
+          "auroc": 0.6459627329192547,
+          "average_precision": 0.7012258574758575
+        },
+        "own_A": {
+          "auroc": 0.6149068322981366,
+          "average_precision": 0.7044487919487918
+        },
+        "visible": {
+          "auroc": 0.6583850931677018,
+          "average_precision": 0.7139242701742702
+        }
+      },
+      "paired": [
+        {
+          "endpoint": "myopathic",
+          "comparator": "visible",
+          "metric": "score",
+          "difference": -0.037267080745341574,
+          "lower": -0.12547027506654845,
+          "upper": 0.027874889086069176
+        },
+        {
+          "endpoint": "myopathic",
+          "comparator": "interpolation",
+          "metric": "score",
+          "difference": -0.024844720496894457,
+          "lower": -0.11105970338445945,
+          "upper": 0.05217834960070984
+        },
+        {
+          "endpoint": "myopathic",
+          "comparator": "own_A",
+          "metric": "score",
+          "difference": 0.006211180124223614,
+          "lower": -0.04029724933451643,
+          "upper": 0.05572759538598045
+        },
+        {
+          "endpoint": "myopathic",
+          "comparator": "both_X",
+          "metric": "score",
+          "difference": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        {
+          "endpoint": "myopathic",
+          "comparator": "clean",
+          "metric": "score",
+          "difference": -0.0496894409937888,
+          "lower": -0.1546066252587992,
+          "upper": 0.03195208518189878
+        }
+      ]
+    }
+  ],
+  "source_scenarios_sha256": "35447a9ab3a79f0f8f5a2cb2aa540533ca761cf451e3e1c2a70c9e90a2522a28",
+  "implementation_sha256": "542e04f35f2e02d334f3060c11457d78b33343f58a948942ad97749c93c2d752",
+  "output_recordings_sha256": "a57bb6e6741b424cb9fbc84550cc9d5fdf5ab89d090831834b277ed0d0de49db",
+  "runtime_seconds": 11.315489208034705
+}

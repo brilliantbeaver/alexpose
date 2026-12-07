@@ -1,0 +1,100 @@
+{
+  "scope": "Full normal intake before restriction to common-support recordings",
+  "summary": [
+    {
+      "method": "both_A",
+      "scheduled": 229,
+      "any_descriptor_some_scenarios": 220,
+      "any_descriptor_all_eight": 220,
+      "challenged_side_some": 220,
+      "challenged_side_all": 219
+    },
+    {
+      "method": "both_X",
+      "scheduled": 229,
+      "any_descriptor_some_scenarios": 220,
+      "any_descriptor_all_eight": 220,
+      "challenged_side_some": 220,
+      "challenged_side_all": 219
+    },
+    {
+      "method": "interpolation",
+      "scheduled": 229,
+      "any_descriptor_some_scenarios": 220,
+      "any_descriptor_all_eight": 220,
+      "challenged_side_some": 220,
+      "challenged_side_all": 217
+    },
+    {
+      "method": "own_A",
+      "scheduled": 229,
+      "any_descriptor_some_scenarios": 220,
+      "any_descriptor_all_eight": 220,
+      "challenged_side_some": 220,
+      "challenged_side_all": 219
+    },
+    {
+      "method": "visible",
+      "scheduled": 229,
+      "any_descriptor_some_scenarios": 220,
+      "any_descriptor_all_eight": 220,
+      "challenged_side_some": 220,
+      "challenged_side_all": 217
+    }
+  ],
+  "receipt": {
+    "seed": 42,
+    "accepted_sha256": "71301a90a594647191bc7a712be43a4b92ada295952269a391d6009c01422727",
+    "roles_sha256": "7328db290e0e99040ff0ccee1af42a4f3ba9ab817faefbc2e2b224d62087167b",
+    "models": {
+      "seed_42_fold_0.joblib": "d82f994ae941651b26e102c44811fdfd56191b1a0f2708b42b4b367558ae3aee",
+      "seed_42_fold_1.joblib": "fa0b061cbe4a0d4882d60e19945dba561a7cf6c8a41022c9ab2dcccf32d817de",
+      "seed_42_fold_2.joblib": "d60cc6e8d646b250ae9226b27d3dadbee348d4e6995f625983b9507223066419",
+      "seed_42_fold_3.joblib": "e27898056bcc5f4820321978d542f8d43289dcc9b5a88d910bda401a06de9b50"
+    },
+    "windows": 474,
+    "scheduled_sequences": 229,
+    "source_identities": [
+      "-0wbleNgAwg",
+      "3FXUw98rrUY",
+      "3KnFt8bH3tE",
+      "4KU6G7Iv8ZM",
+      "DfRhvdCiUJk",
+      "EHx08gSNfxQ",
+      "EHymg4AGMJs",
+      "FTHc-TJOQ34",
+      "JD1AGVpftps",
+      "KnvYRnTA3XQ",
+      "MN4vnaNwIsA",
+      "OoCDFmCm1DE",
+      "PAeh4qBwsUk",
+      "RMdC8Pa3VbU",
+      "VL0AOiZt_lg",
+      "WpARylM4UYU",
+      "_-Ubl8iD2B0",
+      "aqUuTLh6pHk",
+      "diCVwltkV5M",
+      "eCCYhDSDlDc",
+      "gp4H7Z2Vvn0",
+      "hSIYGZhRGd4",
+      "mBAxLr73IHU",
+      "n-O8dHyYIF0",
+      "nXuJIs25z1U",
+      "sk0EU7MNt78",
+      "ucZdenbi65k",
+      "vUM4OwTQk34",
+      "yFBy0X0D-w8"
+    ],
+    "n_scenarios": 8,
+    "finite_definition": "At least one finite value among the 16 pre-imputation descriptors in at least one window of the sequence for that scenario.",
+    "side_definition": "At least one of the six descriptors of the challenged ankle or knee is finite.",
+    "sentinel_window_scenarios_per_method": 96,
+    "additional_side_missing_window_scenarios_per_method": 238,
+    "code_sha256": "17dad30e68925528070401e9f9d220502ec8fcb9ef17cf0a2b25e91f897942d0",
+    "output_sha256": {
+      "sequence_rows.csv": "9be3682e82c2bad2a568f153b5262b8ea61675fc2878c0d3a3bea92336cacde3",
+      "sequence_scenario_rows.csv.gz": "0db062bcb0de08e3f0c154b890993b49051d56f61dce0cf8c760099f55ed2c39"
+    },
+    "runtime_seconds": 12.237579125037882
+  }
+}

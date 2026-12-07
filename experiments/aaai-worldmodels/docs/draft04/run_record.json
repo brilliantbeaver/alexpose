@@ -1,0 +1,60 @@
+{
+  "study": "GAVD gait observation forecast transport, draft 04",
+  "date": "2026-11-21",
+  "units": "GAVD: related recording groups. Earlier external evidence: coded participants.",
+  "roles": {
+    "coordination": "Literature, prior drafts, threshold transport, publication and final acceptance",
+    "research-data": "Reviewed-pose cohort, disjoint source intervals, related recordings, transport, subgroup sensitivities",
+    "research-evaluation": "Signed motion, residualized sensitivity, adaptive step, short paper",
+    "research-visuals": "Step-by-step vector tutorial",
+    "research-reviewer": "Independent statistical and visual review of both manuscripts"
+  },
+  "tests": {
+    "command": "PYTHONPATH=. ../aaai-astad/.venv/bin/python -m pytest -c pyproject.toml tests -q",
+    "cwd": "experiments/aaai-worldmodels",
+    "outcome": "135 passed",
+    "python": "3.12.13"
+  },
+  "frozen_code_review": {
+    "tool": "codex exec, read-only, independently scoped research snapshot",
+    "snapshot_commit": "9167d847dccb183b30e09144154670f62022b6d6",
+    "disposition": "review.md"
+  },
+  "independent_text_review": {
+    "tool": "Claude, text-only critique of both paper sources and numerical result tables",
+    "core_evidence_score": "3/5"
+  },
+  "acquisition": "Reused verified GAVD videos and native pose release; no new downloads during this study.",
+  "notebooks": {
+    "27_motion_direction_forecasting.ipynb": {
+      "sha256": "a18c71ecc197fcaccf6671dedc84254c626d3cf8fcb4d605848c0603c48f47ec",
+      "executed_cells": 5
+    },
+    "28_gavd_coverage_and_transport.ipynb": {
+      "sha256": "78d54f3116f0917d35eb19b422b70210aa173ba7414ac86074da80ab5336fccb",
+      "executed_cells": 7
+    },
+    "29_adaptive_posture_forecasting.ipynb": {
+      "sha256": "e6a1d49fe36423894cade2bdca4cac775eb2162e33371a4804d4728683c66d94",
+      "executed_cells": 5
+    },
+    "30_threshold_transport.ipynb": {
+      "sha256": "15ffebf09ad7becf32a88aa169a9fb7327aa0d4c53b28e63c0ef83376de0bd95",
+      "executed_cells": 4
+    }
+  },
+  "outputs": {
+    "docs/draft04/manuscript.pdf": "65b9ac5ec729e2b6338033bfdc2dd7e1b9f1fc102acb38f369e3612d681b52e8",
+    "docs/draft04/medwm-draft04-overleaf.zip": "6742691b84905f87b1663686840e814fa3edb7ddb4753dcb71dbb43d2b6e26f5",
+    "docs/draft04/draft-short/main.pdf": "5d5f078cf7f39e4ca050610768ca2def58a99d77b65654567c9f30d6ac3536eb",
+    "docs/draft04/draft-short/overleaf.zip": "9a2f020a82470b38612260516d397a345d9d08938b116fdd578321b5e384466c",
+    "slides/draft04.pdf": "bc871b5300e0d4bc023adb93c16c96cd7e56410949e82f90eb9e13372bff0929",
+    "slides/draft04.html": "3c1d16cc7a6736c2ca01450d113e3bd4fccec3738c65aab2aa23f5deab466ad4"
+  },
+  "author_kit": {
+    "source": "https://aaai.org/wp-content/uploads/2026/10/AuthorKit27.zip",
+    "official_zip_sha256": "9406a545d5d213757245eb37118fe652b2fccf64f555aff28b49ebe2a780c960",
+    "checked": "Both paper styles and both bibliography styles match the official archive byte for byte."
+  },
+  "limitation": "The new forecaster has no external participant-disjoint validation. No human submission or release consent was performed."
+}

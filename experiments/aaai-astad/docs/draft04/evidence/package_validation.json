@@ -1,0 +1,23 @@
+{
+  "broken_public_markdown_links": [],
+  "executed_notebooks": [
+    "18",
+    "19",
+    "20",
+    "21",
+    "22"
+  ],
+  "paper_uses_submission_style": true,
+  "paper_pages": 7,
+  "references_begin_on_page": 6,
+  "every_page_has_text_inside_bounds": true,
+  "official_kit_unchanged": true,
+  "experiment_tests": {
+    "passed": 157,
+    "seconds": 133.92,
+    "log_sha256": "664eb32d8af75ce34bfc69272feec10b6083e1dd068fac00fb8afb53c9bdaef4",
+    "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m pytest -c pyproject.toml tests -q"
+  },
+  "historical_sequence_counts_verified": true,
+  "fresh_ridge_refits_matching_exactly": 16
+}

@@ -1,204 +1,584 @@
-COMMAND: /tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
+COMMAND: /Library/TeX/texbin/pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
 This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
  restricted \write18 enabled.
 entering extended mode
 (./manuscript.tex
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-09-09>
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/article.cls
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/article.cls
 Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (./aaai2027.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/size10.clo))
+(./aaai2027.sty
 Conference Style for AAAI for LaTeX 2e
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/newtx/newtxtext.sty `newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes and its extensions (msharpe) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/xpatch/xpatch.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/l3kernel/expl3.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/l3packages/xparse/xparse.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/xcolor/xcolor.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/xkeyval/xkeyval.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/xkeyval.tex (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/xkvutils.tex (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/keyval.tex)))) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/textcomp.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xstring/xstring.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xstring/xstring.tex)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/ifthen.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/carlisle/scalefnt.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/kastrup/binhex.tex) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/fontaxes/fontaxes.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/figureversions/figureversions.sty))) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/psnfss/helvet.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/psnfss/courier.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/placeins/placeins.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/url/url.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg))) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/natbib/natbib.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/caption/caption.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/caption/caption3.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/booktabs/booktabs.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/fontenc.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/newtx/newtxtext.sty
+`newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes a
+nd its extensions (msharpe)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/xpatch/xpatch.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3kernel/expl3.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3backend/l3backend-pdftex.d
+ef))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/etoolbox/etoolbox.sty))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/xkeyval/xkeyval.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xkeyval/xkeyval.tex
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xkeyval/xkvutils.tex
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xkeyval/keyval.tex))))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/textcomp.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xstring/xstring.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xstring/xstring.tex))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/carlisle/scalefnt.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/kastrup/binhex.tex)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/fontaxes/fontaxes.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/fontaxes/fontaxes-v1.sty)))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/psnfss/helvet.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/psnfss/courier.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/placeins/placeins.sty))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/url/url.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/natbib/natbib.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/caption/caption.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/caption/caption3.sty))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/booktabs/booktabs.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsmath.sty
 For additional information on amsmath, use the `?' option.
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsgen.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsbsy.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsopn.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/tools/array.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/newtx/t1ntxtlf.fd) (./manuscript.aux) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
-Underfull \vbox (badness 10000) has occurred while \output is active [1{/private/tmp/medwm-tools/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc}] [2 <./figures/observation_task.pdf>] [3 <./figures/forecast_example.pdf>]
-Underfull \vbox (badness 4713) has occurred while \output is active [4] [5]
-Underfull \hbox (badness 1231) in paragraph at lines 246--247
+
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amstext.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsgen.sty))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsbsy.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsopn.sty))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/tools/array.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/newtx/t1ntxtlf.fd)
+No file manuscript.aux.
+(/usr/local/texlive/2026basic/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.s
+ty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+))
+
+Package natbib Warning: Citation `ranjan2025' on page 1 undefined on input line
+ 55.
+
+
+Package natbib Warning: Citation `plotnik2007' on page 1 undefined on input lin
+e 73.
+
+
+Package natbib Warning: Citation `clark2010' on page 1 undefined on input line
+73.
+
+
+Package natbib Warning: Citation `steele2015' on page 1 undefined on input line
+ 73.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [1{/Users/
+pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-var/fonts/map/pdft
+ex/updmap/pdftex.map}{/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolc
+hain/texmf-home/fonts/enc/dvips/newtx/ntx-ec-tlf.enc}]
+
+Package natbib Warning: Citation `martinez2017' on page 2 undefined on input li
+ne 75.
+
+
+Package natbib Warning: Citation `duan2024' on page 2 undefined on input line 7
+5.
+
+
+Package natbib Warning: Citation `tong2022' on page 2 undefined on input line 7
+7.
+
+
+Package natbib Warning: Citation `mao2023' on page 2 undefined on input line 77
+.
+
+
+Package natbib Warning: Citation `abdelfattah2024' on page 2 undefined on input
+ line 77.
+
+
+Package natbib Warning: Citation `do2026' on page 2 undefined on input line 79.
+
+
+
+Package natbib Warning: Citation `anand2026' on page 2 undefined on input line
+79.
+
+
+Package natbib Warning: Citation `ranjan2025' on page 2 undefined on input line
+ 85.
+
+[2 <./figures/observation_task.pdf>]
+
+Package natbib Warning: Citation `kour2020' on page 3 undefined on input line 1
+10.
+
+
+Package natbib Warning: Citation `kour2022' on page 3 undefined on input line 1
+10.
+
+[3 <./figures/forecast_example.pdf>] [4] [5]
+Underfull \hbox (badness 1231) in paragraph at lines 250--251
 []\T1/ntxtlf/m/n/10 Shared pre-fix dropout, small co-or-di-nate noise, and
-[6 <./figures/ranking_comparison.pdf>] [7 <./figures/masking_results.pdf>] (./manuscript.bbl
+[6 <./figures/ranking_comparison.pdf>] [7 <./figures/masking_results.pdf>]
+(./manuscript.bbl
 Underfull \hbox (badness 1888) in paragraph at lines 10--13
 []\T1/ntxtlf/m/n/10 Anand, A.; Es-kan-dari, A.; Rah-sno, E.; and Zulk-er-
 
 Underfull \hbox (badness 1540) in paragraph at lines 10--13
 \T1/ntxtlf/m/n/10 nine, F. 2026.  ASMa: Asym-met-ric Spatio-temporal
-) [8] (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/psnfss/t1pcr.fd)
-Underfull \hbox (badness 10000) in paragraph at lines 337--338
-\T1/ntxtlf/m/n/10 The saved \T1/pcr/m/n/10 source_id \T1/ntxtlf/m/n/10 field iden-ti-fies an
+) [8]
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/psnfss/t1pcr.fd)
+Underfull \hbox (badness 10000) in paragraph at lines 341--342
+\T1/ntxtlf/m/n/10 The saved \T1/pcr/m/n/10 source_id \T1/ntxtlf/m/n/10 field id
+en-ti-fies an
 
-Underfull \hbox (badness 10000) in paragraph at lines 337--338
+Underfull \hbox (badness 10000) in paragraph at lines 341--342
 \T1/ntxtlf/m/n/10 orig-i-nal record-ing. The method iden-tity is
 
-Underfull \hbox (badness 10000) in paragraph at lines 337--338
+Underfull \hbox (badness 10000) in paragraph at lines 341--342
 \T1/pcr/m/n/10 medwm-reference-masking-v2\T1/ntxtlf/m/n/10 , and the fit-ted
-[9{/private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/enc/dvips/base/8r.enc}] [10]
-Underfull \hbox (badness 10000) in paragraph at lines 430--431
+[9{/usr/local/texlive/2026basic/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+[10]
+Underfull \hbox (badness 10000) in paragraph at lines 434--435
 []\T1/ntxtlf/m/n/10 Original GAVD videos re-main un-der
 
-Underfull \hbox (badness 10000) in paragraph at lines 430--431
+Underfull \hbox (badness 10000) in paragraph at lines 434--435
 \T1/pcr/m/n/10 data/videos-gavd\T1/ntxtlf/m/n/10 , with ver-i-fied paths reused
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 []\T1/ntxtlf/m/n/10 The builder reads only com-pleted,
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 hash-verified runs. Ed-itable prose is
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/pcr/m/n/10 docs/draft03/manuscript_source.md\T1/ntxtlf/m/n/10 ;
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 its sep-a-rate gen-er-a-tor is
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/pcr/m/n/10 scripts/build_next_draft03.py\T1/ntxtlf/m/n/10 . The older
 
-Underfull \hbox (badness 2318) in paragraph at lines 438--439
+Underfull \hbox (badness 2318) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 com-pat-i-bil-ity com-mand con-tin-ues to write pre-served
 
-Underfull \hbox (badness 1005) in paragraph at lines 438--439
+Underfull \hbox (badness 1005) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 Gen-er-ated Mark-down, La-TeX, PDF, ref-er-ences, vec-tor
-[11 <./figures/motion_and_error.pdf>] [12] (./manuscript.aux) )
-(see the transcript file for additional information)</private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmb.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmr.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on manuscript.pdf (12 pages, 323796 bytes).
+[11 <./figures/motion_and_error.pdf>]
+
+Package natbib Warning: There were undefined citations.
+
+[12] (./manuscript.aux
+
+Package natbib Warning: Citation(s) may have changed.
+(natbib)                Rerun to get citations correct.
+
+)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )
+(see the transcript file for additional information)</usr/local/texlive/2026bas
+ic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/202
+6basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/
+2026basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texli
+ve/2026basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/tex
+live/2026basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></Users/pmu
+i/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/fonts/type1/urw/
+courier/ucrr8a.pfb></Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolcha
+in/texmf-home/fonts/type1/public/newtx/ztmb.pfb></Users/pmui/dev/paper-orchestr
+a/datasets/aaai-astad/toolchain/texmf-home/fonts/type1/public/newtx/ztmr.pfb></
+Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/fonts/t
+ype1/public/newtx/ztmri.pfb>
+Output written on manuscript.pdf (12 pages, 537882 bytes).
 Transcript written on manuscript.log.
 
 
-COMMAND: /tmp/medwm-tools/TinyTeX/bin/universal-darwin/bibtex manuscript
+COMMAND: /Library/TeX/texbin/bibtex manuscript
 This is BibTeX, Version 0.99e (TeX Live 2026)
 The top-level auxiliary file: manuscript.aux
 The style file: aaai2027.bst
 Database file #1: references.bib
 
 
-COMMAND: /tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
+COMMAND: /Library/TeX/texbin/pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
 This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
  restricted \write18 enabled.
 entering extended mode
 (./manuscript.tex
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-09-09>
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/article.cls
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/article.cls
 Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (./aaai2027.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/size10.clo))
+(./aaai2027.sty
 Conference Style for AAAI for LaTeX 2e
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/newtx/newtxtext.sty `newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes and its extensions (msharpe) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/xpatch/xpatch.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/l3kernel/expl3.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/l3packages/xparse/xparse.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/xcolor/xcolor.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/xkeyval/xkeyval.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/xkeyval.tex (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/xkvutils.tex (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/keyval.tex)))) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/textcomp.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xstring/xstring.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xstring/xstring.tex)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/ifthen.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/carlisle/scalefnt.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/kastrup/binhex.tex) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/fontaxes/fontaxes.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/figureversions/figureversions.sty))) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/psnfss/helvet.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/psnfss/courier.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/placeins/placeins.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/url/url.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg))) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/natbib/natbib.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/caption/caption.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/caption/caption3.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/booktabs/booktabs.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/fontenc.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/newtx/newtxtext.sty
+`newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes a
+nd its extensions (msharpe)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/xpatch/xpatch.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3kernel/expl3.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3backend/l3backend-pdftex.d
+ef))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/etoolbox/etoolbox.sty))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/xkeyval/xkeyval.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xkeyval/xkeyval.tex
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xkeyval/xkvutils.tex
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xkeyval/keyval.tex))))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/textcomp.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xstring/xstring.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xstring/xstring.tex))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/carlisle/scalefnt.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/kastrup/binhex.tex)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/fontaxes/fontaxes.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/fontaxes/fontaxes-v1.sty)))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/psnfss/helvet.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/psnfss/courier.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/placeins/placeins.sty))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/url/url.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/natbib/natbib.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/caption/caption.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/caption/caption3.sty))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/booktabs/booktabs.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsmath.sty
 For additional information on amsmath, use the `?' option.
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsgen.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsbsy.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsopn.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/tools/array.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/newtx/t1ntxtlf.fd) (./manuscript.aux) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
-Underfull \vbox (badness 10000) has occurred while \output is active [1{/private/tmp/medwm-tools/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc}] [2 <./figures/observation_task.pdf>] [3 <./figures/forecast_example.pdf>]
-Underfull \vbox (badness 4713) has occurred while \output is active [4] [5]
-Underfull \hbox (badness 1231) in paragraph at lines 246--247
+
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amstext.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsgen.sty))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsbsy.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsopn.sty))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/tools/array.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/newtx/t1ntxtlf.fd) (./manuscript.aux)
+(/usr/local/texlive/2026basic/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.s
+ty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+))
+Underfull \vbox (badness 10000) has occurred while \output is active [1{/Users/
+pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-var/fonts/map/pdft
+ex/updmap/pdftex.map}{/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolc
+hain/texmf-home/fonts/enc/dvips/newtx/ntx-ec-tlf.enc}] [2 <./figures/observatio
+n_task.pdf>] [3 <./figures/forecast_example.pdf>]
+Underfull \vbox (badness 4713) has occurred while \output is active [4]
+[5]
+Underfull \hbox (badness 1231) in paragraph at lines 250--251
 []\T1/ntxtlf/m/n/10 Shared pre-fix dropout, small co-or-di-nate noise, and
-[6 <./figures/ranking_comparison.pdf>] [7 <./figures/masking_results.pdf>] (./manuscript.bbl
-Underfull \hbox (badness 1888) in paragraph at lines 10--13
+[6 <./figures/ranking_comparison.pdf>] [7 <./figures/masking_results.pdf>]
+(./manuscript.bbl
+Underfull \hbox (badness 1888) in paragraph at lines 12--16
 []\T1/ntxtlf/m/n/10 Anand, A.; Es-kan-dari, A.; Rah-sno, E.; and Zulk-er-
 
-Underfull \hbox (badness 1540) in paragraph at lines 10--13
+Underfull \hbox (badness 1540) in paragraph at lines 12--16
 \T1/ntxtlf/m/n/10 nine, F. 2026.  ASMa: Asym-met-ric Spatio-temporal
-) [8] (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/psnfss/t1pcr.fd)
-Underfull \hbox (badness 10000) in paragraph at lines 337--338
-\T1/ntxtlf/m/n/10 The saved \T1/pcr/m/n/10 source_id \T1/ntxtlf/m/n/10 field iden-ti-fies an
+) [8]
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/psnfss/t1pcr.fd)
+Underfull \hbox (badness 10000) in paragraph at lines 341--342
+\T1/ntxtlf/m/n/10 The saved \T1/pcr/m/n/10 source_id \T1/ntxtlf/m/n/10 field id
+en-ti-fies an
 
-Underfull \hbox (badness 10000) in paragraph at lines 337--338
+Underfull \hbox (badness 10000) in paragraph at lines 341--342
 \T1/ntxtlf/m/n/10 orig-i-nal record-ing. The method iden-tity is
 
-Underfull \hbox (badness 10000) in paragraph at lines 337--338
+Underfull \hbox (badness 10000) in paragraph at lines 341--342
 \T1/pcr/m/n/10 medwm-reference-masking-v2\T1/ntxtlf/m/n/10 , and the fit-ted
-[9{/private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/enc/dvips/base/8r.enc}] [10]
-Underfull \hbox (badness 10000) in paragraph at lines 430--431
+[9{/usr/local/texlive/2026basic/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+[10]
+Underfull \hbox (badness 10000) in paragraph at lines 434--435
 []\T1/ntxtlf/m/n/10 Original GAVD videos re-main un-der
 
-Underfull \hbox (badness 10000) in paragraph at lines 430--431
+Underfull \hbox (badness 10000) in paragraph at lines 434--435
 \T1/pcr/m/n/10 data/videos-gavd\T1/ntxtlf/m/n/10 , with ver-i-fied paths reused
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 []\T1/ntxtlf/m/n/10 The builder reads only com-pleted,
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 hash-verified runs. Ed-itable prose is
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/pcr/m/n/10 docs/draft03/manuscript_source.md\T1/ntxtlf/m/n/10 ;
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 its sep-a-rate gen-er-a-tor is
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/pcr/m/n/10 scripts/build_next_draft03.py\T1/ntxtlf/m/n/10 . The older
 
-Underfull \hbox (badness 2318) in paragraph at lines 438--439
+Underfull \hbox (badness 2318) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 com-pat-i-bil-ity com-mand con-tin-ues to write pre-served
 
-Underfull \hbox (badness 1005) in paragraph at lines 438--439
+Underfull \hbox (badness 1005) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 Gen-er-ated Mark-down, La-TeX, PDF, ref-er-ences, vec-tor
-[11 <./figures/motion_and_error.pdf>] [12] (./manuscript.aux) )
-(see the transcript file for additional information)</private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmb.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmr.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on manuscript.pdf (12 pages, 323796 bytes).
+[11 <./figures/motion_and_error.pdf>] [12] (./manuscript.aux)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )
+(see the transcript file for additional information)</usr/local/texlive/2026bas
+ic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/202
+6basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/
+2026basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texli
+ve/2026basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/tex
+live/2026basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></Users/pmu
+i/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/fonts/type1/urw/
+courier/ucrr8a.pfb></Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolcha
+in/texmf-home/fonts/type1/public/newtx/ztmb.pfb></Users/pmui/dev/paper-orchestr
+a/datasets/aaai-astad/toolchain/texmf-home/fonts/type1/public/newtx/ztmr.pfb></
+Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/fonts/t
+ype1/public/newtx/ztmri.pfb>
+Output written on manuscript.pdf (12 pages, 538018 bytes).
 Transcript written on manuscript.log.
 
 
-COMMAND: /tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
+COMMAND: /Library/TeX/texbin/pdflatex -interaction=nonstopmode -halt-on-error manuscript.tex
 This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
  restricted \write18 enabled.
 entering extended mode
 (./manuscript.tex
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-09-09>
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/article.cls
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/article.cls
 Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (./aaai2027.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/size10.clo))
+(./aaai2027.sty
 Conference Style for AAAI for LaTeX 2e
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/newtx/newtxtext.sty `newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes and its extensions (msharpe) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/xpatch/xpatch.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/l3kernel/expl3.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/l3packages/xparse/xparse.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/xcolor/xcolor.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/xkeyval/xkeyval.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/xkeyval.tex (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/xkvutils.tex (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/keyval.tex)))) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/textcomp.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xstring/xstring.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/xstring/xstring.tex)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/base/ifthen.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/carlisle/scalefnt.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/generic/kastrup/binhex.tex) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/fontaxes/fontaxes.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/figureversions/figureversions.sty))) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/psnfss/helvet.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/psnfss/courier.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/placeins/placeins.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/url/url.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg))) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/natbib/natbib.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/caption/caption.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/caption/caption3.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/booktabs/booktabs.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/fontenc.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/newtx/newtxtext.sty
+`newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes a
+nd its extensions (msharpe)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/xpatch/xpatch.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3kernel/expl3.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3backend/l3backend-pdftex.d
+ef))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/etoolbox/etoolbox.sty))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/xkeyval/xkeyval.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xkeyval/xkeyval.tex
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xkeyval/xkvutils.tex
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xkeyval/keyval.tex))))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/textcomp.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xstring/xstring.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/xstring/xstring.tex))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/carlisle/scalefnt.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/g
+eneric/kastrup/binhex.tex)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/fontaxes/fontaxes.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/fontaxes/fontaxes-v1.sty)))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/psnfss/helvet.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/psnfss/courier.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/placeins/placeins.sty))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/url/url.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/natbib/natbib.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/caption/caption.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/caption/caption3.sty))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/booktabs/booktabs.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsmath.sty
 For additional information on amsmath, use the `?' option.
-(/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsgen.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsbsy.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsopn.sty)) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/tools/array.sty) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/newtx/t1ntxtlf.fd) (./manuscript.aux) (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
-Underfull \vbox (badness 10000) has occurred while \output is active [1{/private/tmp/medwm-tools/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc}] [2 <./figures/observation_task.pdf>] [3 <./figures/forecast_example.pdf>]
-Underfull \vbox (badness 4713) has occurred while \output is active [4] [5]
-Underfull \hbox (badness 1231) in paragraph at lines 246--247
+
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amstext.sty
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsgen.sty))
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsbsy.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/amsmath/amsopn.sty))
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/tools/array.sty)
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/newtx/t1ntxtlf.fd) (./manuscript.aux)
+(/usr/local/texlive/2026basic/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.s
+ty
+(/usr/local/texlive/2026basic/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+))
+Underfull \vbox (badness 10000) has occurred while \output is active [1{/Users/
+pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-var/fonts/map/pdft
+ex/updmap/pdftex.map}{/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolc
+hain/texmf-home/fonts/enc/dvips/newtx/ntx-ec-tlf.enc}] [2 <./figures/observatio
+n_task.pdf>] [3 <./figures/forecast_example.pdf>]
+Underfull \vbox (badness 4713) has occurred while \output is active [4]
+[5]
+Underfull \hbox (badness 1231) in paragraph at lines 250--251
 []\T1/ntxtlf/m/n/10 Shared pre-fix dropout, small co-or-di-nate noise, and
-[6 <./figures/ranking_comparison.pdf>] [7 <./figures/masking_results.pdf>] (./manuscript.bbl
-Underfull \hbox (badness 1888) in paragraph at lines 10--13
+[6 <./figures/ranking_comparison.pdf>] [7 <./figures/masking_results.pdf>]
+(./manuscript.bbl
+Underfull \hbox (badness 1888) in paragraph at lines 12--16
 []\T1/ntxtlf/m/n/10 Anand, A.; Es-kan-dari, A.; Rah-sno, E.; and Zulk-er-
 
-Underfull \hbox (badness 1540) in paragraph at lines 10--13
+Underfull \hbox (badness 1540) in paragraph at lines 12--16
 \T1/ntxtlf/m/n/10 nine, F. 2026.  ASMa: Asym-met-ric Spatio-temporal
-) [8] (/private/tmp/medwm-tools/TinyTeX/texmf-dist/tex/latex/psnfss/t1pcr.fd)
-Underfull \hbox (badness 10000) in paragraph at lines 337--338
-\T1/ntxtlf/m/n/10 The saved \T1/pcr/m/n/10 source_id \T1/ntxtlf/m/n/10 field iden-ti-fies an
+) [8]
+(/Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/tex/l
+atex/psnfss/t1pcr.fd)
+Underfull \hbox (badness 10000) in paragraph at lines 341--342
+\T1/ntxtlf/m/n/10 The saved \T1/pcr/m/n/10 source_id \T1/ntxtlf/m/n/10 field id
+en-ti-fies an
 
-Underfull \hbox (badness 10000) in paragraph at lines 337--338
+Underfull \hbox (badness 10000) in paragraph at lines 341--342
 \T1/ntxtlf/m/n/10 orig-i-nal record-ing. The method iden-tity is
 
-Underfull \hbox (badness 10000) in paragraph at lines 337--338
+Underfull \hbox (badness 10000) in paragraph at lines 341--342
 \T1/pcr/m/n/10 medwm-reference-masking-v2\T1/ntxtlf/m/n/10 , and the fit-ted
-[9{/private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/enc/dvips/base/8r.enc}] [10]
-Underfull \hbox (badness 10000) in paragraph at lines 430--431
+[9{/usr/local/texlive/2026basic/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+[10]
+Underfull \hbox (badness 10000) in paragraph at lines 434--435
 []\T1/ntxtlf/m/n/10 Original GAVD videos re-main un-der
 
-Underfull \hbox (badness 10000) in paragraph at lines 430--431
+Underfull \hbox (badness 10000) in paragraph at lines 434--435
 \T1/pcr/m/n/10 data/videos-gavd\T1/ntxtlf/m/n/10 , with ver-i-fied paths reused
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 []\T1/ntxtlf/m/n/10 The builder reads only com-pleted,
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 hash-verified runs. Ed-itable prose is
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/pcr/m/n/10 docs/draft03/manuscript_source.md\T1/ntxtlf/m/n/10 ;
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 its sep-a-rate gen-er-a-tor is
 
-Underfull \hbox (badness 10000) in paragraph at lines 438--439
+Underfull \hbox (badness 10000) in paragraph at lines 442--443
 \T1/pcr/m/n/10 scripts/build_next_draft03.py\T1/ntxtlf/m/n/10 . The older
 
-Underfull \hbox (badness 2318) in paragraph at lines 438--439
+Underfull \hbox (badness 2318) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 com-pat-i-bil-ity com-mand con-tin-ues to write pre-served
 
-Underfull \hbox (badness 1005) in paragraph at lines 438--439
+Underfull \hbox (badness 1005) in paragraph at lines 442--443
 \T1/ntxtlf/m/n/10 Gen-er-ated Mark-down, La-TeX, PDF, ref-er-ences, vec-tor
 [11 <./figures/motion_and_error.pdf>] [12] (./manuscript.aux) )
-(see the transcript file for additional information)</private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmb.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmr.pfb></private/tmp/medwm-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on manuscript.pdf (12 pages, 323796 bytes).
+(see the transcript file for additional information)</usr/local/texlive/2026bas
+ic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/202
+6basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/
+2026basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texli
+ve/2026basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/tex
+live/2026basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></Users/pmu
+i/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/fonts/type1/urw/
+courier/ucrr8a.pfb></Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolcha
+in/texmf-home/fonts/type1/public/newtx/ztmb.pfb></Users/pmui/dev/paper-orchestr
+a/datasets/aaai-astad/toolchain/texmf-home/fonts/type1/public/newtx/ztmr.pfb></
+Users/pmui/dev/paper-orchestra/datasets/aaai-astad/toolchain/texmf-home/fonts/t
+ype1/public/newtx/ztmri.pfb>
+Output written on manuscript.pdf (12 pages, 538018 bytes).
 Transcript written on manuscript.log.
 

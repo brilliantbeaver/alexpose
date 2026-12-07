@@ -16,6 +16,8 @@
 
 \usepackage{array}
 
+\pdfinfo{/TemplateVersion (2027.2)}
+
 \frenchspacing
 
 \urlstyle{rm}
@@ -26,9 +28,11 @@
 
 \title{Separating Movement Prediction from Gait Anomaly Detection: A Reference-Controlled Benchmark}
 
-\author{AlexPose Research Team}
+\author{Alexander Mui\textsuperscript{\rm 1}, Theodore Mui\textsuperscript{\rm 2}, Phil Mui\textsuperscript{\rm 3}}
 
-\affiliations{Author names and affiliations to be confirmed before submission}
+\affiliations{\textsuperscript{\rm 1} Aspiring Scholars Directed Research Program\\
+\textsuperscript{\rm 2} Stanford University\\
+\textsuperscript{\rm 3} Salesforce AI Research}
 
 \begin{document}
 
@@ -82,7 +86,7 @@ The complete GAVD inventory contains 1,874 annotation-defined walking sequences.
 
 \begin{table}[t]
 \centering
-\footnotesize
+\small
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{>{\raggedright\arraybackslash}p{0.43\columnwidth}rrr}
 \toprule
@@ -201,7 +205,7 @@ The forecasting advantage also persists when each normal gait sequence receives 
 
 \begin{table}[t]
 \centering
-\footnotesize
+\small
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{>{\raggedright\arraybackslash}p{0.43\columnwidth}rr}
 \toprule
@@ -283,7 +287,7 @@ For medical world models, the contribution is a tested movement-observation benc
 
 \begin{table*}[t]
 \centering
-\footnotesize
+\small
 \begin{tabular}{lrr}
 \toprule
 Every declared forecast & MSE x1,000 & 95\% interval \\
@@ -370,7 +374,7 @@ Excess-error scores compare the learned forecast with repeating the last pose on
 
 \begin{table}[t]
 \centering
-\footnotesize
+\small
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{>{\raggedright\arraybackslash}p{0.43\columnwidth}rrr}
 \toprule
@@ -397,7 +401,7 @@ The score file preserves historical directions rather than choosing favorable di
 
 \begin{table*}[t]
 \centering
-\footnotesize
+\small
 \begin{tabular}{lrrr}
 \toprule
 External score & AUROC & 95\% interval & AP \\
