@@ -12,7 +12,7 @@ The main ranking result uses one annotated comparison figure with two plainly ex
 
 ## Identities and reproduction
 
-The reporting revision uses `medwm-reference-v2-draft03-evidence-v3` and publication identity `medwm-reference-v2-draft03-publication-v3`. The method remains `medwm-reference-masking-v2`. No model, cohort gate, fold, pose cache, frozen prediction, or primary score is replaced. The new weighting analysis is `reference-v2-sequence-scale-posthoc-v2`; its first metadata-check failure is preserved separately.
+The reporting revision uses `medwm-reference-v2-draft03-evidence-v3` and publication identity `medwm-reference-v2-draft03-publication-v5`. The method remains `medwm-reference-masking-v2`. No model, cohort gate, fold, pose cache, frozen prediction, or primary score is replaced. The new weighting analysis is `reference-v2-sequence-scale-posthoc-v2`; its first metadata-check failure is preserved separately.
 
 The [pre-revision snapshot](revisions/sequence_scale_before_v2/snapshot_manifest.json) preserves the previous paper, figures, generator, build evidence, and acceptance record. Additional snapshots preserve notebook26 and its generator. Draft01, draft02, and notebooks00–16 remain intact. The old `scripts/build_draft03.py` still writes preserved draft02.
 
@@ -26,7 +26,7 @@ With the experiment's Python 3.12 environment and declared local runs, execute f
 
 The builder verifies manifests and writes Markdown, LaTeX, tables, evidence, and editable SVG/vector PDF figures without fitting models. The [build record](build_record.json) retains compiler and render commands. Flags `--pdftex` and `--render-python` support equivalent tools. Notebook26 independently rebuilds six tables and five SVGs. Example selection rules remain fixed. Page renders, text, contact sheet, and boundary checks are under `rendered/`.
 
-Earlier full-study acceptance remains tied to its original hashes. A separate [reporting acceptance](reporting_acceptance.json) identifies this exact revised paper and assessment. Material changes reopen checks. Author information and submission choices remain to be completed; no submission is performed.
+The [reporting review](reporting_acceptance.json) covers publication v3. Publication v5 updates the authors and affiliations in the AAAI layout introduced in v4. The [build record](build_record.json) identifies the recompiled PDF and tested Overleaf package.
 
 ## Generalizability
 
@@ -35,3 +35,5 @@ Earlier full-study acceptance remains tied to its original hashes. A separate [r
 External coded-participant transfer adds a different acquisition setting. Age, native frame rate, view, markers, person selection, retention, and the change from video to participant-averaged calibration units remain possible influences. This work tests movement observations and short-term prediction, rather than disease progression or treatment simulation.
 
 The [official Med-WM call](https://med-wm.github.io/aaai27-mwm/) includes dynamics, datasets, benchmarks, uncertainty, and validation. [REVIEWER.md](REVIEWER.md) explains the contribution and remaining novelty questions without assigning acceptance odds.
+
+Upload the [source ZIP](../overleaf/medwm-draft03.zip) to Overleaf with `main.tex` as the main file. The [packaging script](../../scripts/package_overleaf.py) rebuilds the ZIPs from the published LaTeX sources. Regenerating print figures from their editable SVG files uses `rsvg-convert` and `pdftocairo`.

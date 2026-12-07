@@ -1,51 +1,33 @@
-# Reference-aware gait prediction and anomaly detection
+# Forecasting the next step from gait video
 
-Open the [current 40-slide illustrated tutorial](reference_v2.html) or its [vector PDF](reference_v2.pdf). [tutorial.html](tutorial.html) opens the current deck. The slides explain the completed `medwm-reference-masking-v2` study in full sentences, with editable diagrams, real observation masks, complete comparison arms, and evidence links beneath each page.
+Open the [24-slide illustrated tutorial](draft04.html) or download its [searchable vector PDF](draft04.pdf). The HTML works offline and links each result to its local evidence. Use the arrow keys or the navigation buttons to move between slides. The [tutorial entry point](tutorial.html) opens this version.
 
-Current-posture prediction reduces held-out normal-source error by 40.8% relative to persistence. This useful forecasting capability is distinct from anomaly ranking: the locked conditional two-sided detector has within-fold source AUROC 0.462, compared with 0.811 for low motion. Frozen external transfer has coded-participant AUROC 0.591 versus 0.762 for the same comparator. The deck retains the paired uncertainty, stronger current-posture forecast, masking controls, and acquisition explanations that determine those findings' meaning.
+The new study starts with an observable question. If a model knows the current posture and the amount of recent movement, does knowing the direction of that movement improve a forecast? The model responded strongly when the signs were reversed. Adding signed slopes to a separately trained model produced little change in mean error across 26 normal recording groups. For the sixteen-sample posture model, forecasts lost to persistence on 90 exercise recording groups. They improved on persistence in the other six contexts combined. Removing 42 windows with overlapping annotations from one recording preserved these directions. On 202 groups in seven additional GAVD contexts, taking half the learned step gave lower average error than holding the pose or taking the full step. The eight-sample half-step advantage also persisted without exercise. A weight estimated from movement earlier in the same clip gave a similar average error. [Exercise sensitivity](../artifacts/draft04_coverage/exercise_transport_sensitivity.csv) · [Fixed half-step comparisons](../artifacts/draft04_adaptive/adaptive_half_contrasts.csv)
 
-Two added mean-prior controls have their own post hoc analysis identity. Current-posture prediction outperforms both a constant normal future pose and the latest anchor plus normal mean displacement on the same held-out normal sources. Slide 19 marks those outcome-exposed diagnostic comparisons with orange diamonds and preserves their distinction from the original core questions.
-
-## Follow the argument
-
-| Slides | Purpose |
+| Slides | What the reader can follow |
 | --- | --- |
-| 1–5 | State the contribution, physiological motivation, independent units, and full-inventory attrition. |
-| 6–10 | Explain Ambient ingestion, native frame numbering, the 16-past/8-future contract, body reference, missingness, and hierarchical error. |
-| 11–13 | Define strong forecasting alternatives, the compact posture/velocity/dispersion/support state, and grouped evaluation. |
-| 14–17 | Show the seven masks, real observation support, protected anchors, geometry controls, and shared neural training. |
-| 18–23 | Report forecasting, paired effects, every mask, repeated partitions, and the movement-amount diagnostic. |
-| 24–28 | Explain disjoint calibration and ranking, then display the primary endpoint and every fold. |
-| 29–31 | Report shared observation stresses, view/matching, and feature diagnostics. |
-| 32–37 | Explain external preparation and participant aggregation, complete transfer controls, domain shift, and the pre-score identity sensitivity. |
-| 38–40 | Connect notebooks 20–26, gated extensions, and immutable evidence identities. |
+| 1 to 6 | The observation timeline, neurological motivation, full GAVD attrition and a measured sequence of six body postures establish what the camera captures. |
+| 7 to 10 | The feature comparison and reversal check distinguish reliance on a direction from the extra forecast skill it provides. |
+| 11 to 14 | The normal-trained transition is evaluated across recording contexts. A three-block experiment compares a fixed half step with a weight estimated from the observed past. |
+| 15 to 22 | The earlier benchmark explains its full-image extraction, source grouping, masking, trajectory example, anomaly ranking and frozen transfer. |
+| 23 and 24 | A fixed movement cutoff transfers to a separate dataset, and the closing slide explains what the results support. |
 
-The internal cohort contains 2,815 windows from 456 sequences and 91 source videos, including 29 normal sources. External transfer contains 773 windows from 168 recordings and 90 dataset-coded participants, including 27 normal, 49 osteoarthritis, and 14 Parkinson participants. These are different populations and grouping units; the deck never adds their counts into one sample size.
+## What the two cohorts measure
 
-GAVD supports a heterogeneous public-video benchmark, but GAVD alone does not establish patient-disjoint, site-disjoint, or prospective clinical generalization. Source IDs are not verified patient IDs, annotation folders are not independently confirmed diagnoses, and all local normal sources already lie in the five-label scope. External coded grouping adds a different dataset, while age, native frame rate, framing, observation attrition, uncertain identity continuity, and possible undetected overlap still limit clinical claims.
+The expanded study uses 4,458 nonoverlapping windows from 1,376 sequences, 315 original uploads and 275 related recording groups. The five requested labels contribute 1,318 windows from 469 sequences and 78 groups. There are 26 normal groups. The seven additional folder labels are abnormal, antalgic, exercise, inebriated, pregnant, prosthetic and style. They broaden observable movement and recording contexts. Their names do not establish seven additional neurological diagnoses. One window lacked the support required by the shorter-origin mixture experiment.
 
-## Reproduce the deck
+The earlier benchmark used a full-image detector, person-box checks and a different window procedure. It retained 2,815 windows, 456 sequences and 91 original recording groups. Its frozen external test used 90 coded participants with normal, osteoarthritis and Parkinson’s annotations. The slide headings and captions identify the applicable cohort. The current data support comparisons across recordings. Unknown person overlap, unverified clinical labels and acquisition differences limit generalization to patients. [Expanded cohort and coverage](../docs/draft04/cohort.md) · [Earlier cohort](../docs/draft03/cohort.csv)
 
-From the repository root, use the experiment's Python 3.12 environment:
+## Rebuild the tutorial
+
+From the repository root, use Python with NumPy and a local installation of Chrome or Chromium. The project environment supplies NumPy. The following command selects it from the repository root.
 
 ```bash
-experiments/aaai-worldmodels/.venv/bin/python experiments/aaai-worldmodels/scripts/build_reference_v2_slides.py
+uv run --project experiments/aaai-worldmodels python experiments/aaai-worldmodels/scripts/build_draft04_slides.py
 ```
 
-The generator refuses missing, incomplete, synthetic-only, or hash-mismatched inputs. It requires these completed local runs:
+This checkout also rebuilt the deck using the existing Python 3.12 environment at `experiments/aaai-astad/.venv/bin/python` with the same script.
 
-- `reference-v2-core-v1` supplies forecasting, all mask/seed candidates, separate calibration families, and source-level ranking.
-- `reference-v2-transfer-v1` supplies frozen external scoring without target-domain adaptation.
-- `reference-v2-robustness-v1` supplies shared corruption, view/matching, and feature diagnostics.
-- `reference-v2-identity-sensitivity-v1` supplies the separately declared participant exclusion analysis.
-- `reference-v2-mean-prior-posthoc-v1` supplies the added outcome-exposed constant-pose and mean-displacement controls.
+The [generator](../scripts/build_draft04_slides.py) reads the earlier publication tables and the completed draft04 cohort, directional, mixture and cutoff results. It checks the coordinate-archive and window-index hashes before drawing the selected real pose strip. SVG text, lines and landmarks remain editable in the HTML. The PDF preserves text and vector paths. Chrome is required only for PDF export. Set `CHROME_BIN` to its executable if it is installed in a nonstandard location, or append `--html-only` to build the browser version.
 
-The audited cohort and prepared pose caches must also be available for the real-mask example. The example uses the first source, sequence, and window in lexical identity order with mask seed 27. The calibration diagram uses the first component in the frozen calibration index. Neither illustration is selected for model performance. The generator fits no model, downloads no media, and never changes run artifacts.
-
-The [source generator](../scripts/build_reference_v2_slides.py) produces [editable SVG, PDF, and PNG pages](reference_v2_images/), the [complete slide source](reference_v2_source.json), the HTML navigator, and the PDF. [The manifest](reference_v2_manifest.json) pins generator, input, and output hashes. [Numeric checks](reference_v2_numeric_checks.json) independently replay the four principal ranking points with scikit-learn and every normal eight-offset forecast mean from source rows. [Layout checks](reference_v2_layout_checks.json) test rendered text against its declared containers. [The visual review](reference_v2_visual_review.md) records actual page inspection separately from programmatic checks.
-
-The 95% intervals resample source components or coded participants and condition on saved fitted models. They do not include full model-development uncertainty, complete retraining variation, unknown participant overlap, or clinical measurement error. Seven or eight normal calibration sources give coarse empirical ranks, without automatic conformal coverage or a supported clinical threshold.
-
-## Preserved decks
-
-The [iteration02 HTML](iteration02.html), [iteration02 PDF](iteration02.pdf), [restart HTML](restart.html), [restart PDF](restart.pdf), and [pre-restart entry point](tutorial_before_restart.html) retain their original study identities and evidence boundaries. The iteration02 masking diagrams were proposals; the new reference-v2 deck reports a completed comparison under its own identity. Historical results and proposed extensions are not relabeled as new executed evidence.
+To follow the underlying calculations, open [the direction notebook](../27_motion_direction_forecasting.ipynb), [the full GAVD coverage and transport notebook](../28_gavd_coverage_and_transport.ipynb), [the adaptive transition notebook](../29_adaptive_posture_forecasting.ipynb) and [the external threshold notebook](../30_threshold_transport.ipynb). The [three-page short paper](../docs/draft04/draft-short/main.pdf), [six-page full paper](../docs/draft04/manuscript.pdf), [accessible manuscript text](../docs/draft04/manuscript.md) and [draft04 guide](../docs/draft04/README.md) present the full study and supporting evidence. For the full earlier comparison, use the [40-slide reference tutorial](reference_v2.html) or its [PDF](reference_v2.pdf). The [iteration02](iteration02.html) and [restart](restart.html) decks retain their earlier research questions.

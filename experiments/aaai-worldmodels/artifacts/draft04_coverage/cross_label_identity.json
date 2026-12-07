@@ -1,0 +1,25 @@
+{
+  "identity": "draft04-cross-label-overlap-sensitivity-v1",
+  "inclusive_native_ranges": true,
+  "original_windows": 4458,
+  "retained_windows": 4416,
+  "excluded_windows": 42,
+  "excluded_sources": [
+    "wRntYsztIEY"
+  ],
+  "normal_windows_excluded": 0,
+  "source_code_sha256": "7849a5b79c25478ecfd6d6f80ea98836137494f336f418e78f6face3a99adab9",
+  "inputs": {
+    "artifacts/draft04_coverage/cohort_identity.json": "6697df44ae7f346abce2435e6c8c7e3041c0a1cead23dd9efe26335cab6fa1aa",
+    "artifacts/draft04_coverage/transport_identity.json": "bd89a42c998a4ff828cfa7736146666edd1cfd3a904aa0159e4096ab9f738e3a",
+    "artifacts/draft04_adaptive/adaptive_manifest.json": "60628a26e566049fb18c76dc1b5c40488feb536dc854d022c94da2d936af9794",
+    "worldmodels/draft04_direction.py": "49a9f62d6eaf0b77f08a085a491f9bebdeeec53519690740a44e4ab9b64c474f"
+  },
+  "outputs": {
+    "cross_label_intersections.csv": "ada55b256b2869b0fbfab4898d98943d81dc5f9a4fc2ba931afa5d4419f22cef",
+    "cross_label_transport.csv": "7d2fbfc6a5e3ad7822ba4221db4e768cea930ef5d915a59a5a3084d804f28542",
+    "cross_label_mixture.csv": "f8d1f2d15e899a1622637feed9bcab33546948efc5f7fa4ee5c8fc61849258fe",
+    "cross_label_direction.csv": "b6f7788b6a3a256850251ce6a90e57aa19a3c8a5ad616cb3890194d790f1a0d8",
+    "exercise_transport_sensitivity.csv": "c6ab35e9bc43204448f33fd577718cb6d5b2d05d1f5202844b9cbae1169be8c2"
+  }
+}

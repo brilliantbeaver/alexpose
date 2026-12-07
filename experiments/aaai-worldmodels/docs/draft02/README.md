@@ -22,4 +22,6 @@ The build uses immutable `restart-dynamics-v1` and `restart-full10hz-v1` artifac
 
 [The claim ledger](claim_ledger.json) separates supported findings from unestablished stronger claims. [The post hoc audit](posthoc_score_audit.json) records exact inputs, score directions, paired bootstrap settings, condition results, and within-fold rankings. [The build record](build_record.json) and [render checks](rendered/checks.json) identify what actually ran. Figures are editable SVG and vector PDF in `figures/`.
 
-The PDF is an internal manuscript with placeholder author details. The official workshop accepts a short-paper body of 2 to 4 pages or a full-paper body of 6 to 8 pages, excluding references and appendices: [official call](https://med-wm.github.io/aaai27-mwm/). The renderer reports actual page counts. No submission has been performed.
+The PDF lists the three authors and their respective affiliations. The official workshop accepts a short-paper body of 2 to 4 pages or a full-paper body of 6 to 8 pages, excluding references and appendices: [official call](https://med-wm.github.io/aaai27-mwm/). The renderer reports actual page counts. No submission has been performed.
+
+Upload the [source ZIP](../overleaf/medwm-draft02.zip) to Overleaf with `main.tex` as the main file. The [packaging script](../../scripts/package_overleaf.py) rebuilds the ZIPs from the published LaTeX sources. Regenerating print figures from their editable SVG files uses `rsvg-convert` and `pdftocairo`.

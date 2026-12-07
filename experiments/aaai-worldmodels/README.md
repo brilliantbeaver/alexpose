@@ -1,4 +1,10 @@
-# A reference-controlled benchmark for gait observation models
+# Gait observation models for the Med-WM workshop
+
+The [draft 04 guide](docs/draft04/README.md) contains the recommended [three-page empirical paper](docs/draft04/draft-short/main.pdf), [short-paper Overleaf ZIP](docs/draft04/draft-short/overleaf.zip), [six-page full paper](docs/draft04/manuscript.pdf), [full-paper Overleaf ZIP](docs/draft04/medwm-draft04-overleaf.zip), and [illustrated tutorial](slides/draft04.html). The [submission fields](docs/draft04/submission.md) include keywords and the reason for choosing the short track.
+
+The study considered all 1,874 GAVD sequences and retained 1,376 from 275 related recording groups. Taking half a normal-trained model's predicted displacement reduced forecast error by 15.6% relative to holding the current pose across seven further recording contexts. A locally estimated weight gave no clear advantage over the fixed half. The estimate for the four focal clinical conditions was less precise. Unknown patient identities and only 26 retained normal groups limit generalization to patients and sites. [Cohort and generalizability](docs/draft04/cohort.md)
+
+## Previous reference-controlled benchmark
 
 This study asks whether a model recognizes departures from normal movement organization beyond movement amount, current posture, camera view, and pose quality. The completed method is **`medwm-reference-masking-v2`**. It tests compact normal-only forecasting, seven controlled training-mask policies, a conditional normal-reference anomaly score, and frozen transfer to a separate participant-coded video dataset.
 

@@ -270,7 +270,6 @@ def table_tex(headers,rows,caption,label,wide=False):
         old='l'+'r'*(len(headers)-1)
         new=r'>{\raggedright\arraybackslash}p{0.43\columnwidth}'+'r'*(len(headers)-1)
         text=text.replace(r'\begin{tabular}{'+old+'}',r'\setlength{\tabcolsep}{3pt}'+'\n'+r'\begin{tabular}{'+new+'}')
-    text=text.replace(r'\small',r'\footnotesize')
     return text.replace('table}', 'table*}') if wide else text
 
 
@@ -297,8 +296,8 @@ def main():
     parser.add_argument('--compile',action='store_true');parser.add_argument('--render',action='store_true')
     parser.add_argument('--pdftex',default=shutil.which('pdflatex') or '/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex')
     parser.add_argument('--render-python',default='/tmp/medwm-docs-env/bin/python')
-    parser.add_argument('--author',default='AlexPose Research Team')
-    parser.add_argument('--affiliation',default='Author names and affiliations to be confirmed before submission')
+    parser.add_argument('--author',default=publishing.DEFAULT_AUTHOR)
+    parser.add_argument('--affiliation',default=publishing.DEFAULT_AFFILIATION)
     args=parser.parse_args()
     OUT.mkdir(exist_ok=True);(OUT/'figures').mkdir(exist_ok=True)
     results={key:verify_run(path) for key,path in PATHS.items()}
@@ -399,12 +398,12 @@ def main():
     tex=[r'\documentclass[letterpaper]{article}',r'\usepackage[preprint]{aaai2027}',
          r'\usepackage[hyphens]{url}',r'\usepackage{graphicx}',r'\usepackage{natbib}',
          r'\usepackage{caption}',r'\usepackage{booktabs}',r'\usepackage{amsmath}',r'\usepackage{array}',
-         r'\frenchspacing',r'\urlstyle{rm}',r'\def\UrlFont{\rm}',r'\setcounter{secnumdepth}{0}']
+         r'\pdfinfo{/TemplateVersion (2027.2)}',r'\frenchspacing',r'\urlstyle{rm}',r'\def\UrlFont{\rm}',r'\setcounter{secnumdepth}{0}']
     blocks=source_text.strip().split('\n\n');md=[];begun=False;abstract=False
     for block in blocks:
         if block.startswith('# '):
-            tex += [r'\title{'+prose(block[2:])+'}',r'\author{'+prose(args.author)+'}',
-                    r'\affiliations{'+prose(args.affiliation)+'}',r'\begin{document}',r'\maketitle'];begun=True;md.append(block)
+            tex += [r'\title{'+prose(block[2:])+'}',r'\author{'+publishing.tex_byline(args.author)+'}',
+                    r'\affiliations{'+publishing.tex_byline(args.affiliation)+'}',r'\begin{document}',r'\maketitle'];begun=True;md.extend([block, args.author, *args.affiliation.splitlines()])
         elif block=='## Abstract':tex.append(r'\begin{abstract}');abstract=True;md.append(block)
         elif block=='<!-- APPENDIX -->':
             tex += [r'\bibliography{references}',r'\clearpage',r'\appendix'];md += ['## References','See references.bib and the formatted bibliography in the PDF.','## Supplementary material']
@@ -511,6 +510,7 @@ def main():
     kit=PROJECT/'docs/draft02/author_kit_provenance.json'
     if kit.exists():shutil.copy2(kit,OUT/kit.name)
     publishing.OUT=OUT
+    publishing.export_print_figures(OUT)
     record=publishing.compile_and_render(args)
     record['generator_sha256']=digest(__file__)
     record['publishing_helper_sha256']=digest(publishing.__file__)
@@ -524,7 +524,7 @@ def main():
         write_json(OUT/'rendered/checks.json',record['pdf_checks'])
     write_json(OUT/'build_record.json',record)
     write_json(OUT/'publication_manifest.json',{
-        'identity':'medwm-reference-v2-draft03-publication-v3',
+        'identity':'medwm-reference-v2-draft03-publication-v5',
         'source':'manuscript_source.md','build_record_sha256':digest(OUT/'build_record.json'),
         'artifacts':{str(p.relative_to(OUT)):digest(p) for p in OUT.rglob('*')
                      if p.is_file() and p.suffix in ['.md','.tex','.bib','.pdf','.svg','.csv','.json']

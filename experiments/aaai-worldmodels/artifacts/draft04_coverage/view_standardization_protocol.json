@@ -1,0 +1,11 @@
+{
+  "identity": "draft04-posthoc-fourview-v1",
+  "status": "Analysis rule written after seeing the main transport and aggregate view results, before generating panel-by-view estimates.",
+  "panels": ["normal", "four focal non-normal folders", "seven other GAVD contexts"],
+  "views": ["front", "back", "left side", "right side"],
+  "selection": "Only a single exact canonical sequence view label is eligible. All multi-view and other annotations are excluded from this comparison.",
+  "group_units": "Use the same window, sequence, upload and related-group hierarchy within each panel and view as the main analysis. Folds and forecasts stay fixed.",
+  "estimand": "For each panel, average persistence minus posture MSE separately in each view across contributing groups. Average the four view-specific differences with equal weights. Also report the ordinary group-weighted mean for the restricted canonical-view panel for scale.",
+  "interval": "10,000 ordinary whole-group bootstrap replicates, seed 271106. Draw groups within panel once per replicate, reusing exactly the same group multiplicities across all four views. If any view is unrepresented, discard the replicate and report its count. Report percentile 2.5 and 97.5 endpoints. Report per-view group, upload, sequence and window counts.",
+  "interpretation": "Descriptive post hoc change of view weights. Camera annotation is sequence-level. Angle, distance, moving cameras, assistance and task composition can still vary within view. Participants, severity and physical speed are unverified."
+}

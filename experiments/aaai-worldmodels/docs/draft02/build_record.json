@@ -1,51 +1,30 @@
 {
-  "built_at_utc": "2026-11-16T10:15:10.995526+00:00",
-  "generator_sha256": "0b4e651e65802f42a221c8c1525af7adce65bb2b6182d2211fab0d769a1a40f0",
+  "built_at_utc": "2026-11-21T00:57:50.346235+00:00",
+  "generator_sha256": "92c632e23b168f9d5983421b180dd2ccd982feeee038c42ccd16fafd4c001562",
   "compiled": true,
   "rendered": true,
   "review_status": "awaiting_independent_review",
-  "compiler": "/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex",
+  "compiler": "/Library/TeX/texbin/pdflatex",
   "compiler_version": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
-  "compiler_distribution": {
-    "url": "https://github.com/rstudio/tinytex-releases/releases/download/v2026.11/TinyTeX-1-darwin-v2026.11.tar.xz",
-    "archive_sha256": "9416a257c4caea2f82351fa2f89252b8bd75dceeb0ce6e442d25530b1922a02d",
-    "additional_packages": [
-      "newtx",
-      "tex-gyre",
-      "psnfss",
-      "placeins",
-      "natbib",
-      "caption",
-      "booktabs",
-      "xpatch",
-      "xkeyval",
-      "etoolbox",
-      "fontaxes",
-      "mweights",
-      "xstring",
-      "carlisle",
-      "grfext"
-    ]
-  },
   "commands": [
     [
-      "/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex",
+      "/Library/TeX/texbin/pdflatex",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "manuscript.tex"
     ],
     [
-      "/tmp/medwm-tools/TinyTeX/bin/universal-darwin/bibtex",
+      "/Library/TeX/texbin/bibtex",
       "manuscript"
     ],
     [
-      "/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex",
+      "/Library/TeX/texbin/pdflatex",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "manuscript.tex"
     ],
     [
-      "/tmp/medwm-tools/TinyTeX/bin/universal-darwin/pdflatex",
+      "/Library/TeX/texbin/pdflatex",
       "-interaction=nonstopmode",
       "-halt-on-error",
       "manuscript.tex"
@@ -57,21 +36,21 @@
     "pages": [
       {
         "page": 1,
-        "characters": 4700,
+        "characters": 4765,
         "images": 0,
         "width": 612.0,
         "height": 792.0
       },
       {
         "page": 2,
-        "characters": 4519,
+        "characters": 4097,
         "images": 0,
         "width": 612.0,
         "height": 792.0
       },
       {
         "page": 3,
-        "characters": 5213,
+        "characters": 5098,
         "images": 0,
         "width": 612.0,
         "height": 792.0
@@ -85,7 +64,7 @@
       },
       {
         "page": 5,
-        "characters": 3023,
+        "characters": 2907,
         "images": 0,
         "width": 612.0,
         "height": 792.0
@@ -110,15 +89,39 @@
     "short_paper_body_in_range": true,
     "full_paper_body_in_range": false,
     "edge_overflow": [],
-    "pdf_bytes": 236518
+    "pdf_bytes": 330775
   },
   "artifacts": {
-    "manuscript.md": "ae7429ae798aafdf8e2db3ca975a86107286eba2e883ebcf03f824eb3bdfeada",
-    "manuscript.tex": "e1d701cc8989365843ae26f797863a2db2bf8811e998aa19c332d6c6404fa54d",
-    "evidence.json": "c8d878681fe140c2d7d42d04567a2c6734bfe76c33baafe8f5377260be6bccb7",
-    "manuscript.pdf": "5d54db8359941171c3f739703aa68221e9f8125fc9e85be80d124ed3e61087d2"
+    "manuscript.md": "db110c1511aa01fe2950bafd8e97300d8fdb2c41c758f662765838552c63ac54",
+    "manuscript.tex": "a1c55829b2be907625c39409c85de4a3a9aac7d2a8406bafe614f7f268e8c287",
+    "evidence.json": "c5eb2c862b6bda97ad141c39b8bb2d7cde45eab0a5570cd366061501034980cb",
+    "manuscript.pdf": "60e424f0ac8fe2d368456a7c5651311d3b777361222f1d9834843edc4914c50d"
   },
-  "draft03_generator_sha256": "6e93e45d8d69d93ec93d94809c076d1637cd8ea9822f61963d3a9ce20dd90a1c",
+  "build_scope": "Author-line revision compiled from the existing evidence and LaTeX sources.",
+  "previous_build_record_sha256": "776a8154f3d7d0233e28fa22f1468e19e0b18b26b5b3b850c54da2432070d10d",
+  "texmf_packages": "TeX Live 2026 Basic with the AAAI TeX support tree",
+  "package_filename": "medwm-draft02.zip",
+  "package_sha256": "77227ead1bf5a991c71e8d7c764430d795a89bf9ceff1309a1964435420d073d",
+  "archive_verified_with": "pdfLaTeX and BibTeX through stable cross-references in a separate directory",
+  "draft03_generator_sha256": "4103aaee9b15d35d348b745bb07b85167d429226b368c5205ab8b3c5d3f022e1",
   "prose_source_sha256": "78514fb06bf8380fea97f23cfc64bca871fb4d66d35a595ea58513d684eee053",
-  "audit_reused_after_verified_input_hashes": true
+  "workshop_call": "https://med-wm.github.io/aaai27-mwm/",
+  "format_checks": [
+    "Named submission permitted under single-blind review. The call specifies no manuscript-wide line numbering.",
+    "AAAI style and BibTeX style match the official AAAI-27 kit byte for byte.",
+    "Compiled extracted ZIP locally through stable references. US Letter, two columns, PDF 1.7, embedded Type 1 fonts and outlined figure lettering."
+  ],
+  "print_figures_sha256": "4eed4eef702455c4d7dc765f97fd194d502c0e1b5ccf8f0fe18fe2af22b01dff",
+  "package_generator_sha256": "6952fb3dc8f3d2e287d6b57af814b7fd32a5d0e3bc89c863ab2c54464e085510",
+  "authors": [
+    "Alexander Mui",
+    "Theodore Mui",
+    "Phil Mui"
+  ],
+  "author_affiliations": {
+    "Alexander Mui": "Aspiring Scholars Directed Research Program",
+    "Theodore Mui": "Stanford University",
+    "Phil Mui": "Salesforce AI Research"
+  },
+  "helper_generator_sha256": "92c632e23b168f9d5983421b180dd2ccd982feeee038c42ccd16fafd4c001562"
 }

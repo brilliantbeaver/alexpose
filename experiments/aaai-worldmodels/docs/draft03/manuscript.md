@@ -1,5 +1,13 @@
 # Separating Movement Prediction from Gait Anomaly Detection: A Reference-Controlled Benchmark
 
+Alexander Mui¹, Theodore Mui², Phil Mui³
+
+¹ Aspiring Scholars Directed Research Program
+
+² Stanford University
+
+³ Salesforce AI Research
+
 ## Abstract
 
 Clinician-annotated gait video offers a practical test of movement-observation models for medical world models. We study GAVD, introduced as the largest publicly accessible collection of abnormal-gait videos annotated by expert clinicians. Our benchmark evaluates 456 unique annotated gait sequences, including 141 normal sequences, represented by 2,815 forecast windows from 91 original recordings. Models learn from normal walking and predict eight future observations from sixteen past observations. Related sequences remain together throughout validation and uncertainty estimation. A learned transition from current posture reduces forecast error by 40.8% relative to repeating the last pose. A separate post hoc analysis that weights each normal sequence equally gives a 41.6% reduction with recording groups preserved in resampling. We also compare six training-mask policies under matched hidden-input budgets and an unmasked prefix baseline. Anatomical and motion-balanced masks do not improve on uniform masking. A separately locked posture-plus-velocity anomaly score has recording-level AUROC 0.462, compared with 0.811 for low realized future movement. Frozen transfer to a separate dataset with 90 coded participants gives 0.591 and 0.762, respectively. The contribution is a reproducible benchmark that establishes useful short-horizon forecasting and identifies the controls needed before forecast errors can be interpreted as evidence of gait abnormality.

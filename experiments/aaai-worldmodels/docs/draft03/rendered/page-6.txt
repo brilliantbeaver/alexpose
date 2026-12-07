@@ -1,38 +1,3 @@
-0.25
-0.5
-chance ranking
-0.75
-1.0
-perfect
-AUROC (higher is better)
-Future movement
-only
-Forecast +
-normal reference
-0.811
-0.462
-GAVD: 456 gait sequences
-91 recording groups
-0.25
-0.5
-chance ranking
-0.75
-1.0
-perfect
-AUROC (higher is better)
-0.762
-0.591
-External dataset
-90 coded participants
-Does a learned forecast add to simply measuring movement?
-Future movement only
-Higher score when legs move less in the observed future.
-Forecast + normal reference
-Higher score for unusually easy or difficult prediction.
-Difference, forecast minus movement:
--0.348 [-0.506, -0.191]
-Difference, forecast minus movement:
--0.172 [-0.357, 0.009]
 Figure 3: Forecast-based scoring does not establish a ranking advantage over movement alone. Both methods score the future
 after it is observed. Dots show AUROC: the probability that an abnormal group ranks above a normal group, with 0.5 indicating
 chance and 1.0 perfect ranking. Left: 456 sequences grouped into 91 recordings (29 normal, 62 abnormal), compared within

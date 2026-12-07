@@ -1,0 +1,107 @@
+\documentclass[letterpaper]{article}
+\usepackage{aaai2027}
+\usepackage[hyphens]{url}
+\usepackage{graphicx}
+\urlstyle{rm}
+\def\UrlFont{\rm}
+\usepackage{natbib}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\pdfinfo{/TemplateVersion (2027.2)}
+\setcounter{secnumdepth}{0}
+\title{How Much of a Predicted Gait Movement Should We Trust?}
+\author{Alexander Mui\textsuperscript{\rm 1}, Jason Liu\textsuperscript{\rm 1}, Sophia Fan\textsuperscript{\rm 1}, Theodore Mui\textsuperscript{\rm 2}, Phil Mui\textsuperscript{\rm 3}}
+\affiliations{\textsuperscript{\rm 1}Aspiring Scholars Directed Research Program\\
+\textsuperscript{\rm 2}Stanford University\\
+\textsuperscript{\rm 3}Salesforce AI Research}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A gait model trained on typical walking can predict more movement than a new video supports. We ask whether recent observations reveal how much of its forecast to trust. Using the Gait Abnormality Video Dataset (GAVD), we fit each posture transition on 20 or 21 normal recording groups and forecast eight future samples of leg motion. We compare taking half its predicted displacement with estimating a separate weight from the preceding eight-sample forecast in the same window. Across 202 recording groups from seven other walking contexts, the fixed half reduced mean squared error by 15.6\% relative to holding the last pose. It improved on persistence in 146 groups. The adaptive rule improved on the fixed half in 101 groups, with a mean gain of $-0.38$ thousandths of a squared torso length (95\% interval $[-2.25,1.49]$). Removing exercise recordings gave a similar result for adaptation. These exploratory findings identify a simple comparator for testing whether a medical observation model benefits from adapting to recent movement.
+\end{abstract}
+
+\section{Introduction}
+
+A person walking toward a camera can occupy much the same image position from one step to the next. A second person filmed from the side may show a much larger excursion of the ankle. Even within one view, short steps, a walking aid, or a change of pace can alter how far the leg moves. Predicting that distance is a basic test for a model that uses movement observations to represent a patient's state. A short video can test the transition between observations, even when it offers no direct measurement of the underlying physiological state.
+
+We consider a specific decision. Given a person's current posture, a model trained on normal walking predicts a displacement for each leg landmark. Should we use the full displacement, use part of it, or hold the last observed posture? The most recent visible movement gives the model an opportunity to check its own forecast. A forecast that overshot the last movement might also overshoot the next one. The competing possibility is that eight recent samples provide too little information to estimate a reliable local adjustment.
+
+Repeating the last pose is an established reference in human motion prediction \citep{martinez2017}. More generally, averaging forecasts can improve squared error, while errors in estimating the weights can erode the benefit of adaptation \citep{bates1969,smith2009}. We apply this principle to short gait forecasts under changes in recording context. Our contribution is a paired test of a retrospective adjustment within the observed prefix against a fixed half displacement. We test both on the same future landmarks, give each related recording group equal weight, and examine whether the answer changes when exercise recordings are removed.
+
+\section{Videos, Observations, and Folds}
+
+GAVD contains clinically annotated walking sequences drawn from public videos \citep{ranjan2025}. We started from all 1,874 local sequence annotations across 348 uploads and twelve folders. The media audit found decodable originals for 1,820 sequences. A separate preparation produced 1,601 reviewed native pose tracks. We verified the annotation, pose, and clock identities before using them. Each track follows the annotated person in a box extended by 5\%. A BlazePose estimator produces landmarks in the crop, and the extractor maps them back to original image coordinates. A sparse visual review of identity and scene continuity can miss changes within a recording.
+
+We selected the nearest measured frame to each point on a nominal 10\,Hz grid. A frame had to be unique within a window and within 50\,ms of its scheduled time. We split gaps in the native frame numbers and presentation times. Within each candidate window, we subtract the midpoint of the hips at each sampled time. We divide the coordinates by the median visible shoulder-to-hip torso length during the first 16 samples. A confidence threshold of 0.5 defines a visible landmark. We retain one observation mask throughout scoring. Predicted positions refer to motion relative to the pelvis in the camera plane.
+
+A window contains 24 samples. At least 70\% of the selected landmarks must be visible separately in the first 16 and final eight samples. Each leg also needs observed future landmarks with a prefix anchor. We kept candidate intervals in order of earliest finish, discarding any that overlapped an already selected interval in the same upload. This yielded 4,458 nonoverlapping windows from 1,376 sequences and 315 uploads. A final eligibility check for our shorter, eight-sample origin removed one exercise window lacking supported future targets for a leg. All reported methods use the same 4,457 windows.
+
+We linked uploads with known shared footage or visually related recording series. We held the resulting 275 groups intact in five folds. Each fit used only normal annotations outside its test fold. The 26 normal groups therefore contributed 20 or 21 training groups per fit. The generalization test covers seven other annotation folders: general abnormal gait, antalgic walking, exercise, inebriated walking, pregnancy, prosthetic walking, and stylized walking. Together they contribute 3,139 windows from 202 groups. A separate panel contains 52 groups with Parkinson's, stroke, cerebral palsy, or myopathic annotations. A group can contain more than one annotation, so panel sizes need not sum to 275.
+
+\section{Forecasting from Three Blocks}
+
+We divide each window into three consecutive blocks of eight sampled times, denoted $A$, $B$, and $C$. At the end of block $B$, all observed coordinates in $A$ and $B$ and their visibility masks are available. We wish to forecast $C$, approximately the next 0.8 seconds. We predict the knee, ankle, heel, and forefoot on both sides at each of the eight future times.
+
+For an origin block, let $a$ be the most recent visible position of each landmark. A ridge regression takes these eight two-dimensional positions and an indicator of whether each landmark was observed. It predicts eight future displacements $d$ relative to $a$. A missing anchor has a zero input and a separate visibility flag. We fit on transitions from $B$ to $C$ in the normal training groups, standardizing inputs there and fixing the ridge penalty at 10. Training gives each group equal total weight, shared among its sequences and then their windows. Available future coordinates contribute equally within each leg, and both legs have equal weight.
+
+Every forecast takes the form $a+w d$. Persistence sets $w=0$, the full transition sets $w=1$, and the fixed half uses $w=0.5$. A training-calibrated constant estimates one bounded weight per outer fold using predictions from three group-disjoint inner splits of its normal training data. That control asks whether estimating a weight on typical walking is sufficient when the recording context changes.
+
+The adaptive rule first forecasts $B$ from $A$ with the same fitted model. Write $y$ for observed displacement in $B$ relative to its anchor in $A$, and $d_A$ for the model displacement forecast from $A$. We estimate
+\[
+ w = \operatorname{clip}_{[0,1]}\!
+ \left(\frac{\langle y,d_A\rangle}{\langle d_A,d_A\rangle}\right).
+\]
+The inner product averages over measured coordinates within each leg, then across legs. We require eight observed landmark-time pairs on each leg and mean squared predicted displacement above $10^{-12}$. Otherwise the rule uses 0.5. We then apply this weight to the new displacement predicted from $B$. The torso scale uses only $A$ and $B$ and is available when we forecast $C$. The check on $A$ and $B$ is therefore retrospective. Block $C$ contributes only the targets and scoring mask for evaluation.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{comparisons.pdf}
+\caption{Each dot is the mean of paired differences across the recording groups in one evaluation panel. Values to the right of zero favor the first forecast named in the panel title. Bars give 95\% percentile intervals conditional on the fitted folds. Parentheses give the number of groups. Panel A asks whether a half displacement improves on holding the last pose. Panel B asks whether estimating the weight from the past improves on that fixed half. The axes have different ranges.}
+\label{fig:pairs}
+\end{figure*}
+
+\section{Evaluation and Results}
+
+We average squared coordinate errors within each leg and then equally across the two legs. We next average windows within sequences, sequences within uploads, and uploads within related recording groups. The primary contrast subtracts adaptive error from fixed-half error in the seven other contexts. We resampled paired recording groups 10,000 times for a percentile interval, keeping the fitted models and folds fixed. We specified the rule and primary comparison after seeing a previously fitted normal-trained model lose its advantage in these contexts, but before computing the adaptive results. The intervals comparing the fixed half with the endpoints were added after inspection. All analyses here are exploratory.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrr}
+\toprule
+Forecast & All seven & Six only\\
+\midrule
+Persistence & 67.07 & 60.21\\
+Full transition & 79.91 & 54.96\\
+Training constant & 71.06 & 50.89\\
+Fixed half & 56.59 & 45.97\\
+Adaptive weight & 56.97 & 46.30\\
+\bottomrule
+\end{tabular}
+\caption{Mean squared error multiplied by 1,000, in squared projected torso lengths. Each group contributes equally within its panel. Lower values indicate a more accurate forecast. The first panel contains all seven other contexts (202 groups). Excluding exercise leaves six contexts (112 groups).}
+\label{tab:main}
+\end{table}
+
+\paragraph{A half displacement traveled better than the full transition.}
+Across the seven other contexts, taking half the displacement improved on persistence in 146 of 202 groups. The mean error reduction was 10.48 thousandths of a squared torso length (95\% interval $[7.26,13.91]$), or 15.6\% of persistence error. The improvement over the full transition was 23.32 $[17.97,28.94]$ in the same units. The normal training data favored much larger weights, from 0.85 to 0.92 across folds. The fixed half improved on those constants by 14.47 $[10.81,18.34]$ in the seven-context panel (Table~\ref{tab:main}).
+
+\paragraph{The recent past did not identify a better weight on average.}
+The adaptive forecast improved on the fixed half in exactly 101 of 202 groups. Its mean gain was $-0.38$ $[-2.25,1.49]$ in the scaled units. The rule did change the forecast. Its group-weighted mean weight was 0.44, with 15\% of windows at zero and 14\% at one under the same weighting. Fewer than 1\% used the fallback. The interval allows gains or losses of practical interest when accumulated over predictions, and no equivalence margin was specified.
+
+\paragraph{Exercise did not account for the benefit of damping.}
+Exercise contributed 565 windows from 90 groups. Removing it left 2,574 windows from 112 groups. The full transition now had lower mean error than persistence. The fixed half still improved on both, gaining 14.24 $[10.86,17.82]$ over persistence and 9.00 $[4.87,13.47]$ over the full transition. The adaptive gain over the fixed half was $-0.34$ $[-2.52,1.64]$. Figure~\ref{fig:pairs} also shows that a fixed half improved on persistence in normal groups. However, the full transition was more accurate than the half in those normal groups. There is no single best displacement across these settings.
+
+\section{Interpretation and Limits}
+
+A damped forecast can outperform both endpoints under squared error because the errors of the two forecasts can partially cancel. For a fixed target, the loss of their midpoint equals the mean of the endpoint losses minus one quarter of the squared distance between their predictions. This identity puts the adaptive result in perspective. A comparison against persistence alone would credit the local adjustment for an improvement that a fixed midpoint already achieves. A plausible explanation for the remaining uncertainty is that a single recent transition gives a noisy estimate of how much a different movement will continue. We have not established that explanation.
+
+The four focal clinical annotations give a less decisive result for damping. The half displacement improved on persistence in 40 of 52 groups, but the mean gain was 2.84 $[-6.83,9.92]$. A few groups with large errors can offset small gains in many others. In addition, 26 normal recording groups cover only a fraction of the variation in typical walking. Many windows from one recording cannot establish how the model will perform on another person. The future visibility requirements also favor windows in which both legs can be evaluated.
+
+Altered bilateral timing in Parkinson's disease and altered muscle coordination after stroke motivate studying movement over time \citep{plotnik2007,clark2010}. Our projected landmarks also respond to camera angle, assistance, and pose-estimation error. There are no measured gait events, muscle signals, clinical severity scores, or verified patient identities for this comparison. A clinical validation would require independently recruited participants, recorded viewing conditions, and a reference measure of walking. This experiment supports evaluating displacement damping as a comparator for a short-term gait observation model. Its evidence concerns recorded movement rather than diagnosis, disease progression, or treatment response.
+
+\section*{AI Assistance}
+OpenAI Codex assisted with experimental design, implementation, numerical checks, figure preparation, and manuscript drafting. Anthropic Claude provided a separate critique of the experimental interpretation and writing.
+
+\bibliography{references}
+\end{document}
