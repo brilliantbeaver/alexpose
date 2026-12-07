@@ -1,0 +1,362 @@
+[
+  {
+    "seed": 42,
+    "fold": 0,
+    "policy": "A",
+    "own_alpha": 0.1,
+    "own_multiplier": 1.0,
+    "both_alpha": 10.0,
+    "both_multiplier": 0.0,
+    "candidate_both_multiplier": 0.0,
+    "relational_supported": false,
+    "positive_internal_folds": 0,
+    "internal_fold_count": 3,
+    "internal_losses": [
+      {
+        "inner_fold": 0,
+        "base": 219.6918442168183,
+        "own": 215.2551643831686,
+        "both": 219.6918442168183
+      },
+      {
+        "inner_fold": 1,
+        "base": 220.69498206056053,
+        "own": 212.9442354280417,
+        "both": 220.69498206056053
+      },
+      {
+        "inner_fold": 2,
+        "base": 209.10939120338753,
+        "own": 208.94313439047866,
+        "both": 209.10939120338753
+      }
+    ],
+    "candidate_choices": {
+      "own": {
+        "alpha": 0.1,
+        "multiplier": 1.0,
+        "mean_loss": 212.4186647292815
+      },
+      "both": {
+        "alpha": 10.0,
+        "multiplier": 0.0,
+        "mean_loss": 216.54075370047337
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 0,
+    "policy": "X",
+    "own_alpha": 0.1,
+    "own_multiplier": 1.0,
+    "both_alpha": 10.0,
+    "both_multiplier": 0.0,
+    "candidate_both_multiplier": 0.0,
+    "relational_supported": false,
+    "positive_internal_folds": 0,
+    "internal_fold_count": 3,
+    "internal_losses": [
+      {
+        "inner_fold": 0,
+        "base": 220.74146200892295,
+        "own": 216.3323936398521,
+        "both": 220.74146200892295
+      },
+      {
+        "inner_fold": 1,
+        "base": 224.69382213103754,
+        "own": 215.90207565941634,
+        "both": 224.69382213103754
+      },
+      {
+        "inner_fold": 2,
+        "base": 208.95125994037508,
+        "own": 208.92745113347868,
+        "both": 208.95125994037508
+      }
+    ],
+    "candidate_choices": {
+      "own": {
+        "alpha": 0.1,
+        "multiplier": 1.0,
+        "mean_loss": 213.75500532182278
+      },
+      "both": {
+        "alpha": 10.0,
+        "multiplier": 0.0,
+        "mean_loss": 218.1632245265436
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 1,
+    "policy": "A",
+    "own_alpha": 10.0,
+    "own_multiplier": 1.0,
+    "both_alpha": 10.0,
+    "both_multiplier": 1.0,
+    "candidate_both_multiplier": 1.0,
+    "relational_supported": true,
+    "positive_internal_folds": 3,
+    "internal_fold_count": 3,
+    "internal_losses": [
+      {
+        "inner_fold": 0,
+        "base": 218.70160914338086,
+        "own": 211.38328635796145,
+        "both": 181.03002863085385
+      },
+      {
+        "inner_fold": 1,
+        "base": 208.64152061981068,
+        "own": 203.17787941000356,
+        "both": 184.92212158417925
+      },
+      {
+        "inner_fold": 2,
+        "base": 207.9671779982692,
+        "own": 204.08532044833942,
+        "both": 187.20480972858485
+      }
+    ],
+    "candidate_choices": {
+      "own": {
+        "alpha": 10.0,
+        "multiplier": 1.0,
+        "mean_loss": 206.28349265481015
+      },
+      "both": {
+        "alpha": 10.0,
+        "multiplier": 1.0,
+        "mean_loss": 184.34150035817504
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 1,
+    "policy": "X",
+    "own_alpha": 10.0,
+    "own_multiplier": 1.0,
+    "both_alpha": 10.0,
+    "both_multiplier": 1.0,
+    "candidate_both_multiplier": 1.0,
+    "relational_supported": true,
+    "positive_internal_folds": 3,
+    "internal_fold_count": 3,
+    "internal_losses": [
+      {
+        "inner_fold": 0,
+        "base": 218.88888592144912,
+        "own": 212.11716986785152,
+        "both": 181.92910681988243
+      },
+      {
+        "inner_fold": 1,
+        "base": 210.17935858226622,
+        "own": 204.32706863410883,
+        "both": 192.02313769371926
+      },
+      {
+        "inner_fold": 2,
+        "base": 209.71516950980458,
+        "own": 206.25525854332963,
+        "both": 196.28959098324037
+      }
+    ],
+    "candidate_choices": {
+      "own": {
+        "alpha": 10.0,
+        "multiplier": 1.0,
+        "mean_loss": 207.62637626315922
+      },
+      "both": {
+        "alpha": 10.0,
+        "multiplier": 1.0,
+        "mean_loss": 189.97335518738072
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 2,
+    "policy": "A",
+    "own_alpha": 0.1,
+    "own_multiplier": 1.0,
+    "both_alpha": 10.0,
+    "both_multiplier": 1.0,
+    "candidate_both_multiplier": 1.0,
+    "relational_supported": true,
+    "positive_internal_folds": 3,
+    "internal_fold_count": 3,
+    "internal_losses": [
+      {
+        "inner_fold": 0,
+        "base": 219.45149136131016,
+        "own": 216.4688201585418,
+        "both": 194.43111424302745
+      },
+      {
+        "inner_fold": 1,
+        "base": 220.26033834570498,
+        "own": 215.22294592142666,
+        "both": 193.52479363756848
+      },
+      {
+        "inner_fold": 2,
+        "base": 216.86359681375234,
+        "own": 211.11284025508968,
+        "both": 204.08090650643007
+      }
+    ],
+    "candidate_choices": {
+      "own": {
+        "alpha": 0.1,
+        "multiplier": 1.0,
+        "mean_loss": 214.29715761230258
+      },
+      "both": {
+        "alpha": 10.0,
+        "multiplier": 1.0,
+        "mean_loss": 197.3072562357721
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 2,
+    "policy": "X",
+    "own_alpha": 0.1,
+    "own_multiplier": 1.0,
+    "both_alpha": 10.0,
+    "both_multiplier": 0.5,
+    "candidate_both_multiplier": 0.5,
+    "relational_supported": true,
+    "positive_internal_folds": 3,
+    "internal_fold_count": 3,
+    "internal_losses": [
+      {
+        "inner_fold": 0,
+        "base": 219.35329349208936,
+        "own": 216.02443290922662,
+        "both": 202.30503413113894
+      },
+      {
+        "inner_fold": 1,
+        "base": 221.73458623287155,
+        "own": 215.83425902290418,
+        "both": 205.48797376562052
+      },
+      {
+        "inner_fold": 2,
+        "base": 217.29371759432476,
+        "own": 212.485683757522,
+        "both": 209.36185846391967
+      }
+    ],
+    "candidate_choices": {
+      "own": {
+        "alpha": 0.1,
+        "multiplier": 1.0,
+        "mean_loss": 214.79781348882298
+      },
+      "both": {
+        "alpha": 10.0,
+        "multiplier": 0.5,
+        "mean_loss": 205.6733775414226
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 3,
+    "policy": "A",
+    "own_alpha": 0.1,
+    "own_multiplier": 1.0,
+    "both_alpha": 10.0,
+    "both_multiplier": 1.0,
+    "candidate_both_multiplier": 1.0,
+    "relational_supported": true,
+    "positive_internal_folds": 3,
+    "internal_fold_count": 3,
+    "internal_losses": [
+      {
+        "inner_fold": 0,
+        "base": 226.40066503573678,
+        "own": 220.86472880433257,
+        "both": 191.640605331949
+      },
+      {
+        "inner_fold": 1,
+        "base": 219.32702655124,
+        "own": 213.23662140250548,
+        "both": 191.08432629753239
+      },
+      {
+        "inner_fold": 2,
+        "base": 208.40808122677456,
+        "own": 203.51741737017136,
+        "both": 201.87120194130955
+      }
+    ],
+    "candidate_choices": {
+      "own": {
+        "alpha": 0.1,
+        "multiplier": 1.0,
+        "mean_loss": 212.64913050302061
+      },
+      "both": {
+        "alpha": 10.0,
+        "multiplier": 1.0,
+        "mean_loss": 194.82294663949634
+      }
+    }
+  },
+  {
+    "seed": 42,
+    "fold": 3,
+    "policy": "X",
+    "own_alpha": 0.1,
+    "own_multiplier": 1.0,
+    "both_alpha": 10.0,
+    "both_multiplier": 1.0,
+    "candidate_both_multiplier": 1.0,
+    "relational_supported": true,
+    "positive_internal_folds": 2,
+    "internal_fold_count": 3,
+    "internal_losses": [
+      {
+        "inner_fold": 0,
+        "base": 227.8729915312597,
+        "own": 222.00434591439736,
+        "both": 193.65123122898345
+      },
+      {
+        "inner_fold": 1,
+        "base": 220.62575273129318,
+        "own": 214.1229509798444,
+        "both": 191.09850723523144
+      },
+      {
+        "inner_fold": 2,
+        "base": 208.50739827283076,
+        "own": 203.36347547425714,
+        "both": 225.8209671679444
+      }
+    ],
+    "candidate_choices": {
+      "own": {
+        "alpha": 0.1,
+        "multiplier": 1.0,
+        "mean_loss": 213.27991651482725
+      },
+      "both": {
+        "alpha": 10.0,
+        "multiplier": 1.0,
+        "mean_loss": 203.3936693688548
+      }
+    }
+  }
+]

@@ -1,5 +1,7 @@
 # Useful prediction does not automatically improve gait anomaly detection
 
+**Current paper and tutorial.** [Cross-leg prediction and gait anomaly ranking](docs/draft04/README.md) follows a simulated gap from pose extraction to recording-level anomaly ranking. The [anonymous paper](docs/draft04/manuscript.pdf), [slides](docs/draft04/slides/index.html) and [executed notebooks 18–22](docs/draft04/notebooks/) accompany the study.
+
 The canonical experiment directory is `experiments/aaai-astad`. The compatibility path `experiments/aaai` points to the same directory so historical commands and artifact references continue to resolve. The notes directory has the same compatibility link.
 
 This package now contains an executed study of a precise question: **after a leg's own visible movement is accounted for, does the opposite leg add useful prediction information, and does that information improve detection of unusual gait?** The new study preserves a local predictor, adds an own-leg capacity control, compares three motion-independent masking policies, and checks the observation support needed for a timing interpretation.

@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "docs/draft04/evidence/laboratory/trial_inventory.csv": "af952444c7bcd98a3ab88f5c0386937e41c3025a8edf5b295e654ca1e4fb26b9",
+    "docs/draft04/evidence/laboratory/participant_roles.csv": "a56cbd64e3c552978996a73171a633e264ffa5bd758ca362edd3ab75426db7ca",
+    "docs/draft04/evidence/laboratory/historical_matches.csv": "3f64595ac2da06efc03d890e64d71b00f2fd5d5aa455a6310ecca3367da51941",
+    "artifacts/draft04/laboratory/preparation/windows.csv": "af314a3f66d7a468c84e9df693d3bcd6f3ffe9c48c3e579b82fc5ad66e9f9d60",
+    "artifacts/draft04/laboratory/preparation/angles.npy": "de8e3f9a54bd8abb7acf846debae24410bdd755f47110710bcc6493027420c3d"
+  },
+  "code": {
+    "draft04_lab_run.py": "13c70d2a8afe1b362f8a2a965531255190207318ff9956af7ca82e98e8cf27c8",
+    "draft04_lab.py": "74ab73d9a4ed6738c5e1b689162eb9e8083cbfb5e3aa7906f898cdbec284f4c9",
+    "external_iteration02.py": "5283432599b67906e0293b114210426d2d8f7f81787e9a1ff34852e2f2226fd8",
+    "retained_prediction.py": "48f79aa645e8f67333378e01ff25524f71025c14230bb8679cd661a7884df806",
+    "iteration_scoring.py": "ea64f1c3a9e5caf47f2fef60fa39eefbcb3c1bd80633cfb3778bbeb693204ae0"
+  },
+  "seed": 73,
+  "methods": [
+    "clean",
+    "visible",
+    "interpolation",
+    "own_A",
+    "both_A",
+    "both_X"
+  ],
+  "primary": "both_A minus visible, eight scenarios then participant, weighted within-fold AUROC",
+  "draws": 512,
+  "matched": "historical same-sex and within-five-year matched pairs, no rematching",
+  "bootstrap": "2000 shared draws stratified by fold and class, matched pairs together for sensitivity",
+  "normal_selection": "three grouped inner folds, mean MSE on four hidden angle tokens in all eight challenges"
+}

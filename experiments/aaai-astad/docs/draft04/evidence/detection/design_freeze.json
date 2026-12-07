@@ -1,0 +1,88 @@
+{
+  "code_and_role_sha256": {
+    "aaai_gait/data.py": "20b4928f64c81b98fb69bbc120271f5df38df5ba83d076e1b2ee09a3b958c79d",
+    "aaai_gait/draft04_detector.py": "5567c5ba05360c4cc28b5f578e83b1878cb635266b45dfff05410e84124b7348",
+    "aaai_gait/draft04_detector_windows.py": "14468da2bc09f57acd75b7c094b3e8370e6d45d4f7175d17dc3cd807c677d6a9",
+    "aaai_gait/draft04_masks.py": "f37b4ecdabe7ba1aedb47aa05f6c8cc25f8b166fe3bbd7409c83fede13416c53",
+    "aaai_gait/iteration_scoring.py": "ea64f1c3a9e5caf47f2fef60fa39eefbcb3c1bd80633cfb3778bbeb693204ae0",
+    "aaai_gait/masking.py": "877afb3ab1859dbd9d093ac8125299ee075529fe88f644b8d6fb7a15beed74e6",
+    "aaai_gait/retained_prediction.py": "48f79aa645e8f67333378e01ff25524f71025c14230bb8679cd661a7884df806",
+    "docs/draft04/evidence/detection/catalog_roles.csv": "10736d602b758494def1c17c50e87972793025d915f5b173208c140fc0e13ff2",
+    "scripts/draft04_detector_roles.py": "43bbd886e7578feff6e2c3709d0d15a9974916f70c4f63c3a5514960f4c36cd7",
+    "scripts/draft04_detector_run.py": "cc1d9a48564d40a6ad8512204661c5e5b11466e8bc94dac5d705b33e2b466748"
+  },
+  "config": {
+    "anchors": [
+      11,
+      12,
+      23,
+      24
+    ],
+    "bootstrap": 2000,
+    "bootstrap_seed": 4204,
+    "comparator": "both_A - visible",
+    "coverage": "one systematically selected interval per reviewed recording; sensitivity",
+    "direction": "higher distances indicate more unusual movement",
+    "draws": [
+      42,
+      1042
+    ],
+    "influence": "one recording removed",
+    "joint_groups": {
+      "left": [
+        25,
+        27,
+        29,
+        31
+      ],
+      "right": [
+        26,
+        28,
+        30,
+        32
+      ]
+    },
+    "normal_role_reference": "historical source registry b6796eb9",
+    "scenarios": [
+      [
+        "left",
+        0
+      ],
+      [
+        "left",
+        8
+      ],
+      [
+        "left",
+        16
+      ],
+      [
+        "left",
+        24
+      ],
+      [
+        "right",
+        0
+      ],
+      [
+        "right",
+        8
+      ],
+      [
+        "right",
+        16
+      ],
+      [
+        "right",
+        24
+      ]
+    ],
+    "schedule_full": "all admissible nonoverlapping 32-sample windows of every reviewed sequence",
+    "schedule_interval_sensitivity": "same schedule within one preselected interval per historically eligible recording",
+    "support": "at least one visible ankle or knee descriptor on the challenged side in each scenario"
+  },
+  "note": "The focal scoring job was running. No new detector estimate had been inspected when this full-schedule record was written. Full cohort acceptance and fit fingerprints must be added before test scoring.",
+  "prospective_full_design_time": "2026-11-20T08:18:06.495370+00:00",
+  "receipt_time_focal": "2026-11-20T08:14:53.288458+00:00",
+  "reviewed_related_recordings_sha256": "bdb8f0a4c521603121fc6f3acf1c1f3e8d0ef4850b625f1efda0564de5001395"
+}

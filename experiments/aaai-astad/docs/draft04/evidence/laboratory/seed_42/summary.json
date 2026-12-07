@@ -1,0 +1,713 @@
+{
+  "identity": "580be96e9cc32ff8",
+  "python": "3.12.13",
+  "seconds": 38.61802983400412,
+  "seed": 42,
+  "windows": 264,
+  "eligible": 178,
+  "test": 178,
+  "excluded": 0,
+  "demographic_pairs": 45,
+  "mse": {
+    "both_A": {
+      "0": 218.29964974324443,
+      "1": 181.04715561252172
+    },
+    "both_X": {
+      "0": 219.39794443236815,
+      "1": 179.2313242119683
+    },
+    "interpolation": {
+      "0": 259.19876223802567,
+      "1": 100.03330285729302
+    },
+    "own_A": {
+      "0": 211.1208070609293,
+      "1": 135.2748720618354
+    }
+  },
+  "metrics": {
+    "clean": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9951923076923077,
+          "average_precision": 0.9897435897435896
+        },
+        {
+          "outer_fold": 1,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9639423076923077,
+          "average_precision": 0.9318348318348315
+        },
+        {
+          "outer_fold": 2,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.9427083333333333,
+          "average_precision": 0.9065295815295816
+        },
+        {
+          "outer_fold": 3,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.9401041666666667,
+          "average_precision": 0.8939484126984126
+        }
+      ],
+      "weights": [
+        0.26,
+        0.26,
+        0.24,
+        0.24
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.9612499999999999,
+      "equal_fold_auroc": 0.960486778846154,
+      "equal_fold_average_precision": 0.9305141039516038,
+      "pooled_secondary_auroc": 0.95875,
+      "n_sources": 178,
+      "prevalence": 0.2808988764044944
+    },
+    "visible": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9975961538461539,
+          "average_precision": 0.9945054945054943
+        },
+        {
+          "outer_fold": 1,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9423076923076923,
+          "average_precision": 0.8949091431444369
+        },
+        {
+          "outer_fold": 2,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.9375,
+          "average_precision": 0.896410597200071
+        },
+        {
+          "outer_fold": 3,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.9401041666666667,
+          "average_precision": 0.8857281144781145
+        }
+      ],
+      "weights": [
+        0.26,
+        0.26,
+        0.24,
+        0.24
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.9550000000000001,
+      "equal_fold_auroc": 0.9543770032051282,
+      "equal_fold_average_precision": 0.9178883373320291,
+      "pooled_secondary_auroc": 0.95546875,
+      "n_sources": 178,
+      "prevalence": 0.2808988764044944
+    },
+    "interpolation": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9975961538461539,
+          "average_precision": 0.9945054945054943
+        },
+        {
+          "outer_fold": 1,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9495192307692308,
+          "average_precision": 0.8930488315103697
+        },
+        {
+          "outer_fold": 2,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.9348958333333334,
+          "average_precision": 0.8887069221628047
+        },
+        {
+          "outer_fold": 3,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.9192708333333333,
+          "average_precision": 0.8667593271423918
+        }
+      ],
+      "weights": [
+        0.26,
+        0.26,
+        0.24,
+        0.24
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.95125,
+      "equal_fold_auroc": 0.9503205128205128,
+      "equal_fold_average_precision": 0.9107551438302651,
+      "pooled_secondary_auroc": 0.950625,
+      "n_sources": 178,
+      "prevalence": 0.2808988764044944
+    },
+    "own_A": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9975961538461539,
+          "average_precision": 0.9945054945054943
+        },
+        {
+          "outer_fold": 1,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9639423076923077,
+          "average_precision": 0.9246403169480091
+        },
+        {
+          "outer_fold": 2,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.9453125,
+          "average_precision": 0.9113458110516935
+        },
+        {
+          "outer_fold": 3,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.9010416666666666,
+          "average_precision": 0.8559132996632998
+        }
+      ],
+      "weights": [
+        0.26,
+        0.26,
+        0.24,
+        0.24
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.9531249999999999,
+      "equal_fold_auroc": 0.951973157051282,
+      "equal_fold_average_precision": 0.9216012305421242,
+      "pooled_secondary_auroc": 0.951875,
+      "n_sources": 178,
+      "prevalence": 0.2808988764044944
+    },
+    "both_A": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9975961538461539,
+          "average_precision": 0.9945054945054943
+        },
+        {
+          "outer_fold": 1,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9615384615384616,
+          "average_precision": 0.926627218934911
+        },
+        {
+          "outer_fold": 2,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.9375,
+          "average_precision": 0.9053872053872055
+        },
+        {
+          "outer_fold": 3,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.8932291666666666,
+          "average_precision": 0.854061447811448
+        }
+      ],
+      "weights": [
+        0.26,
+        0.26,
+        0.24,
+        0.24
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.94875,
+      "equal_fold_auroc": 0.9474659455128205,
+      "equal_fold_average_precision": 0.9201453416597647,
+      "pooled_secondary_auroc": 0.9479687499999999,
+      "n_sources": 178,
+      "prevalence": 0.2808988764044944
+    },
+    "both_X": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9975961538461539,
+          "average_precision": 0.9945054945054943
+        },
+        {
+          "outer_fold": 1,
+          "normal": 32,
+          "abnormal": 13,
+          "pairs": 416,
+          "prevalence": 0.28888888888888886,
+          "auroc": 0.9471153846153846,
+          "average_precision": 0.9051228183581121
+        },
+        {
+          "outer_fold": 2,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.9401041666666666,
+          "average_precision": 0.9130181121560433
+        },
+        {
+          "outer_fold": 3,
+          "normal": 32,
+          "abnormal": 12,
+          "pairs": 384,
+          "prevalence": 0.2727272727272727,
+          "auroc": 0.8958333333333333,
+          "average_precision": 0.856045574795575
+        }
+      ],
+      "weights": [
+        0.26,
+        0.26,
+        0.24,
+        0.24
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.9462499999999999,
+      "equal_fold_auroc": 0.9451622596153846,
+      "equal_fold_average_precision": 0.9171729999538062,
+      "pooled_secondary_auroc": 0.9490624999999999,
+      "n_sources": 178,
+      "prevalence": 0.2808988764044944
+    }
+  },
+  "effect": {
+    "difference": -0.00625,
+    "interval": [
+      -0.029390624999999997,
+      0.015625
+    ],
+    "pairs": 1600,
+    "draws": 2000,
+    "seed": 42
+  },
+  "matched_metrics": {
+    "clean": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9917355371900827,
+          "average_precision": 0.9924242424242424
+        },
+        {
+          "outer_fold": 1,
+          "normal": 12,
+          "abnormal": 12,
+          "pairs": 144,
+          "prevalence": 0.5,
+          "auroc": 0.9722222222222223,
+          "average_precision": 0.9752747252747251
+        },
+        {
+          "outer_fold": 2,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9338842975206612,
+          "average_precision": 0.9497835497835498
+        },
+        {
+          "outer_fold": 3,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9504132231404958,
+          "average_precision": 0.9584022038567495
+        }
+      ],
+      "weights": [
+        0.23865877712031558,
+        0.28402366863905326,
+        0.23865877712031558,
+        0.23865877712031558
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.9625246548323472,
+      "equal_fold_auroc": 0.9620638200183655,
+      "equal_fold_average_precision": 0.9689711803348167,
+      "pooled_secondary_auroc": 0.9659259259259259,
+      "n_sources": 90,
+      "prevalence": 0.5
+    },
+    "visible": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9917355371900827,
+          "average_precision": 0.9924242424242424
+        },
+        {
+          "outer_fold": 1,
+          "normal": 12,
+          "abnormal": 12,
+          "pairs": 144,
+          "prevalence": 0.5,
+          "auroc": 0.9444444444444444,
+          "average_precision": 0.9437932437932437
+        },
+        {
+          "outer_fold": 2,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9256198347107437,
+          "average_precision": 0.9456168831168832
+        },
+        {
+          "outer_fold": 3,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9586776859504132,
+          "average_precision": 0.9631641086186542
+        }
+      ],
+      "weights": [
+        0.23865877712031558,
+        0.28402366863905326,
+        0.23865877712031558,
+        0.23865877712031558
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.9546351084812623,
+      "equal_fold_auroc": 0.955119375573921,
+      "equal_fold_average_precision": 0.9612496194882558,
+      "pooled_secondary_auroc": 0.96,
+      "n_sources": 90,
+      "prevalence": 0.5
+    },
+    "interpolation": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 1.0,
+          "average_precision": 1.0
+        },
+        {
+          "outer_fold": 1,
+          "normal": 12,
+          "abnormal": 12,
+          "pairs": 144,
+          "prevalence": 0.5,
+          "auroc": 0.9375,
+          "average_precision": 0.9369750619750619
+        },
+        {
+          "outer_fold": 2,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9421487603305785,
+          "average_precision": 0.956439393939394
+        },
+        {
+          "outer_fold": 3,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9338842975206612,
+          "average_precision": 0.9441345270890726
+        }
+      ],
+      "weights": [
+        0.23865877712031558,
+        0.28402366863905326,
+        0.23865877712031558,
+        0.23865877712031558
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.9526627218934911,
+      "equal_fold_auroc": 0.95338326446281,
+      "equal_fold_average_precision": 0.9593872457508821,
+      "pooled_secondary_auroc": 0.9565432098765432,
+      "n_sources": 90,
+      "prevalence": 0.5
+    },
+    "own_A": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 1.0,
+          "average_precision": 1.0
+        },
+        {
+          "outer_fold": 1,
+          "normal": 12,
+          "abnormal": 12,
+          "pairs": 144,
+          "prevalence": 0.5,
+          "auroc": 0.9583333333333334,
+          "average_precision": 0.9559824434824434
+        },
+        {
+          "outer_fold": 2,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9504132231404958,
+          "average_precision": 0.9606060606060607
+        },
+        {
+          "outer_fold": 3,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9256198347107437,
+          "average_precision": 0.9372474747474748
+        }
+      ],
+      "weights": [
+        0.23865877712031558,
+        0.28402366863905326,
+        0.23865877712031558,
+        0.23865877712031558
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.9585798816568047,
+      "equal_fold_auroc": 0.9585915977961433,
+      "equal_fold_average_precision": 0.9634589947089948,
+      "pooled_secondary_auroc": 0.9565432098765432,
+      "n_sources": 90,
+      "prevalence": 0.5
+    },
+    "both_A": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 1.0,
+          "average_precision": 1.0
+        },
+        {
+          "outer_fold": 1,
+          "normal": 12,
+          "abnormal": 12,
+          "pairs": 144,
+          "prevalence": 0.5,
+          "auroc": 0.9652777777777778,
+          "average_precision": 0.9652417027417027
+        },
+        {
+          "outer_fold": 2,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9256198347107437,
+          "average_precision": 0.9456168831168832
+        },
+        {
+          "outer_fold": 3,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9173553719008265,
+          "average_precision": 0.9378445084327438
+        }
+      ],
+      "weights": [
+        0.23865877712031558,
+        0.28402366863905326,
+        0.23865877712031558,
+        0.23865877712031558
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.9526627218934911,
+      "equal_fold_auroc": 0.9520632460973371,
+      "equal_fold_average_precision": 0.9621757735728325,
+      "pooled_secondary_auroc": 0.9525925925925925,
+      "n_sources": 90,
+      "prevalence": 0.5
+    },
+    "both_X": {
+      "status": "complete",
+      "folds": [
+        {
+          "outer_fold": 0,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 1.0,
+          "average_precision": 1.0
+        },
+        {
+          "outer_fold": 1,
+          "normal": 12,
+          "abnormal": 12,
+          "pairs": 144,
+          "prevalence": 0.5,
+          "auroc": 0.9583333333333334,
+          "average_precision": 0.960479797979798
+        },
+        {
+          "outer_fold": 2,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9421487603305785,
+          "average_precision": 0.956439393939394
+        },
+        {
+          "outer_fold": 3,
+          "normal": 11,
+          "abnormal": 11,
+          "pairs": 121,
+          "prevalence": 0.5,
+          "auroc": 0.9173553719008265,
+          "average_precision": 0.9378445084327438
+        }
+      ],
+      "weights": [
+        0.23865877712031558,
+        0.28402366863905326,
+        0.23865877712031558,
+        0.23865877712031558
+      ],
+      "missing": 0,
+      "unavailable_folds": [],
+      "weighted_auroc": 0.9546351084812623,
+      "equal_fold_auroc": 0.9544593663911847,
+      "equal_fold_average_precision": 0.9636909250879839,
+      "pooled_secondary_auroc": 0.9545679012345678,
+      "n_sources": 90,
+      "prevalence": 0.5
+    }
+  },
+  "matched_effect": {
+    "difference": -0.0019723865877712033,
+    "interval": [
+      -0.027613412228796843,
+      0.023668639053254437
+    ],
+    "pairs": 507,
+    "draws": 2000,
+    "seed": 42
+  }
+}

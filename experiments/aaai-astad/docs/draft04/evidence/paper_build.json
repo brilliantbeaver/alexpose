@@ -1,0 +1,49 @@
+{
+  "commands": [
+    [
+      "pandoc",
+      "manuscript.md",
+      "-f",
+      "markdown-auto_identifiers+raw_tex",
+      "-t",
+      "latex",
+      "--standalone",
+      "--natbib",
+      "--bibliography=references.bib",
+      "--template=template.tex",
+      "--wrap=none",
+      "-o",
+      "manuscript.tex"
+    ],
+    [
+      "pdflatex",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "manuscript.tex"
+    ],
+    [
+      "bibtex",
+      "manuscript"
+    ],
+    [
+      "pdflatex",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "manuscript.tex"
+    ],
+    [
+      "pdflatex",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "manuscript.tex"
+    ]
+  ],
+  "kit_url": "https://aaai.org/wp-content/uploads/2026/10/AuthorKit27.zip",
+  "files": {
+    "manuscript.pdf": "d367febd7e0132ea8ff885c5e06b9ad21a1dc7104db85c0f4e83d5a869472e31",
+    "manuscript.tex": "9c691a7706b23b9f502acd40cc8d255c712e2fdf053eac73287220ffe661f34b",
+    "manuscript.md": "d703d84651e04195a2080fe1144788d6dfb0d15f8724301b6ba5a7248359d364",
+    "aaai2027.sty": "01990f8d3716f8e39c5b28a7478f3ac6e28630d1161de6105a7217f5e7f60e43",
+    "aaai2027.bst": "5db7765ba99de5c1e4686f9b3940a0add9c5e702f2164514462bec130ccb6e3c"
+  }
+}

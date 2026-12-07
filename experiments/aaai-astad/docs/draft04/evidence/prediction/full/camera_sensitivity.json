@@ -1,0 +1,43 @@
+{
+  "scope": "simulated in-plane camera transformations, fixed measured support, no new evaluation mask",
+  "normal_sources": 29,
+  "windows": 474,
+  "seeds": "42 + sorted window index, same seed for each paired input",
+  "allowlist": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "input_sha256": "71301a90a594647191bc7a712be43a4b92ada295952269a391d6009c01422727",
+  "table_sha256": "57121f29b8fc4f6b5130fee4fcbf03c474310d15acc93f65358841387f2003f0",
+  "equal_source_means": [
+    {
+      "perturbation": "five degrees roll",
+      "rank_correlation": 0.9979142973957023,
+      "same_hidden_fraction": 0.9216188471629989
+    },
+    {
+      "perturbation": "five percent zoom",
+      "rank_correlation": 0.9988143283495053,
+      "same_hidden_fraction": 0.8617732059345987
+    },
+    {
+      "perturbation": "one torso width translation",
+      "rank_correlation": 0.9999135585063278,
+      "same_hidden_fraction": 0.9993290596376062
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-11-20T09:46:45.980729+00:00",
+  "keep_list_sha256": "b879437bfd003fd72579d30b0e38b130e2fe5816f8a62d94088a591cffe05ffa",
+  "design": {
+    "accepted_sha256": "2b70569f7ce2db9498d25c50ca22d80c059cd44032350b1119afc7e9f5483fc4",
+    "original_schedule_sha256": "caab10e976a292425cf8a979c78e93bd2394a4014c7979732a23c9bc63567f1d",
+    "role_sha256": "7328db290e0e99040ff0ccee1af42a4f3ba9ab817faefbc2e2b224d62087167b",
+    "normal_model_contract_sha256": "4156d62a1e992b504c37b86fc74394213d4ea5aa5e25324febd7f9dd6aff54ee",
+    "checked_fitting_uploads_losing_windows": 0,
+    "total": 1784,
+    "kept": 1748,
+    "affected_sources": [
+      "R8LRCiTvUz8",
+      "jzJIpY6vRLo",
+      "v1SoZ_S31pk"
+    ],
+    "code_sha256": "494553fce63c4d9763f83e4573695699ce05bbb5725d263f87a61cbcab39897a",
+    "support_code_sha256": "1e1178fe3427aa4308c80a6b3a746c27c0b4d563179bf12bef5f7215872ca855",
+    "rule": "Per upload, order by start_seconds,sequence_id,start_sample. Retain earliest [start,start+32/15) then any next start >= prior kept end with tolerance 1e-7 seconds. Simultaneously remove later overlapping windows."
+  }
+}

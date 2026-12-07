@@ -1,0 +1,98 @@
+{
+  "draws": 16384,
+  "seed": 20261119,
+  "analytic_probability": 0.5,
+  "fixed_budget": true,
+  "equal_time_and_joint_type_counts": true,
+  "changed_cores": 8,
+  "total_cores": 16,
+  "changed_masks": 16383,
+  "empirical_marginal_range": [
+    0.49176025390625,
+    0.50830078125
+  ],
+  "exchanged_marginal_range": [
+    0.49176025390625,
+    0.50830078125
+  ],
+  "banks": {
+    "grouped": {
+      "policy": "E_leg",
+      "seed": 117,
+      "producer": "numpy_pcg64_named_stream_core_only_targets_v1",
+      "mask_count": 16,
+      "hidden_per_mask": 64,
+      "targets_per_mask": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "sha256": "bfe0ee560365af24c7519803e227d7303505b424934a38f08e8aa4803aab5343"
+    },
+    "exchanged": {
+      "policy": "X_leg",
+      "seed": 117,
+      "producer": "exchange_completed_E_leg_and_target_v1",
+      "mask_count": 16,
+      "hidden_per_mask": 64,
+      "targets_per_mask": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "sha256": "18ccded2a752b0ec946bfab31a5c37f8d987cefc4b7f1fa2821eb5d1150a5303"
+    },
+    "scattered": {
+      "policy": "U",
+      "seed": 17,
+      "producer": "historical_torch_uniform_mask",
+      "mask_count": 16,
+      "hidden_per_mask": 64,
+      "targets_per_mask": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "sha256": "6855734636e68e97528213b1fe1e5a32ce61669fc67701d2fd58d8bc5aa05cf5"
+    }
+  }
+}

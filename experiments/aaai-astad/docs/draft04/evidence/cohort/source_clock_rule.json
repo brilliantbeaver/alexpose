@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-11-20T09:46:03.389333+00:00",
+  "status": "Source-clock schedule audit specified after focal-folder review, before complete broad-cohort scores.",
+  "footprint": "[start_seconds, start_seconds + 32/15) on each upload clock. Windows that only meet at an endpoint are disjoint. Tolerance 1e-7 second.",
+  "order": "For each source, sort ascending by start time, sequence identifier, then start sample. Keep the first window and each next window starting on or after the last kept end, with the stated tolerance.",
+  "relationship": "The fixed schedule has nonoverlapping windows within each sequence. This additional sensitivity enforces disjointness across sequence annotations in the same upload. A time intersection does not imply an identity match. Different upload clocks are not aligned by this rule. Confirmed copied uploads still share a recording ID.",
+  "focal_folder_evidence": {
+    "all_windows": 1784,
+    "intersecting_pairs": 59,
+    "affected_uploads": 3,
+    "kept_windows": 1748,
+    "normal_window_removed": false
+  },
+  "sha256": {
+    "scripts/draft04_cohort_window_overlap.py": "d4db202cefda8822e9bd614190b7f9f29718daef5b5c27af568155f7722b46ee",
+    "docs/draft04/evidence/cohort/full_focal_window_schedule.csv": "caab10e976a292425cf8a979c78e93bd2394a4014c7979732a23c9bc63567f1d",
+    "docs/draft04/evidence/cohort/full_focal_window_intersections.csv": "57da8a177fa67b54eb35e615277ea926f5a221330fa34e2c3ec36dec0ca6d448"
+  }
+}

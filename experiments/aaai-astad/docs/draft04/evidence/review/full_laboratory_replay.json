@@ -1,0 +1,163 @@
+{
+  "archive_sha256": {
+    "healthy": "6fdbeb911b0d58879d807cb6c806e17d778bd797f4b34ebe15c4dc2c1ace432f",
+    "stroke": "77310ffdb016d92d033a2667d732a350df7e8e58b6d5bd5a2ec83ad5ad3a2a72"
+  },
+  "trials": 188,
+  "windows": 264,
+  "eligible": 178,
+  "rejected_trials": 10,
+  "historical_matches_sha256": "d808af2474fd850ca640d4e696ca29a9f795273d058f8d15d729e90bdc4ade80",
+  "historical_pair_audit_sha256": "a6842e5bafd99bf879954d74fab88d54a896d73d4b824a7214e909621f511d09",
+  "matched_pairs": 45,
+  "paired_participants": 90,
+  "42": {
+    "effect": {
+      "published": {
+        "difference": -0.00625,
+        "interval": [
+          -0.029390624999999997,
+          0.015625
+        ],
+        "normal_stroke_comparisons": 1600,
+        "draws": 2000,
+        "seed": 42
+      },
+      "independent": {
+        "difference": -0.00625,
+        "interval": [
+          -0.03,
+          0.014375
+        ],
+        "normal_stroke_comparisons": 1600,
+        "draws": 5500,
+        "seed": 31517
+      }
+    },
+    "matched_effect": {
+      "published": {
+        "difference": -0.0019723865877712033,
+        "interval": [
+          -0.027613412228796843,
+          0.023668639053254437
+        ],
+        "normal_stroke_comparisons": 507,
+        "draws": 2000,
+        "seed": 42
+      },
+      "independent": {
+        "difference": -0.0019723865877712033,
+        "interval": [
+          -0.027613412228796843,
+          0.023668639053254437
+        ],
+        "normal_stroke_comparisons": 507,
+        "draws": 5500,
+        "seed": 31517
+      }
+    },
+    "participant_mean_mse_degrees_squared": {
+      "both_A": {
+        "0": 218.29964974324443,
+        "1": 181.04715561252172
+      },
+      "both_X": {
+        "0": 219.39794443236815,
+        "1": 179.2313242119683
+      },
+      "interpolation": {
+        "0": 259.19876223802567,
+        "1": 100.03330285729302
+      },
+      "own_A": {
+        "0": 211.1208070609293,
+        "1": 135.2748720618354
+      }
+    },
+    "scenario_count": 1424,
+    "maximum_abs_score_discrepancy": 1.4210854715202004e-14,
+    "poisoned_hidden_angle_samples": 33792,
+    "checkpoints": {
+      "fold_0.joblib": "2051b7fa691fda9bbb923c275260e4b481d99949876e1a88cd7a5a346fd99d6f",
+      "fold_1.joblib": "5b6c50a897c68a1c6e68abdada085cdb0d8751cdc4a03c660a02759fed3cbe18",
+      "fold_2.joblib": "511f332cff010828c6edd6143a870f3765734a2d112391b3bdd6f138f2674679",
+      "fold_3.joblib": "2b1531de1f3e12d1f2a8f43e335bf2821cb6bd18a7de85bbc0e13cdb96849ca2"
+    }
+  },
+  "73": {
+    "effect": {
+      "published": {
+        "difference": -0.0125,
+        "interval": [
+          -0.040015625,
+          0.01
+        ],
+        "normal_stroke_comparisons": 1600,
+        "draws": 2000,
+        "seed": 42
+      },
+      "independent": {
+        "difference": -0.0125,
+        "interval": [
+          -0.04,
+          0.009375
+        ],
+        "normal_stroke_comparisons": 1600,
+        "draws": 5500,
+        "seed": 31517
+      }
+    },
+    "matched_effect": {
+      "published": {
+        "difference": -0.0039447731755424065,
+        "interval": [
+          -0.029585798816568046,
+          0.01972386587771203
+        ],
+        "normal_stroke_comparisons": 507,
+        "draws": 2000,
+        "seed": 42
+      },
+      "independent": {
+        "difference": -0.0039447731755424065,
+        "interval": [
+          -0.027613412228796843,
+          0.01972386587771203
+        ],
+        "normal_stroke_comparisons": 507,
+        "draws": 5500,
+        "seed": 31517
+      }
+    },
+    "participant_mean_mse_degrees_squared": {
+      "both_A": {
+        "0": 214.92195248871278,
+        "1": 177.705823671129
+      },
+      "both_X": {
+        "0": 219.56392421606475,
+        "1": 181.33588066948786
+      },
+      "interpolation": {
+        "0": 259.19876223802567,
+        "1": 100.03330285729302
+      },
+      "own_A": {
+        "0": 210.7002666904524,
+        "1": 135.02509593370226
+      }
+    },
+    "scenario_count": 1424,
+    "maximum_abs_score_discrepancy": 8.881784197001252e-15,
+    "poisoned_hidden_angle_samples": 33792,
+    "checkpoints": {
+      "fold_0.joblib": "e6e8401cf3c3ae2553b0894219d3cdb980e8820e09c8385f652af6867368fec5",
+      "fold_1.joblib": "375c5afcd06e1b6de9830a260ec4e86ba39b182289a97d635bace5a750e2b7a9",
+      "fold_2.joblib": "d0738ff0705aa35afed984f0f35160305f91ffced0456062880fe46a7f967832",
+      "fold_3.joblib": "50f2b2c9eadbf7de52c4b588900d2fa74c4255b513bb140b5d1d9e124673702a"
+    }
+  },
+  "seconds": 41.13249133399222,
+  "python": "3.12.13",
+  "producer": "c586e12d3346a5e53242301fb8fa175749c86e027e40cc65eb53f3387afe2a65"
+}

@@ -1,0 +1,24 @@
+{
+  "scope": "Replay of archived source and participant losses, plus prospective mask construction",
+  "gavd_run": "d66e1b126c9d9a9adf1b",
+  "external_run": "external_fb9d0d23b56ce29fd846",
+  "inputs": {
+    "iteration02/d66e1b126c9d9a9adf1b/source_scores.csv": "7a3c688c7a68fabdbe042c646257d59567ed54a858c68821b58a4be0b2f55d6b",
+    "docs/draft03/advisory/completion_audit_v1/gavd_U_normal_source_losses.csv": "3d06d3290dea97ed846b27f8bf7dc377d332dca522a50932365622bb4d3b3d4b",
+    "docs/draft03/advisory/completion_audit_v1/gavd_E_leg_normal_source_losses.csv": "d4a98aeb14e666e0326938966a05a0999360fec9ff95820c24219db3772ba9bc",
+    "docs/draft03/advisory/completion_audit_v1/external_normal_participant_losses.csv": "da57e55b73a619150f87e73d88cd83facb62a0bc2de6f55c3fd0557049cb0c80",
+    "iteration02/d66e1b126c9d9a9adf1b/target_predictions.csv": "fa2173aa2c01f148cf7d84ea161a6c4a360bc67e5325c8e39313eb18450ded55"
+  },
+  "bootstrap_seed": 42,
+  "bootstrap_draws": 1000,
+  "command": "python scripts/draft04_masks_replay.py --archive /path/to/d66e1b126c9d9a9adf1b",
+  "wall_seconds": 0.6721735410392284,
+  "outputs": {
+    "archived_normal_losses.csv": "c0b16e19239492dcb7387a4cf4694931b2dd5bba84182582fb9860218c292674",
+    "archived_paired_replay.csv": "f693883ff41f1ebb0a055ac98ac8917f098f47d27e28168a5d56fc007580fd2f",
+    "mask_audit.json": "bffd722d293f009fce412ae2150ec47c01ffa7f51d59b3403230c67040756750",
+    "worked_prediction.csv": "742d60e71be9c56340fe1204b6f5b880feab6130e92ae36362c6a424d9305703"
+  },
+  "producer_sha256": "8dfd0183754d53083effbaf24bdd026aa89a7c456e9efa335a22dfe0fa975c21",
+  "masking_sha256": "f37b4ecdabe7ba1aedb47aa05f6c8cc25f8b166fe3bbd7409c83fede13416c53"
+}
