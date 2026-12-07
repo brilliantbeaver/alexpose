@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "run_id": "gavd5-source-cv-20261206",
+  "brief": {
+    "source": "User request of December 6, 2026",
+    "scope": "Replace seven active lessons with a five-condition GAVD study, run and review them, and deliver a high-school tutorial."
+  },
+  "output_root": "experiments/multiple-sclerosis/artifacts/gavd5",
+  "host": {
+    "product": "Codex",
+    "available_agent_slots": 4
+  },
+  "resource_policy": {
+    "worker_slots": 3,
+    "compute": "Local CPU and media storage. No paid services used."
+  },
+  "decisions": [
+    "Include every sequence in the five literal folders in the inventory. Report all differences from the expected counts.",
+    "Retain original notebook filenames and frozen historical artifacts.",
+    "Group videos before pose quality filtering. Use a fixed training budget and one paired primary comparison.",
+    "Use 16 relative-time positions per sequence for both classifiers. Report repeated positions and samples with sparse motion.",
+    "Compare the adapted model and angle forest on source-balanced macro recall. Treat the 95% paired interval as conditional on the fitted predictions.",
+    "After primary results, repeat the complete five-fold split and fit using two additional seeds, 43 and 44."
+  ],
+  "tasks": [
+    {
+      "owner": "Data specialist",
+      "state": "accepted",
+      "result": "All 666 sequence CSVs checked. Three unavailable sources retried. Source folds frozen before pose filtering."
+    },
+    {
+      "owner": "Representation specialist",
+      "state": "accepted",
+      "result": "Source, frame, annotation and detector digests checked. Replayed 15 fresh frames and compared all subject gates."
+    },
+    {
+      "owner": "Model specialist",
+      "state": "accepted",
+      "result": "Primary fit, two complete alternate partitions, and primary result replay."
+    },
+    {
+      "owner": "Tutorial author",
+      "state": "accepted",
+      "result": "Nine illustrated figures and a step-by-step reading guide reconciled to the final tables."
+    },
+    {
+      "owner": "Coordinator",
+      "state": "accepted",
+      "result": "Seven canonical lessons generated from source and executed with the project kernel."
+    },
+    {
+      "owner": "Independent reviewer",
+      "state": "accepted",
+      "result": "Audited held-out membership, score arithmetic, interval resampling, regenerated models, final executed outputs, links and figures."
+    }
+  ],
+  "artifact_identities": {
+    "00_overview_and_video_gallery.ipynb": "d4e4f0d0151ff503a8fd3b0bfc5255b3667b40c304b14f37db0fb40de7b9c35b",
+    "01_pose_extraction_from_raw_video.ipynb": "e9d45168860404d026e5ef1320053ece581dd2a0e2efdd8fae6959b5dacfb047",
+    "02_anatomical_mask_and_tokenization.ipynb": "1d53476cf0a7daf790712da730dc7eff33ffcae924c85f95fb68947ec0ca06ed",
+    "03_sjepa_model_and_pretrain_normal.ipynb": "01db58bfd5d803c5fb3c44c18f35cc42ad99cc2af3c82feb7b09eb4b48226be9",
+    "04_progressive_finetune_ms_pd_vicreg.ipynb": "d203142a96bdb423b4cee2565bcaca09fbf0b0953f3e78379228dfe29b0e96af",
+    "05_representation_visualization.ipynb": "0095c7d72814b8811b3d9acd8723e049a987e4e0d8d7f5dc467b5396bef3ba64",
+    "06_capstone_rf_vs_sjepa.ipynb": "abd9a86a2dd7407e4afa0c80881a0621d9149fe6e4ff38dcd8b74307ad293f02",
+    "README.md": "bf99c508fefc66cf586853ef11587102875ee9469c3036a6ddfaf6622c6a8163",
+    "artifacts/gavd5/cohort.csv": "7033315f5b7d2b444df243fb3cfb88f8d741d3a3263e654c16ee962a9a31396e",
+    "artifacts/gavd5/folds.csv": "ca728983f406fe460db1b004237454a7810e01c02b7e18a4e98b5ad7b6254720",
+    "artifacts/gavd5/models/intervals.csv": "0b8752e4cb0ea09d0b6f203d7f35d5af07a593e01934284815ff55b74db38254",
+    "artifacts/gavd5/models/metrics.csv": "80f53ff2bfe0eb3bce1d35f8b1a3260b3365e2607553033defded233d508e5e2",
+    "artifacts/gavd5/models/predictions.csv": "d63b3f76858dda3a399dcfee8871935dc9dfcd95024c191f33bcbaeb0917a0e9",
+    "artifacts/gavd5/poses_index.csv": "d0f97c0e80563849fb2b2cc6442abdc1b5b3f9f4edb111c8efb5eafd9b7b27fd",
+    "artifacts/gavd5/poses_provenance.json": "1d01f279d97994a8234ffbd22df26350a477564330ad889e1198f1fa49213344",
+    "artifacts/gavd5/poses_spot_replay.json": "3b19e25e643cd150a161ccd465071525e5aa757232accf1e1b16a0f60fcd3bc9",
+    "artifacts/gavd5/robustness/predictions.csv": "3f28a07c88068842044cc215e01b1de5e971a8f658270be624ae6f27902deedc",
+    "artifacts/gavd5/robustness/summary.csv": "c973d96c7eecedf9e641f606af35b92f182ac9bc009153a5a779ccd371588583",
+    "docs/GAVD-five-condition-tutorial.md": "a02b474bcc795715f1b15e4d293975c668d6c4177a3eebd99f104571942742f6",
+    "docs/gavd5-figures/cohort.svg": "31aa76f27378642c4c74919f45cfabc8f844ab154412a88dd7bc60e1d4b98d87",
+    "docs/gavd5-figures/comparison.svg": "6a2e5a0fc53408f403dc03028fb688d452c7857e489be78e9fb1a974762e1415",
+    "docs/gavd5-figures/confusion.svg": "c476833b76052991657401bb286dd8f0e7769a19892c864782b863f67f9c9aaf",
+    "docs/gavd5-figures/folds.svg": "31aa0fc2cef81e86c463537633dda0ef5bd4deb7acf3c12eab3fe539d6f45840",
+    "docs/gavd5-figures/mask.svg": "0ffaea1ee17776ec0781f24ace4cc26b74cdf9c02b8e9b649f73d62b394d2b16",
+    "docs/gavd5-figures/poses.svg": "114fa25011b5e424fb97abeaa033a7da013773904064ab26c59a5ff0ffebc795",
+    "docs/gavd5-figures/projection.svg": "f2ee8bf9307f9ab519764942e32fb323f9663e22e11695509fea233118af2dfb",
+    "docs/gavd5-figures/teacher.svg": "3cc32101b896fa9b160b929b0a26b03c925ce801ac62d034595b85557ac1617b",
+    "docs/gavd5-figures/training.svg": "9b93ca7c1c1e5b06e92a2d2efbceaf978a5b5587b9b5327bf2e30ecb91b46485"
+  },
+  "reviews": [
+    {
+      "check": "Independent training replay",
+      "evidence": "12 primary result CSVs and 10 checkpoints byte-identical in a scratch run."
+    },
+    {
+      "check": "Source-level audit",
+      "evidence": "All three partitions covered every eligible sequence once per method with no source crossing train and test. All 15 test folds contained all five labels. Independently reproduced every primary 95% interval endpoint."
+    },
+    {
+      "check": "Teaching artifact review",
+      "evidence": "Fixed Markdown indentation, supplied source video links and annotation alignment limits, redrew two-lane architecture, and replaced rasterized matrix cells with vector paths. Rendered and inspected all 12 final illustrations."
+    },
+    {
+      "check": "Final integrated output",
+      "evidence": "40 executed code cells, 12 vector figures, 26 HTML tables, and nine standalone guide figures matching notebook outputs. No unresolved reviewer findings."
+    }
+  ],
+  "limitations": [
+    "Three unavailable videos, one short original, four mismatched sequences, eleven sequences from two reviewed source identity failures and eighty-two sequences below pose quality requirements.",
+    "Annotation-time video edition and frame rate could differ from the downloaded source.",
+    "Two analyzed sequences had only one usable time position on the model grid. Eleven repeated a sampled position.",
+    "The source video is the grouping unit. Repeated uploads or people across IDs can still overlap.",
+    "Precomputed real image measurements were reused, with a separate fresh inference check of fifteen frames. A new full image inference run can vary by environment.",
+    "Source bootstrap conditions on fitted predictions, and repeat partitions reuse the same recordings. Clinical labels and patient-level generalization were not independently verified."
+  ],
+  "base_commit": "539b2faa1e2d1eb760e474e211c6ce601318a22c",
+  "status": "completed_and_reviewed",
+  "verification": [
+    "uv run python scripts/scripts_build_notebooks.py --check",
+    "uv run python scripts/gavd5_models.py --verify",
+    "uv run python scripts/gavd5_repeat.py --verify",
+    "uv run python scripts/gavd5_audit.py",
+    ".venv/bin/python -m pytest -c pyproject.toml sjepa/tests -q (61 passed)"
+  ]
+}

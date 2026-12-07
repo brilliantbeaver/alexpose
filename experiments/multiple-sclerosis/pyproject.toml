@@ -1,7 +1,7 @@
 [project]
 name = "ms-sjepa"
 version = "0.1.0"
-description = "Progressive S-JEPA tutorials for gait classification (normal / ms / pd)"
+description = "Five-condition, source-grouped GAVD gait tutorials"
 readme = "README.md"
 # The repository targets Python 3.12 (see the root project's classifiers and
 # tool configuration).  In particular, UMAP's numba/llvmlite stack does not
@@ -37,6 +37,8 @@ dependencies = [
     "tqdm>=4.66.0",
     "ipython>=8.0.0",
     "ipykernel>=7.1.0",
+    "nbclient>=0.10",
+    "nbformat>=5.10",
     "python-dotenv>=1.2.1",
     # Local pose + classification pipeline used throughout the notebooks.
     "alexpose",

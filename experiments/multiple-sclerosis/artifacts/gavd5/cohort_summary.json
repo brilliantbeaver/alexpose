@@ -1,0 +1,75 @@
+{
+  "source_commit": "a87859c881603443f200bcd640663d2c3d7a8136",
+  "annotation_manifest_sha256": "499c0e129fd6e32a103ed6a29e0ecc11f4860fc81c7d5b9c9da57babe990ef14",
+  "media_manifest_sha256": "74303b22e984e83d41d24944eefdf2fcc5fd350e5ab1d0137f0830dfcd6148ab",
+  "clip_verification_sha256": "9cb8cea7000fa11f6c87d0f8c51d076dd6c7dc98c5ca5ac690cd6ae995db7514",
+  "cohort_sha256": "7033315f5b7d2b444df243fb3cfb88f8d741d3a3263e654c16ee962a9a31396e",
+  "folds_sha256": "ca728983f406fe460db1b004237454a7810e01c02b7e18a4e98b5ad7b6254720",
+  "grouping": "one sorted row per eligible YouTube source ID",
+  "splitter": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42)",
+  "overlapping_sequence_pairs": 17,
+  "sources_with_overlap": 3,
+  "reasons": {
+    "eligible": 652,
+    "reviewed_video_reference_mismatch": 4,
+    "source_unavailable": 9,
+    "source_too_short": 1
+  },
+  "counts": [
+    {
+      "label": "normal",
+      "requested": 291,
+      "annotation_sequences": 291,
+      "annotation_sources": 32,
+      "annotation_frames": 41340,
+      "verified_clips": 291,
+      "media_eligible": 287,
+      "eligible_sources": 31,
+      "eligible_frames": 41196
+    },
+    {
+      "label": "parkinsons",
+      "requested": 47,
+      "annotation_sequences": 47,
+      "annotation_sources": 11,
+      "annotation_frames": 10426,
+      "verified_clips": 47,
+      "media_eligible": 47,
+      "eligible_sources": 11,
+      "eligible_frames": 10426
+    },
+    {
+      "label": "stroke",
+      "requested": 76,
+      "annotation_sequences": 76,
+      "annotation_sources": 19,
+      "annotation_frames": 33934,
+      "verified_clips": 75,
+      "media_eligible": 75,
+      "eligible_sources": 18,
+      "eligible_frames": 32930
+    },
+    {
+      "label": "cerebral palsy",
+      "requested": 60,
+      "annotation_sequences": 64,
+      "annotation_sources": 11,
+      "annotation_frames": 20346,
+      "verified_clips": 60,
+      "media_eligible": 60,
+      "eligible_sources": 10,
+      "eligible_frames": 19002
+    },
+    {
+      "label": "myopathic",
+      "requested": 183,
+      "annotation_sequences": 188,
+      "annotation_sources": 30,
+      "annotation_frames": 34595,
+      "verified_clips": 183,
+      "media_eligible": 183,
+      "eligible_sources": 28,
+      "eligible_frames": 33534
+    }
+  ]
+}
