@@ -1,0 +1,137 @@
+{
+  "description": "First pose-eligible sequence per literal label in cohort ordering. First, middle and last sampled frames. Image inference rerun in the multiple-sclerosis environment; cached detections were produced in the archived extraction environment.",
+  "versions": {
+    "mediapipe": "1.0.0",
+    "opencv-contrib-python": "5.0.0.93",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5"
+  },
+  "source_cache_versions": {
+    "mediapipe": "1.2.3",
+    "numpy": "2.5.5",
+    "opencv-contrib-python": "4.14.0.94",
+    "pandas": "2.3.3"
+  },
+  "observations": [
+    {
+      "seq": "cljxlrov1002l3n6lpdcu0j0p",
+      "source_id": "-0wbleNgAwg",
+      "label": "normal",
+      "frames": [
+        377,
+        449,
+        518
+      ],
+      "timestamps_verified": true,
+      "gate_agreement": 3,
+      "cached_gate": [
+        "inside_box",
+        "missing_pelvis",
+        "missing_pelvis"
+      ],
+      "fresh_gate": [
+        "inside_box",
+        "missing_pelvis",
+        "missing_pelvis"
+      ],
+      "high_confidence_joints_in_both": 29,
+      "median_difference_in_pixels": 0.0
+    },
+    {
+      "seq": "cljwno0m600043n6lq54umusu",
+      "source_id": "-oJM2wUUjws",
+      "label": "parkinsons",
+      "frames": [
+        2,
+        104,
+        203
+      ],
+      "timestamps_verified": true,
+      "gate_agreement": 3,
+      "cached_gate": [
+        "inside_box",
+        "inside_box",
+        "inside_box"
+      ],
+      "fresh_gate": [
+        "inside_box",
+        "inside_box",
+        "inside_box"
+      ],
+      "high_confidence_joints_in_both": 99,
+      "median_difference_in_pixels": 0.0
+    },
+    {
+      "seq": "cljo8c0sw005w3n6l9ulr2eg2",
+      "source_id": "5gpoegYv1hs",
+      "label": "stroke",
+      "frames": [
+        1128,
+        1198,
+        1267
+      ],
+      "timestamps_verified": true,
+      "gate_agreement": 3,
+      "cached_gate": [
+        "inside_box",
+        "inside_box",
+        "inside_box"
+      ],
+      "fresh_gate": [
+        "inside_box",
+        "inside_box",
+        "inside_box"
+      ],
+      "high_confidence_joints_in_both": 85,
+      "median_difference_in_pixels": 0.0
+    },
+    {
+      "seq": "cljwrq524003j3n6lt19gnyf5",
+      "source_id": "-MQBffDuto4",
+      "label": "cerebral palsy",
+      "frames": [
+        1,
+        103,
+        202
+      ],
+      "timestamps_verified": true,
+      "gate_agreement": 3,
+      "cached_gate": [
+        "inside_box",
+        "inside_box",
+        "inside_box"
+      ],
+      "fresh_gate": [
+        "inside_box",
+        "inside_box",
+        "inside_box"
+      ],
+      "high_confidence_joints_in_both": 86,
+      "median_difference_in_pixels": 0.0
+    },
+    {
+      "seq": "cljo84jju00553n6lmgm4dqtb",
+      "source_id": "05oyBOE_0UE",
+      "label": "myopathic",
+      "frames": [
+        4031,
+        4121,
+        4211
+      ],
+      "timestamps_verified": true,
+      "gate_agreement": 3,
+      "cached_gate": [
+        "inside_box",
+        "inside_box",
+        "inside_box"
+      ],
+      "fresh_gate": [
+        "inside_box",
+        "inside_box",
+        "inside_box"
+      ],
+      "high_confidence_joints_in_both": 93,
+      "median_difference_in_pixels": 0.0
+    }
+  ]
+}

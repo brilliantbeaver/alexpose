@@ -1,0 +1,24 @@
+{
+  "analysis": "post-primary split sensitivity",
+  "split_seeds": [
+    43,
+    44
+  ],
+  "primary_split_seed": 42,
+  "primary_prediction_sha256": "d63b3f76858dda3a399dcfee8871935dc9dfcd95024c191f33bcbaeb0917a0e9",
+  "code_sha256": "e4d9d5d727bf7e776696609f993a2a58a4e8c301e673af8a8a905f802ecff828",
+  "primary_code_sha256": {
+    "scripts/gavd5_models.py": "d4f30a5cc2e7dc457c2ac16a13ec510d20ee1e6723b2d5ab43270fdbf1db156c",
+    "sjepa/augment.py": "e5795327bdf214e2eae5f4c0bdca8d6da447c8a945e56ddc2b72c68a616df900",
+    "sjepa/config.py": "4ba2c38a27b25acf3f74132d15c071ac3e2fad060a2b1445a2e1ff63c470600e",
+    "sjepa/losses.py": "7431be780facbf2cbb92796a92e5d3e0e58f798ee516ddc6d89a409482710973",
+    "sjepa/masking_v2.py": "d86064c1e428ca4e8b67e983cbdd344fa46430a11326ee57e20dd8f488c76c6e",
+    "sjepa/models.py": "83251acbae3b1a3e88d1383958f349aaee47bf737dba7b05a6d7afade8ac0dd4",
+    "sjepa/tokenizer.py": "85d78f47aa2bf83486e20b62b4332adc63a1bab62afda08116b555c1a0b3e921"
+  },
+  "result_sha256": {
+    "folds.csv": "17a84fa10095d00337cb61370b902a843fddc4bc990153a9143714d327176562",
+    "predictions.csv": "3f28a07c88068842044cc215e01b1de5e971a8f658270be624ae6f27902deedc",
+    "summary.csv": "c973d96c7eecedf9e641f606af35b92f182ac9bc009153a5a779ccd371588583"
+  }
+}

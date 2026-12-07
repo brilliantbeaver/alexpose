@@ -1,0 +1,1190 @@
+{
+  "schema": "gavd5-pose-v1",
+  "cohort_sha256": "7033315f5b7d2b444df243fb3cfb88f8d741d3a3263e654c16ee962a9a31396e",
+  "code_sha256": "e23eba598cd19247eec4602a8fec78c4a07d9d0c81ac01a3499b583274b462b0",
+  "model_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+  "extractor_sha256": "1e23ed7255cfb95276208becf8bd5d1ca8db7f7a733f87b6ad89fdea7a4b40af",
+  "extractor_support_sha256": {
+    "ambient/pose/model_management.py": "2bd2fef28777ce6798f5ce83accbf02f2cbf54eb4adea7c1ffbd0aeb503f39ab",
+    "ambient/pose/mediapipe_singleton.py": "75609ab2eb050cd1e46dbd4c3f2f3b9030e7e669cc6067caf2a0b732f1522b5e"
+  },
+  "index_sha256": "d0f97c0e80563849fb2b2cc6442abdc1b5b3f9f4edb111c8efb5eafd9b7b27fd",
+  "sampling_hz": 10,
+  "source_exclusion_sha256": "98a234fbc4c6bd1948afd6e1799aee2eafd3ebddd27e6e2d9fbf35830cf6ed60",
+  "confidence_threshold": 0.5,
+  "minimum_usable_frames": 8,
+  "minimum_body_joints": 6,
+  "body_joint_ids": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "gate_counts": {
+    "inside_box": 36035,
+    "missing_pelvis": 4544,
+    "outside_annotated_person_box": 6634
+  },
+  "sources": {
+    "-0wbleNgAwg": {
+      "method": "verified_reference_cache",
+      "video_sha256": "5dc0de653a7605a06992b0b07c3b90277e618b0af97e0bcddbf7919db83319c1",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 293,
+      "source_cache_sha256": "8887b883e09fe4fd643f5bdde92f16880c80b5699815dd200b0b6ede2e86414c"
+    },
+    "-MQBffDuto4": {
+      "method": "verified_reference_cache",
+      "video_sha256": "38a893fcbbdc8824e80110f0fa2cc04f7f3f5addb860bff3ee09257d47d3b157",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 135,
+      "source_cache_sha256": "589408c63af674c2b85afd5fc15de2a15466c2e973422818dd30a5a8b5008633"
+    },
+    "-oJM2wUUjws": {
+      "method": "verified_reference_cache",
+      "video_sha256": "c36076af98f152ac54cb5abf3d6b94414eb74f3a737e88fa912c91d32ddba056",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 110,
+      "source_cache_sha256": "4779dd46ccdce4f45f7a598861ee3c6c49d52976b79768a4c74a48f5dc186325"
+    },
+    "05oyBOE_0UE": {
+      "method": "verified_reference_cache",
+      "video_sha256": "42fdbbf9f03db9b61496ab4712affa2c98945bc3ef9e4fc9cd5bff87596a0769",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 112,
+      "source_cache_sha256": "c9e2bcf92de0d66677234b622f68df6e453bf599cb98be1ef2fc8296b10f3151"
+    },
+    "338R10fA_wU": {
+      "method": "verified_reference_cache",
+      "video_sha256": "8af43ca30cf310f917a6f20259c4f95710a5969c4f416b931f99f774748a0aea",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 1058,
+      "source_cache_sha256": "464de1a88d066929ad4f720a493abe619d8a607fce375e069988015af61ad7c1"
+    },
+    "3FXUw98rrUY": {
+      "method": "verified_reference_cache",
+      "video_sha256": "783e0d88f3939b735cd36f44a7bf1d4a26f73e1342443a67e6ce794ffbb481ef",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 345,
+      "source_cache_sha256": "0f18020557301b412561487d8ff8b34297be6054f1281ace32eaa31a09bd102b"
+    },
+    "3KnFt8bH3tE": {
+      "method": "verified_reference_cache",
+      "video_sha256": "c1bfe9a409e84c8d580acae82cd6d34dbecd42f1e92dd50c78b69aeebfc1225f",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 872,
+      "source_cache_sha256": "4e22304528ebf8d9936aa0358e49228fd3e5f9e050eb55a01dfcb7d1d573040c"
+    },
+    "4KU6G7Iv8ZM": {
+      "method": "verified_reference_cache",
+      "video_sha256": "852a1c70ab393035b9420a8c0938cec67c00581223b2a9084420793cd659a158",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 73,
+      "source_cache_sha256": "35502c8b29453cb4e5ab50a64c83208e62b24cff7cccc91b2a067f5cebc39665"
+    },
+    "4Yiqk-ud8rI": {
+      "method": "verified_reference_cache",
+      "video_sha256": "ee16f817e86a73be9893c36c3996225112c00d530ba6b0b45e35181c1fc804ac",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 136,
+      "source_cache_sha256": "17a720614a341d14a195956ca713ab3ff77f5811d8f2b7de30bf2545a229674e"
+    },
+    "5gpoegYv1hs": {
+      "method": "verified_reference_cache",
+      "video_sha256": "5eae6348f3155e53b02821edbdacbce265ca0d73dc61f8b3ada85dce5ad5946f",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 1081,
+      "source_cache_sha256": "0647bdc4db86a8f6c1210e26641effd1bd82bc1e643405a5154cebc821f7715d"
+    },
+    "5qM6wxZ_dNs": {
+      "method": "verified_reference_cache",
+      "video_sha256": "a439944ddb83877a43a3cded58b4bc98ca23f441b41b280b56e25d8061341af3",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 422,
+      "source_cache_sha256": "7d7546884cccd79a4b80631b8325acb655cd1e8fb0b1bada85b76c9e9a21046f"
+    },
+    "7Ft1bUTzxkM": {
+      "method": "verified_reference_cache",
+      "video_sha256": "84ba406a12768428169792557401378b16acc00e56a7f58d0f8927cf10302477",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 277,
+      "source_cache_sha256": "8e8d708b1f5bd1f16a6b393a8bbe212a983fca12b6f2e6646ecf32239954950b"
+    },
+    "8NlJgIySMG0": {
+      "method": "verified_reference_cache",
+      "video_sha256": "ca52e39fd6ba06197abd612b33f12ef74ccf62ca5b4d10d58a6154b415ae3566",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 324,
+      "source_cache_sha256": "632f6dfacedb3fd5d4ff07dbf46323b572e929df43adadb76c907df73fb73096"
+    },
+    "8PPLTf0fZsY": {
+      "method": "verified_reference_cache",
+      "video_sha256": "281fb5c5294d41ca9fb64f10c9c7955d25266a2cb40c4f4f0035704680d25105",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 134,
+      "source_cache_sha256": "1c6748e51e546152305617f52682dd6f92dfaf7850435b641365139e22a75085"
+    },
+    "8mTHlAIdea0": {
+      "method": "verified_reference_cache",
+      "video_sha256": "b0b19ce2ce6838ea8a0e4e56e4f68141f684b7d21702be017a9cee14fe9070b7",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 287,
+      "source_cache_sha256": "eb0d7e2b1a396e3dc93c49805108075eda89be6ab11ced7cd1501832df91028b"
+    },
+    "9VzOTO0nV8U": {
+      "method": "verified_reference_cache",
+      "video_sha256": "ee4bde01988fdf98fa8e126a4a1f8919395fbe24b4f860ac46de00217697949c",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 56,
+      "source_cache_sha256": "2124f9639bbe272faab690abe3ab26cc814dd05990999465e99473d03315aff5"
+    },
+    "9qg-3smwLcs": {
+      "method": "verified_reference_cache",
+      "video_sha256": "5cd0604af10166cec754824006d10b78abd37b9844963cf5e06344a3bd30e479",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 621,
+      "source_cache_sha256": "b80cb9a09ba74b7a2060e77f1355fd9fb9672b0b576f93db17406a7186bb8d57"
+    },
+    "A2-NkglbQu0": {
+      "method": "verified_reference_cache",
+      "video_sha256": "5a1bd122c4d9fa6797e9df8a3aae710e0a8ffbff75bd9f3cc2a4fccde53980c9",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 160,
+      "source_cache_sha256": "619108ecd4a3059e417240a1c3c3c1746db7dfaf7fc3b6f55172df009fdff587"
+    },
+    "B4rOTkTPbMI": {
+      "method": "verified_reference_cache",
+      "video_sha256": "b905faee70c66ef8d1897834717903479751669693a54920dbca835e19731d65",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 79,
+      "source_cache_sha256": "9b94ac8089bb00925cdd1ca82c4a06dceec0c304257327dd87e1cd4f096cb124"
+    },
+    "B5hrxKe2nP8": {
+      "method": "verified_reference_cache",
+      "video_sha256": "d1e34f1bb6eefc39600429363e560b6bcb59fac70eb8aee4338e670a77fcc9c9",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 243,
+      "source_cache_sha256": "c6455aab4a6acd3f939c79650d7940619f13c9fa9bf9433b2edf3b071e7dfe40"
+    },
+    "DfRhvdCiUJk": {
+      "method": "verified_reference_cache",
+      "video_sha256": "0484b15d3c72c64129c03f980b77e0386625acd7962001814567866535a7b2e0",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 34,
+      "source_cache_sha256": "7986d7fc7f1efa0849347a0377d498da5fffb918710b88c8f314ae896183bf77"
+    },
+    "DlPDuHBAP7A": {
+      "method": "verified_reference_cache",
+      "video_sha256": "fe0453806640b34687a43714ff2209f7302946e369e074b2e55edbe237a5e52e",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 742,
+      "source_cache_sha256": "ce133ac332fbf1c3f1df404ef979674beda597af34c44a920dfda417e56fb502"
+    },
+    "EHx08gSNfxQ": {
+      "method": "verified_reference_cache",
+      "video_sha256": "79237889b4a8c5233c1e384aff675892ab14c44f9f71561a2f32020b89874cbe",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 168,
+      "source_cache_sha256": "594ea2584b8606f2615b4fbe8bad5c3017a287a15641292682529dc90a3ba613"
+    },
+    "EHymg4AGMJs": {
+      "method": "verified_reference_cache",
+      "video_sha256": "c2dd90964917b08957f069d552c930d551f3ca447a6bb0425d078bb2be9be12f",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 736,
+      "source_cache_sha256": "4a027a53f42485b0d4abf8e57d2dfabb22eba35e80f1b228205dc02940c0e745"
+    },
+    "Exqj0M000S8": {
+      "method": "verified_reference_cache",
+      "video_sha256": "6fbb379de4c3f4edd4508c3727acd44fd34ec4cd26e4b8eb1f460f8a5c0a605f",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 112,
+      "source_cache_sha256": "b24c6080da9fab5b3b7b58ea3a7eedfec984cda6a26aa179a63b1e1affef5a06"
+    },
+    "FElCDD3X8pI": {
+      "method": "verified_reference_cache",
+      "video_sha256": "9810fe98bac365b4fe8aa46b0d0f2987e5b8e5656ec90a65d636e8d65f239bb6",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 296,
+      "source_cache_sha256": "35b152a7fc68e00d12b80cefd2c6382a9fdc9555bf8a85f8aebe8054a9ce0943"
+    },
+    "FTHc-TJOQ34": {
+      "method": "verified_reference_cache",
+      "video_sha256": "fac594ca2e6f82ca4b56494ac007f6ed359af37d059850437f2125ae0db9377a",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 853,
+      "source_cache_sha256": "bee4516767147a4e386031772d75af18dd09a1cb125ef255f547cb350d3c8265"
+    },
+    "FpXbeLZWFSw": {
+      "method": "verified_reference_cache",
+      "video_sha256": "a5b220b6763e3520da11db459a9986e62a00e930b7478e436497dba2939d539e",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 3372,
+      "source_cache_sha256": "901d3063d7b5be7c6e06d28091d2de46d431106eb50283d71d9b964f3b8719d4"
+    },
+    "HDkWDe6FZDg": {
+      "method": "verified_reference_cache",
+      "video_sha256": "9646a69b638a6debec2071a022a2cf78898e5e101fa4cf4514c3a7e54f0eace2",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 143,
+      "source_cache_sha256": "549af698d4863ac54386110fffac04add1288e7f67d7ff843cd6c1b9d93780e4"
+    },
+    "Ha9LKXZfWBQ": {
+      "method": "verified_reference_cache",
+      "video_sha256": "d3ab22b9b88683c6f5d09ba805448ef95a798077d497d1148c305a8c5ead6983",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 821,
+      "source_cache_sha256": "bec5996854b2543103dee5f7ed06a951fe33380fc619316f1005a3030a96d1dc"
+    },
+    "IdAdpZaTWjU": {
+      "method": "verified_reference_cache",
+      "video_sha256": "13278526d370bd926e32a0a7fa729610cf7632f95cbecc13f92ecd85d80e3281",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 458,
+      "source_cache_sha256": "72f1def5c7951a10fb16937185d2f32f7dd5d0be7931e2ac9b28e4f31e8f227d"
+    },
+    "IuEeKzqsfmk": {
+      "method": "verified_reference_cache",
+      "video_sha256": "490580cf28b9f2e2a94ca56308416ff19d55e6211c8d462143dcc9607a92c1a9",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 111,
+      "source_cache_sha256": "d8af8c3493078bcf4f566773001e9fd3e6dae9216f10da081bedc79de3e3c8a3"
+    },
+    "JD1AGVpftps": {
+      "method": "verified_reference_cache",
+      "video_sha256": "3bf5c80e67f7e82c7c4e297156be5629a73c25ac98a5fa503c18e81cb14567dd",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 396,
+      "source_cache_sha256": "a275d3e453325bebf8f8c74522168b0f9eac35142d0bb35f3cb7b9f709f4865c"
+    },
+    "JUMhhwFANKE": {
+      "method": "verified_reference_cache",
+      "video_sha256": "817176b6eedfe2c94e7785d2ac8e3cf56b51090148eada94651489a96cb9861c",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 133,
+      "source_cache_sha256": "4a0c7c8d85411244b8fce1a9ce20d371f1347205105cfd5150173ec0cbe4c81b"
+    },
+    "KnvYRnTA3XQ": {
+      "method": "verified_reference_cache",
+      "video_sha256": "d9be0a4655462c5e6e638a8f241d2ae80b54f89935ceb4bd65dc48ec87d9ff84",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 2649,
+      "source_cache_sha256": "2dd54e0587903723fbd6a14e052d4a0b9854b938b05498dcecff865b1c120ce1"
+    },
+    "L26I5sHvleg": {
+      "method": "verified_reference_cache",
+      "video_sha256": "2fb2987c1dbbfff936dc6ac461854e6184dcec8effec7f3a29e5209e604dccb9",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 95,
+      "source_cache_sha256": "110c6ea74b7dc7dafcc26a1b34623f7e7e8e28d18b0340241a11204dee628cea"
+    },
+    "LIF-guVFEt0": {
+      "method": "verified_reference_cache",
+      "video_sha256": "8212e916ba4c234ec4691824569f50a60494b6875507441bf5aba51900cdd132",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 954,
+      "source_cache_sha256": "cb9f0a6ab017ea2bc32ae0b2a9200eda7594bc7563bebb9eafde9632a9d9a7ba"
+    },
+    "M-_cogKwXK4": {
+      "method": "verified_reference_cache",
+      "video_sha256": "f79fccf7bb7871d11047240e1979891fa8a77f55cd1ad5fff6036ed546474136",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 847,
+      "source_cache_sha256": "1b4f92b385d209afc88a99754b1529708e5bcdbbc0a4a1bc56836079455e5626"
+    },
+    "MN4vnaNwIsA": {
+      "method": "verified_reference_cache",
+      "video_sha256": "c9a2bf752981abda7a0b9837c6e25e2dbf4cf1e151ab524d7e852f3ee2d9691d",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 1830,
+      "source_cache_sha256": "402a867c4b91c021f487804dcd5682c802cbee94d28bfd82cb868673e7028943"
+    },
+    "OoCDFmCm1DE": {
+      "method": "verified_reference_cache",
+      "video_sha256": "da8a63fea7fa51b7d49d2f777c11e2ca9cfef05bbf8917b2be1f6354fa9e3436",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 224,
+      "source_cache_sha256": "c75fe1377a0d9231481a1baec51f957fadd005bff3fcca7aeed201de4c48cd42"
+    },
+    "PAeh4qBwsUk": {
+      "method": "verified_reference_cache",
+      "video_sha256": "916390fa019552a24a4d4a581c69b9131a02b7f450f6538568f26209c38e375f",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 98,
+      "source_cache_sha256": "5b7dff804347cf350d908fd22245818a4a2391f5a5db293f4fe54cc926f470ef"
+    },
+    "R8LRCiTvUz8": {
+      "method": "verified_reference_cache",
+      "video_sha256": "042d9dba14f58eaef272920f8e1ab0b24f4d2b9ab6b594d0a1dfeb6ce82f9518",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 1113,
+      "source_cache_sha256": "604391971f19575f9890e23405c53db3ef38907a7cf6d1e05a858cbdb8f2e53a"
+    },
+    "RMdC8Pa3VbU": {
+      "method": "verified_reference_cache",
+      "video_sha256": "c773fe2137c7d3ef9605b8c5b90ce04002c84ac350b1b69ad6482a682095508e",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 104,
+      "source_cache_sha256": "c9a75e185353233057131ffb97a061fb87b2014e4cff3f16a86879cdd573f5dc"
+    },
+    "Rx21leooiqQ": {
+      "method": "verified_reference_cache",
+      "video_sha256": "aafca74fea4cd079b64f7748dd15f7d70962a6933f051aec11ab4ed2e2d24eca",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 480,
+      "source_cache_sha256": "17be579ff457f2c07409f57618e388f38c0ecc371270549d7c7d019122237ed4"
+    },
+    "Rz7V1i8kYGU": {
+      "method": "verified_reference_cache",
+      "video_sha256": "b841cedfe230f51098be6dd06e801f14a05c28c5280de90832843bad92b1d66d",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 259,
+      "source_cache_sha256": "a8d5ca28b692491dad9b3824b61f2f8540490d65189204d4968c27b9423b5446"
+    },
+    "SiYe89_WaTQ": {
+      "method": "verified_reference_cache",
+      "video_sha256": "a7694bcc69b20b5fef20416803903c54b500125799fe80b40eb3fb83ab43e9cc",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 815,
+      "source_cache_sha256": "db337c6f77ce1854d60c2705e0414df902b7bbfd1661927b776be1a80d15c033"
+    },
+    "USurcA3YKDY": {
+      "method": "verified_reference_cache",
+      "video_sha256": "751d7ec0f9fb2b14324ecc48bce2d8521f4bb417c5bec26cf5f801b7596d6b8f",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 917,
+      "source_cache_sha256": "1c40c4fafc3f1b257901c9f085d160588a14a5a5e00a66c189b913c9ddbf75b3"
+    },
+    "Uj89KJwLYOY": {
+      "method": "verified_reference_cache",
+      "video_sha256": "fa5cbe98451db8a0489b9d7f119d98ff533c5983ad70e7251e3b52b0204ef50c",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 191,
+      "source_cache_sha256": "8d7a1cd44337b6bbe929488fd2bdd4559222bc860f35c93c4272caf2609cfa40"
+    },
+    "VL0AOiZt_lg": {
+      "method": "verified_reference_cache",
+      "video_sha256": "aa0cc2f8c6cda7baf8eeb93ce1a12cab07d971cfd1c39cc7d613dd853d52079a",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 170,
+      "source_cache_sha256": "1e604ae60558fe617d83aa4fc17106cc675ec4b5f282a7214fa5e81feeab581d"
+    },
+    "WWS-iOlLsoo": {
+      "method": "verified_reference_cache",
+      "video_sha256": "4e058013a4453736c8fb5aea68c4533ba283d33b7bc125bb7cb748914ec46b3a",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 89,
+      "source_cache_sha256": "23663a2f6b666e7907221c5f9ea4f794b949eb9c0a4c346f4e5469fd9b4cb1b5"
+    },
+    "WpARylM4UYU": {
+      "method": "verified_reference_cache",
+      "video_sha256": "da5f708ec53832f92ab5e33998c4787d8ea7bd09e2455ee0d713727e3b715788",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 57,
+      "source_cache_sha256": "efc98fc1da24f30a99a79b275278565174ce94fe2eff10df79aa25aa87e51aa6"
+    },
+    "Z_SEzAFi6-s": {
+      "method": "verified_reference_cache",
+      "video_sha256": "30f624f2ca589dca27ff572b6bf0c375ec60d07e56ae24ffb8953d05349ab44c",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 179,
+      "source_cache_sha256": "132e9d8f2037bf5085961ed87170a1f5d5b2be00500dad1feb3b27bacf0132f6"
+    },
+    "_-Ubl8iD2B0": {
+      "method": "verified_reference_cache",
+      "video_sha256": "8ffb3bd3d7e5586843a275f6c7fd65ed7faf532c278e93d79d6c1a870bd0cb25",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 57,
+      "source_cache_sha256": "1225fac2e31c9c65ee3e9c31a8a78faa2a3f6d7c90de753c8a0a1903cb706330"
+    },
+    "_Wn9oYGpRdM": {
+      "method": "verified_reference_cache",
+      "video_sha256": "80924562c11f0e8498e989290d6035f9696b6153fb51aaae3a47e0b6120b6fa3",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 295,
+      "source_cache_sha256": "1578506711754a722c5d151ccdc28b57a4e70c097783b17776bf1858fcc56d26"
+    },
+    "aqUuTLh6pHk": {
+      "method": "verified_reference_cache",
+      "video_sha256": "6abec4a3417d060aaf226537ef15ed277f8166b0d73dae34ab4495d8c2355baf",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 65,
+      "source_cache_sha256": "967642054cb15de0ea9493a659944f61ffac0e8c71e0b497a9a51f56147ecf3b"
+    },
+    "b0KrA_96Ks0": {
+      "method": "verified_reference_cache",
+      "video_sha256": "d9a417a3a0d6f0f5628c3e9ac321746d90f41c841590083749e884b27c202976",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 302,
+      "source_cache_sha256": "5e63c5789bde904955024e1d72cf66d95ac68795073ada6ceaafa3513d7dd231"
+    },
+    "bmi1hYOnTHs": {
+      "method": "verified_reference_cache",
+      "video_sha256": "b3c963984514f113c3dce3e7b77eef505f2ab9c686eb3a2d578efe4bfd9d34bd",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 745,
+      "source_cache_sha256": "503d8bbb35d49cf01829a641dd12914190d12179034bc358e4685a845e57cd6c"
+    },
+    "cWujgb8jHNE": {
+      "method": "verified_reference_cache",
+      "video_sha256": "6b6985dc4f44cba8e221561886ef4c11a186604a646a3977e0f047e18a2b331c",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 59,
+      "source_cache_sha256": "d4edbcf42ebbf6ff8d54d02b5a510468c6173f59c00e0197529d8cd8ec67cc69"
+    },
+    "dXAvAA556gE": {
+      "method": "verified_reference_cache",
+      "video_sha256": "b9ba02c0955aa033915945f8b727fcb98193a2c91767a2dfd7aa0d24eb8fdd8d",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 147,
+      "source_cache_sha256": "990b832f3c3407c997964a4b0c8d6d05079c8b6453de04973875a1b4f3ca1263"
+    },
+    "dc7cnLxbpKU": {
+      "method": "verified_reference_cache",
+      "video_sha256": "30735a27b727ef6e4b02e3e24d7f3a099cb328123bfbd17a236311dfe7ff9cd8",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 160,
+      "source_cache_sha256": "4fa382e21a1eb6cf1a4c5a7c085e3596b15e00d55a84f4cbd001ed884973bae9"
+    },
+    "diCVwltkV5M": {
+      "method": "verified_reference_cache",
+      "video_sha256": "bee74a548f2004b341f51b98584210dea3530fed3274af584d1dec44210f0684",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 508,
+      "source_cache_sha256": "1af95e6150f8ca569ee06b2f84c3c077c41860404bb1864fadc7ba3d239cec01"
+    },
+    "dvfeYnWVD08": {
+      "method": "verified_reference_cache",
+      "video_sha256": "89f5319d664754feb73cc6701002bffcfa9d486782aacbb5ba35c8d518ac48ab",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 105,
+      "source_cache_sha256": "18b49380716cea06db225803ea1d57a0661eddbca00f8b9cc67962ff1699757d"
+    },
+    "dxRMtNtjwCc": {
+      "method": "verified_reference_cache",
+      "video_sha256": "1effc013ede8a6df120d16b2e9702037b1e5d869ae2fae690a6a9f6bd9f1b0b6",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 416,
+      "source_cache_sha256": "a3170e1a8cb344fc4136e8e9f33451ef31ce3307b28669e8d005176d448a1740"
+    },
+    "eCCYhDSDlDc": {
+      "method": "verified_reference_cache",
+      "video_sha256": "85a1e04cae9d42cbd8b35bc5baa8e007a7d57db1644aa40524b50251859fdfbd",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 197,
+      "source_cache_sha256": "00235cf5084c9e28bf6a8749c97ae4a991016519af818210227d7b29854bb486"
+    },
+    "f8h2nkV0R8A": {
+      "method": "verified_reference_cache",
+      "video_sha256": "a7ec3ac6074d36c44085c3a9a84c3e085f895aee2052ec0ac0b0c9fed33be3c2",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 65,
+      "source_cache_sha256": "4105d6ba2ca6260a8b67e46c11d432b4688f44aff0be3a21389edaa5800f634b"
+    },
+    "fbY4O04uunE": {
+      "method": "verified_reference_cache",
+      "video_sha256": "8b761130170bc9a09e70de8b376bf49dc19736c24ecdfd13a6832082b88a5416",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 2509,
+      "source_cache_sha256": "e6e33dfede43f31592b9b893c0a26f285a8d275c5449b562d4bbf874709539b3"
+    },
+    "gp4H7Z2Vvn0": {
+      "method": "verified_reference_cache",
+      "video_sha256": "1afd238a2820f34ba40e3afc158ff4961dd3bc67cf14e483c760ff9044050c38",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 473,
+      "source_cache_sha256": "e66b626ccd61d651bbc8e0373d03ada2d9b22935a7aab73e6ea2ec6d2f5a19ca"
+    },
+    "hGNKzkCF4J8": {
+      "method": "verified_reference_cache",
+      "video_sha256": "b9acd1ea4b9c705efe5125cdf2853e9648a82f7943e9f314243336bc663376bf",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 477,
+      "source_cache_sha256": "da705194bee4561bb55c2308e8e6022b0b3af124bc4dff93841a639c033a1bf9"
+    },
+    "hSIYGZhRGd4": {
+      "method": "verified_reference_cache",
+      "video_sha256": "0e47a703ae5c7cbd08a264fe4d6e0dbd08ac2a13ae93b89131f4130269fed650",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 1845,
+      "source_cache_sha256": "1f525e00d583d0c541b794acdaec73deb5d9f7cc4e04fe67fa2204bb0804cd33"
+    },
+    "idpMyfZB8NY": {
+      "method": "verified_reference_cache",
+      "video_sha256": "f38a5364c959a35398054f35c860a01352457ae526690581f5232ce8989f9093",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 607,
+      "source_cache_sha256": "a981bfe10eb5e18d0bd231442d45ff0fa43f83a030779f58233c85efba22aa63"
+    },
+    "jzJIpY6vRLo": {
+      "method": "verified_reference_cache",
+      "video_sha256": "932672f11611ba2a5964f984b2dfb77cac48a7e3e7aae57184886d523acd4f27",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 459,
+      "source_cache_sha256": "249fc9133559fa349987b069c67b897187de3f73eda1badfbd6f02b98f355dc0"
+    },
+    "kA40kglSmYw": {
+      "method": "verified_reference_cache",
+      "video_sha256": "efc4327f569827c29c1d719b7dc31ad76caec8a1fc27fbe900fdbbe30a636e7a",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 275,
+      "source_cache_sha256": "6eb8b8fa72e3201848d410bc692949060ed166be007ac12afd80010370989448"
+    },
+    "kqoUzTyn_k4": {
+      "method": "verified_reference_cache",
+      "video_sha256": "3f63092e6e4dd466721a2905ab07c4d82420affc9b6115754ee45c0f75245ae8",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 229,
+      "source_cache_sha256": "a89bb3c1bbc3972dfda724fe5ed837b442966801198d45c4d32e6967f008d403"
+    },
+    "lkr-EBeDC3I": {
+      "method": "verified_reference_cache",
+      "video_sha256": "839f904953446419fe909f306e3776df144b3da440736fb7a07fd14489414ddd",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 136,
+      "source_cache_sha256": "d23d4d1722179a18ea2116f37d2eb801d3fee1cfd1a549998389363f97ec6f70"
+    },
+    "mBAxLr73IHU": {
+      "method": "verified_reference_cache",
+      "video_sha256": "eb1dba5f7caf360d12019f965ba6fa83a4699e207cde6a632043ea77726632d9",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 168,
+      "source_cache_sha256": "5b594a9e487eadc4f19bb8ee84b2295a847302dd201623181f51de8eadb327d2"
+    },
+    "mu00TaRG7VU": {
+      "method": "verified_reference_cache",
+      "video_sha256": "bcf86c1d0953e3fbda958564c72d41bdc9a755099e9488731666bbd9d6969e8e",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 101,
+      "source_cache_sha256": "7f53b0aac0a3fd7f257acc0cb9d826ac075f692f30add045d50bf1718facbfb3"
+    },
+    "n-O8dHyYIF0": {
+      "method": "verified_reference_cache",
+      "video_sha256": "271f50f7bf7340128d16d461ad069ebf20b4d65768eb1a77a987b3744ef233a8",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 180,
+      "source_cache_sha256": "367f4820fff6e12248227acb84c29ce7e379961ff758d1e613b9631307dd3163"
+    },
+    "nXuJIs25z1U": {
+      "method": "verified_reference_cache",
+      "video_sha256": "d797f03399e7dda53e81bff8bbc03670a8331109937a997a3e6fcd919730675c",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 390,
+      "source_cache_sha256": "58f3b5220647dd8507b2a048560eac111e4916a5b47c8df7f083d489d94c072a"
+    },
+    "nrUHUl1fn4I": {
+      "method": "verified_reference_cache",
+      "video_sha256": "4711eda6625605bf26d155bf5929620c25b0157c8056195dd8062eb0cc878333",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 153,
+      "source_cache_sha256": "635ee4cde30bf730a6145e7e830f8f0f3e7b6b33947c5031a855fbb3919b9d26"
+    },
+    "pFLC9C-xH8E": {
+      "method": "verified_reference_cache",
+      "video_sha256": "fd14443ae0226f1dcdc2369a3fbca7c5d5be5be90c41a6e97a9eb0bf50a07d93",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 309,
+      "source_cache_sha256": "80ff5c3a5257a53a04eecd6597b4ca9c0b526003899cbf75fd9b35fa3c6f2fa2"
+    },
+    "qVfnxAlL6d0": {
+      "method": "verified_reference_cache",
+      "video_sha256": "62f0149440d7f47031c34795a634507f6dceae7df2abeeaa0b03a5212d3583f7",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 286,
+      "source_cache_sha256": "aeed04e351240ebe3ccc8f3287394ce378bcc4bdf4475e94282ff6bda5a224e8"
+    },
+    "rWKYDfklSkE": {
+      "method": "verified_reference_cache",
+      "video_sha256": "7436fb23312b13449658e0281dd500878e2e3399591454ce5ed542f7e1ce2922",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 2026,
+      "source_cache_sha256": "b07c1f725df7e9233c6d7ef04d97f3f4bf8a620bd76298c38479fcee20ac25d6"
+    },
+    "sChOLBghpAc": {
+      "method": "verified_reference_cache",
+      "video_sha256": "e34cc637ed7eac14db22a70d7ddf2ac6ca91118c5e63aaec77ee2757e8109be0",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 1238,
+      "source_cache_sha256": "72f64ae4e202049b23bb3a0f7d2b9a8c1bc9a36077f57af4fda56a9a958bded9"
+    },
+    "saCnKfp0pL0": {
+      "method": "verified_reference_cache",
+      "video_sha256": "ac255969fd7e02203e79c582059a5d9cba9f583daf6077c0f7b2418bbdcf9c17",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 103,
+      "source_cache_sha256": "de90cee1c78cc6f3a82b4ae4a48d3b06b86d6e52854128e7bb068bb3305b925f"
+    },
+    "sk0EU7MNt78": {
+      "method": "verified_reference_cache",
+      "video_sha256": "c2f8e400cbe2efa5002da7fb8b2bc09ae1d1b5d1c40af1ad7e813dfaecce1048",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 38,
+      "source_cache_sha256": "178a51b8483d54e0166096460b96459fd5b122496fefc562310382b9b5f70c32"
+    },
+    "sp89jxy3vp8": {
+      "method": "verified_reference_cache",
+      "video_sha256": "34afe175ae03d079a3c429a7c18135b6514b42acc64836271a16c447642dffb5",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 245,
+      "source_cache_sha256": "0a73b50ee3e389e0808498aac5d15c400775ab30333771231b70830319d9b455"
+    },
+    "t1IkEAkBSz4": {
+      "method": "verified_reference_cache",
+      "video_sha256": "d9bcaa0e8d554b912c5d74d1b52dcb115e299d39e13afe7c3ee3a0ad4c666bc0",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 300,
+      "source_cache_sha256": "aa623f4582d87b620cc31ba8a6f8fdd842dbe117af9b463b0ec31a1b8a0b78ed"
+    },
+    "tUT8Fh1zGKA": {
+      "method": "verified_reference_cache",
+      "video_sha256": "6bb505c0eb239d23959cd5c32c361f5c16cb6e0a235790e273f2fea131c38061",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 177,
+      "source_cache_sha256": "b43134421d34807f9b3d650c1a14641c91827011190d21e1f92f32ff09280944"
+    },
+    "t_-37DIMeG0": {
+      "method": "verified_reference_cache",
+      "video_sha256": "43b0cf08f1d39a6bf8874ca99a25b7853a25bb131e7d5b56edfb5d97a3704f26",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 680,
+      "source_cache_sha256": "a00c706606c5a3fd703c61043aaf40b636813ed6088f2d2c744691ea14a76fce"
+    },
+    "ucZdenbi65k": {
+      "method": "verified_reference_cache",
+      "video_sha256": "fa1aca46c355639afc5dacb5ad1e2465ae5c59acf76e034532ad3107103a015e",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 245,
+      "source_cache_sha256": "6bdb3a957212ace8af2046bd3e72dd78af651a1361ce870e4e61f2c8d42204b0"
+    },
+    "v1SoZ_S31pk": {
+      "method": "verified_reference_cache",
+      "video_sha256": "7dbb974f9b2719ee470dd551e6cbccc310a72a3d964fe5ea03e8be5543cd34b9",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 174,
+      "source_cache_sha256": "6e98ca4026b24ba1d2a15de4044aabe91ccbdf09d7e0f8fe1eb3fb6ea7fcd264"
+    },
+    "vUM4OwTQk34": {
+      "method": "verified_reference_cache",
+      "video_sha256": "7298d5c7362c286f48c21a6e72d63a373f889cffd8ef02d2ce7199bd76cdecf9",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 516,
+      "source_cache_sha256": "09352fa49c07d0bcb997631c1f8de71d98298a1026ee43ec359c0ef103efafad"
+    },
+    "wRntYsztIEY": {
+      "method": "verified_reference_cache",
+      "video_sha256": "3c15cfa41bcb56443512481818a14e627ac1f76e8f95f87b84e6a9a3db2cb0ed",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 1112,
+      "source_cache_sha256": "bae98ec2c04c7cad3f02d0240d65ef690d5504bc65d587148dcae0be46a292e8"
+    },
+    "yFBy0X0D-w8": {
+      "method": "verified_reference_cache",
+      "video_sha256": "44d61a5641230f27287a8cd13eea829b3c5fbe9c641653fbaf47fc47d2795c41",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 158,
+      "source_cache_sha256": "48c8ec1d07f3387ade6e17617d948a738c7ac4c4dceaf0d6e66a8e8e63a2929f"
+    },
+    "yk6iSZuuk24": {
+      "method": "verified_reference_cache",
+      "video_sha256": "060e418c5693ac540acdc49f536a517d28c8cad212cce75999e4963cde4ab120",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 449,
+      "source_cache_sha256": "1b139192725807df4ad1c1b6a986594e8f61a9718073e3070a5fd17d61a94c4b"
+    },
+    "zJ6PFxJrGf8": {
+      "method": "verified_reference_cache",
+      "video_sha256": "3fb4b843b604a86456e7f4beebd36a78f648d1260fa85fc2f3066bd875305e7e",
+      "versions": {
+        "mediapipe": "1.2.3",
+        "numpy": "2.5.5",
+        "opencv-contrib-python": "4.14.0.94",
+        "pandas": "2.3.3"
+      },
+      "n_frames": 1340,
+      "source_cache_sha256": "bd3456e6588c2c869aebf80b3985c00dc527ff9b62a9b927dcb95686c533ab74"
+    }
+  }
+}
