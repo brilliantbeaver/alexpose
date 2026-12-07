@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" role="img" aria-labelledby="title desc">
+  <title id="title">The same place in a clip can mean a different time</title>
+  <desc id="desc">Two rows span the same fraction of their clips. The short clip reaches halfway at one second and the long clip reaches halfway at two seconds.</desc>
+  <rect width="680" height="230" rx="14" fill="#f7fafb"/>
+  <g font-family="system-ui, sans-serif" fill="#152c3a">
+    <g text-anchor="middle" font-size="17" font-weight="650">
+      <text x="140" y="35">Start</text>
+      <text x="382" y="35">Halfway</text>
+      <text x="624" y="35">End</text>
+    </g>
+    <path d="M382 49V73 M382 120V150" stroke="#19776c" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M140 80H624 M140 157H624" stroke="#526c79" stroke-width="2"/>
+    <g fill="#f7fafb" stroke="#526c79" stroke-width="2">
+      <circle cx="140" cy="80" r="5"/><circle cx="261" cy="80" r="5"/>
+      <circle cx="503" cy="80" r="5"/><circle cx="624" cy="80" r="5"/>
+      <circle cx="140" cy="157" r="5"/><circle cx="261" cy="157" r="5"/>
+      <circle cx="503" cy="157" r="5"/><circle cx="624" cy="157" r="5"/>
+    </g>
+    <g fill="#19776c">
+      <circle cx="382" cy="80" r="7"/><circle cx="382" cy="157" r="7"/>
+    </g>
+    <g font-size="16" font-weight="650">
+      <text x="23" y="86">Short clip</text>
+      <text x="23" y="163">Long clip</text>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <text x="140" y="112">0 s</text><text x="261" y="112">0.5 s</text>
+      <text x="382" y="112" font-weight="700">1 s</text>
+      <text x="503" y="112">1.5 s</text><text x="624" y="112">2 s</text>
+      <text x="140" y="190">0 s</text><text x="261" y="190">1 s</text>
+      <text x="382" y="190" font-weight="700">2 s</text>
+      <text x="503" y="190">3 s</text><text x="624" y="190">4 s</text>
+    </g>
+  </g>
+</svg>
